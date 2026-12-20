@@ -1,0 +1,453 @@
+{
+ "fontes": [
+  {
+   "acesso": "19/12/2026",
+   "id": "interno",
+   "nome": "Dados internos de produto e CRM (fictícios neste exemplo)",
+   "periodo": "2025–2026",
+   "trecho": "Base de clientes ativos e cancelamentos por porte, extração de dez/2026. Em uso real: sistema, consulta e data da extração.",
+   "url": ""
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "sebrae",
+   "nome": "Sebrae, perfil das micro e pequenas empresas",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Recorte de porte por número de funcionários (RAIS).",
+   "url": "https://datasebrae.com.br"
+  }
+ ],
+ "meta": {
+  "audiencia": "diretoria",
+  "autor": "Diego Isaac",
+  "cliente": "PagaFácil B2B (empresa fictícia)",
+  "data": "19/12/2026",
+  "decisao": "aprovar o plano de retenção de 90 dias",
+  "modo": "criar",
+  "subtitulo": "Diagnóstico para a diretoria",
+  "tema": "grafite",
+  "titulo": "Por que o churn dobrou — e o que fazer nos próximos 90 dias"
+ },
+ "numeros": [
+  {
+   "fonte_id": "interno",
+   "id": "n1",
+   "ilustrativo": true,
+   "rotulo": "Churn mensal em jan/2025",
+   "slide": "salto",
+   "unidade": "%/mês",
+   "valor": 2.1
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n2",
+   "ilustrativo": true,
+   "rotulo": "Churn mensal em dez/2026",
+   "slide": "salto",
+   "unidade": "%/mês",
+   "valor": 4.3
+  },
+  {
+   "entradas": [
+    "n2",
+    "n1"
+   ],
+   "formula": "{n2} / {n1}",
+   "id": "n3",
+   "rotulo": "Múltiplo de aumento do churn",
+   "slide": "salto",
+   "unidade": "vezes",
+   "valor": 2.05
+  },
+  {
+   "entradas": [
+    "n5",
+    "n2"
+   ],
+   "estimativa": true,
+   "formula": "{n5} * {n2} / 100 * 12",
+   "id": "n4",
+   "premissas": [
+    "Base média constante de 10 mil clientes ativos",
+    "Churn mensal constante no nível de dez/2026"
+   ],
+   "rotulo": "Cancelamentos estimados ao ano",
+   "slide": "custo",
+   "unidade": "clientes/ano",
+   "valor": 5160
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n5",
+   "ilustrativo": true,
+   "rotulo": "Base média de clientes ativos",
+   "slide": "custo",
+   "unidade": "clientes",
+   "valor": 10000
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n6",
+   "ilustrativo": true,
+   "rotulo": "Custo de aquisição médio por cliente",
+   "slide": "custo",
+   "unidade": "R$",
+   "valor": 2210
+  },
+  {
+   "entradas": [
+    "n4",
+    "n6"
+   ],
+   "estimativa": true,
+   "formula": "{n4} * {n6}",
+   "id": "n7",
+   "premissas": [
+    "Custo de aquisição médio igual para reposição e crescimento"
+   ],
+   "rotulo": "Custo anual de reposição",
+   "slide": "custo",
+   "unidade": "R$/ano",
+   "valor": 11403600
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n8",
+   "ilustrativo": true,
+   "rotulo": "Churn mensal de microempresas, 4T26",
+   "slide": "mix",
+   "unidade": "%/mês",
+   "valor": 6.8
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n9",
+   "ilustrativo": true,
+   "rotulo": "Churn mensal de empresas médias, 4T26",
+   "slide": "mix",
+   "unidade": "%/mês",
+   "valor": 1.6
+  },
+  {
+   "entradas": [
+    "n8",
+    "n9"
+   ],
+   "formula": "{n8} / {n9}",
+   "id": "n10",
+   "rotulo": "Razão de churn micro × média",
+   "slide": "mix",
+   "unidade": "vezes",
+   "valor": 4.25
+  },
+  {
+   "id": "n11",
+   "slide": "plano",
+   "rotulo": "Horizonte do plano de retenção",
+   "valor": 90,
+   "unidade": "dias",
+   "fonte_id": "interno",
+   "ilustrativo": true
+  }
+ ],
+ "pensamento_governante": "O churn dobrou porque trocamos o cliente que atendemos sem trocar o produto: a entrada de microempresas, que cancelam mais de quatro vezes mais, explica a maior parte da alta — e é reversível em 90 dias sem fechar a torneira de aquisição",
+ "proximos_passos": [
+  {
+   "acao": "Aprovar o plano de 90 dias e a pausa de mídia para microempresas",
+   "prazo": "dez/2026",
+   "responsavel": "Diretoria"
+  },
+  {
+   "acao": "Lançar onboarding assistido com meta de primeira cobrança em 7 dias",
+   "prazo": "jan/2027",
+   "responsavel": "Sucesso do cliente"
+  },
+  {
+   "acao": "Separar a oferta por porte e revisar o preço do plano micro",
+   "prazo": "fev/2027",
+   "responsavel": "Produto + Comercial"
+  },
+  {
+   "acao": "Avaliar os três gatilhos e decidir a retomada da aquisição",
+   "prazo": "mar/2027",
+   "responsavel": "Diretoria"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "O tamanho do problema"
+  },
+  {
+   "id": "s2",
+   "titulo": "A causa é mix de cliente"
+  },
+  {
+   "id": "s3",
+   "titulo": "O que não explica a dobra"
+  },
+  {
+   "id": "s4",
+   "titulo": "Plano de 90 dias com gatilhos"
+  }
+ ],
+ "slides": [
+  {
+   "dados": {
+    "casas_decimais": 1,
+    "categorias": [
+     "jan/25",
+     "abr/25",
+     "jul/25",
+     "out/25",
+     "jan/26",
+     "abr/26",
+     "jul/26",
+     "out/26",
+     "dez/26"
+    ],
+    "series": [
+     {
+      "destaque": true,
+      "nome": "Churn mensal",
+      "valores": [
+       2.1,
+       2.2,
+       2.3,
+       2.5,
+       2.8,
+       3.2,
+       3.7,
+       4.1,
+       4.3
+      ]
+     }
+    ]
+   },
+   "fontes": [
+    "interno"
+   ],
+   "id": "salto",
+   "lateral": {
+    "bullets": [
+     "Não foi um mês ruim: são quatro trimestres de alta contínua, o que aponta causa estrutural, não incidente",
+     "A aceleração coincide com a mudança da campanha de aquisição para microempresas, em mar/2026"
+    ],
+    "titulo": "Leitura"
+   },
+   "secao": "s1",
+   "tipo": "grafico_linha",
+   "titulo_acao": "O churn mensal dobrou em doze meses, com aceleração clara a partir do segundo trimestre",
+   "unidade": "Churn de clientes, % da base ativa ao mês, jan/2025–dez/2026"
+  },
+  {
+   "fontes": [
+    "interno"
+   ],
+   "id": "custo",
+   "lateral": {
+    "bullets": [
+     "Base média de 10 mil clientes ativos e churn médio de 4,3% ao mês nos últimos três meses",
+     "Custo de aquisição inclui mídia, comissão e onboarding; não inclui suporte"
+    ],
+    "titulo": "Base da conta"
+   },
+   "numero": {
+    "contexto": "Cerca de 5.160 cancelamentos ao ano a um custo de aquisição médio de R$ 2.210 por cliente. A receita nova de aquisição no mesmo período é de R$ 12,8 milhões: estamos pagando para andar de lado.",
+    "rotulo": "Custo anual de reposição de clientes cancelados",
+    "valor": "R$ 11,4 mi"
+   },
+   "secao": "s1",
+   "tipo": "numero_grande",
+   "titulo_acao": "Repor quem cancela custa R$ 11,4 milhões ao ano — quase tudo que a aquisição nova traz de receita"
+  },
+  {
+   "dados": {
+    "casas_decimais": 1,
+    "categorias": [
+     "Micro (até 9 func.)",
+     "Pequena (10–49)",
+     "Média (50–249)"
+    ],
+    "series": [
+     {
+      "destaque": true,
+      "nome": "Churn mensal",
+      "valores": [
+       6.8,
+       2.9,
+       1.6
+      ]
+     }
+    ]
+   },
+   "fontes": [
+    "interno",
+    "sebrae"
+   ],
+   "id": "mix",
+   "lateral": {
+    "bullets": [
+     "Microempresas são 58% dos clientes novos desde mar/2026, contra 31% um ano antes",
+     "Mesmo sem piora em nenhum porte, só a mudança de mix elevaria o churn total de 2,1% para cerca de 3,6%"
+    ],
+    "titulo": "O que isso muda"
+   },
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Microempresa cancela mais de quatro vezes mais que a empresa média — e virou a maioria da base nova",
+   "unidade": "Churn mensal por porte, % ao mês, média do 4T26"
+  },
+  {
+   "dados": {
+    "casas_decimais": 0,
+    "categorias": [
+     "Emitiu em até 7 dias",
+     "Emitiu depois de 7 dias",
+     "Nunca emitiu"
+    ],
+    "series": [
+     {
+      "destaque": true,
+      "nome": "Meses até cancelar",
+      "valores": [
+       14,
+       8,
+       3
+      ]
+     }
+    ]
+   },
+   "fontes": [
+    "interno"
+   ],
+   "id": "ativacao",
+   "lateral": {
+    "bullets": [
+     "A ativação é o ponto de maior alavanca: 41% das microempresas novas nunca emitem a primeira cobrança",
+     "O onboarding atual pressupõe financeiro dedicado — exatamente o que a microempresa não tem"
+    ],
+    "titulo": "Implicação"
+   },
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Quem não emite a primeira cobrança em sete dias cancela na metade do tempo de quem emite",
+   "unidade": "Tempo mediano até o cancelamento, meses, por comportamento na primeira semana"
+  },
+  {
+   "bullets": [
+    "O reajuste de 9% em jan/2026 elevou cancelamentos por preço, mas eles são 12% do total — e o churn já subia antes dele",
+    "O tempo de resposta do suporte dobrou no pico, porém clientes que nunca abriram chamado cancelam na mesma taxa dos demais",
+    "Dois concorrentes lançaram planos para microempresas, mas a perda para concorrente direto é menor que a perda por abandono silencioso"
+   ],
+   "fontes": [
+    "interno"
+   ],
+   "id": "nao-explica",
+   "secao": "s3",
+   "tipo": "bullets",
+   "titulo_acao": "Preço, suporte e concorrência pioram o quadro, mas nenhum dos três explica a dobra"
+  },
+  {
+   "fontes": [
+    "interno"
+   ],
+   "id": "plano",
+   "secao": "s4",
+   "tabela": {
+    "cabecalhos": [
+     "Frente",
+     "O que muda",
+     "Dono"
+    ],
+    "larguras": [
+     1.8,
+     4.2,
+     1.8
+    ],
+    "linhas": [
+     [
+      "Oferta por porte",
+      "Plano micro com preço e limites próprios; fim do desconto que atrai quem não fica",
+      "Produto + Comercial"
+     ],
+     [
+      "Ativação em 7 dias",
+      "Onboarding assistido e meta de primeira cobrança na primeira semana",
+      "Sucesso do cliente"
+     ],
+     [
+      "Aquisição",
+      "Pausar mídia para microempresa até a ativação passar de 60%",
+      "Marketing"
+     ],
+     [
+      "Suporte",
+      "Fila separada para cliente novo nos primeiros 90 dias",
+      "Operações"
+     ]
+    ]
+   },
+   "tipo": "tabela",
+   "titulo_acao": "O plano de 90 dias separa a oferta por porte e ataca a ativação antes de gastar mais em aquisição",
+   "unidade": "Frentes do plano de retenção, próximos 90 dias"
+  },
+  {
+   "fontes": [
+    "interno"
+   ],
+   "id": "gatilhos",
+   "secao": "s4",
+   "tabela": {
+    "cabecalhos": [
+     "Métrica",
+     "Meta",
+     "Se não bater"
+    ],
+    "larguras": [
+     2.6,
+     1.4,
+     3.8
+    ],
+    "linhas": [
+     [
+      "Ativação em 7 dias (micro)",
+      "≥ 60%",
+      "Manter pausa de mídia e redesenhar onboarding"
+     ],
+     [
+      "Churn mensal total",
+      "≤ 3,2%",
+      "Revisar preço e oferta do plano micro"
+     ],
+     [
+      "Churn de microempresas",
+      "≤ 5,0%",
+      "Avaliar sair do segmento micro"
+     ]
+    ]
+   },
+   "tipo": "tabela",
+   "titulo_acao": "No fim do trimestre, três números decidem se voltamos a acelerar a aquisição de microempresas",
+   "unidade": "Gatilhos de decisão, avaliação em mar/2027"
+  }
+ ],
+ "sumario_executivo": [
+  {
+   "secao": "s1",
+   "texto": "O churn mensal saltou de 2,1% para 4,3% em doze meses, e o custo de reposição já consome a margem de crescimento"
+  },
+  {
+   "secao": "s2",
+   "texto": "A causa principal é mix: microempresas viraram 58% da base nova e cancelam mais de quatro vezes mais que o cliente tradicional"
+  },
+  {
+   "secao": "s3",
+   "texto": "Preço e suporte pioram o quadro, mas não explicam a dobra — o produto foi desenhado para outro cliente"
+  },
+  {
+   "secao": "s4",
+   "texto": "O plano de 90 dias separa a oferta por porte, corrige a ativação e coloca gatilho de decisão no fim do trimestre"
+  }
+ ]
+}

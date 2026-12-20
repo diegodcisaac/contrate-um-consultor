@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""QA do storyline.json do contrate-um-consultor.
+
+Uso: python check.py storyline.json
+Sai com código 1 se houver qualquer FALHA. AVISOs pedem revisão humana.
+
+Código original, escrito para esta skill.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROTULOS_PROIBIDOS = [
+    "análise", "visão geral", "contexto", "mercado", "resultados",
+    "overview", "update", "status", "introdução", "conclusão",
+]
+
+
+def main():
+    if len(sys.argv) < 2:
+        print("uso: python check.py storyline.json")
+        return 2
+    spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    falhas, avisos = [], []
+
+    def falha(msg):
+        falhas.append(msg)
+
+    def aviso(msg):
+        avisos.append(msg)
+
+    # estrutura básica
+    for campo in ("meta", "pensamento_governante", "sumario_executivo",
+                  "slides"):
+        if not spec.get(campo):
+            falha(f"campo obrigatório ausente ou vazio: {campo}")
+    if falhas:
+        return relatar(falhas, avisos)
+
+    secoes = {s["id"] for s in spec.get("secoes", [])}
+    fontes = {f["id"]: f for f in spec.get("fontes", [])}
+    numeros = spec.get("numeros", [])
+    ids_num = [n["id"] for n in numeros]
+    if len(ids_num) != len(set(ids_num)):
+        falha("ids de números duplicados")
+    slides = spec["slides"]
+    ids_slide = {s["id"] for s in slides}
+
+    # sumário executivo ↔ seções
+    itens = spec["sumario_executivo"]
+    if not 3 <= len(itens) <= 5:
+        aviso(f"sumário executivo com {len(itens)} itens "
+              "(o ideal é de 3 a 5)")
+    for i, item in enumerate(itens, 1):
+        if item.get("secao") and item["secao"] not in secoes:
+            falha(f"item {i} do sumário aponta para seção inexistente: "
+                  f"{item['secao']}")
+        if len(item["texto"].split()) > 40:
+            aviso(f"item {i} do sumário está longo "
+                  f"({len(item['texto'].split())} palavras)")
+
+    # slides e títulos de ação
+    for sl in slides:
+        titulo = sl.get("titulo_acao", "")
+        palavras = titulo.split()
+        if not titulo:
+            falha(f"slide {sl['id']}: sem título de ação")
+            continue
+        if len(palavras) > 25:
+            falha(f"slide {sl['id']}: título com {len(palavras)} palavras "
+                  "(máximo 25)")
+        elif len(palavras) > 21:
+            aviso(f"slide {sl['id']}: título com {len(palavras)} palavras "
+                  "(ideal: até 21)")
+        if len(palavras) < 5:
+            aviso(f"slide {sl['id']}: título curto demais para entregar "
+                  "uma implicação — é rótulo ou frase?")
+        if titulo.rstrip().endswith("."):
+            aviso(f"slide {sl['id']}: título termina com ponto final")
+        if titulo.strip().lower() in ROTULOS_PROIBIDOS:
+            falha(f"slide {sl['id']}: título é um rótulo, não uma frase")
+        if sl.get("secao") and sl["secao"] not in secoes:
+            falha(f"slide {sl['id']}: seção inexistente {sl['secao']}")
+        if sl["tipo"] in ("grafico_barras", "grafico_linha"):
+            dados = sl.get("dados", {})
+            cats = dados.get("categorias", [])
+            for serie in dados.get("series", []):
+                if len(serie.get("valores", [])) != len(cats):
+                    falha(f"slide {sl['id']}: série '{serie.get('nome')}' "
+                          "com valores ≠ categorias")
+            if not sl.get("unidade"):
+                aviso(f"slide {sl['id']}: gráfico sem linha de unidade")
+        for fid in sl.get("fontes", []):
+            if fid not in fontes:
+                falha(f"slide {sl['id']}: fonte inexistente {fid}")
+
+    # números: todo número tem fonte, fórmula ou marca explícita
+    modo = spec["meta"].get("modo", "criar")
+    for n in numeros:
+        if n.get("slide") not in ids_slide:
+            falha(f"número {n['id']}: slide inexistente {n.get('slide')}")
+        tem_fonte = bool(n.get("fonte_id"))
+        tem_formula = bool(n.get("formula"))
+        if tem_fonte and n["fonte_id"] not in fontes:
+            falha(f"número {n['id']}: fonte inexistente {n['fonte_id']}")
+        if tem_formula:
+            for entrada in n.get("entradas", []):
+                if entrada not in ids_num:
+                    falha(f"número {n['id']}: entrada inexistente {entrada}")
+            if "{" not in n["formula"]:
+                aviso(f"número {n['id']}: fórmula sem referências "
+                      "{id} — não vira fórmula viva na planilha")
+            if n.get("estimativa") and not n.get("premissas"):
+                falha(f"número {n['id']}: estimativa sem premissas")
+        if n.get("valor") is None and not tem_formula:
+            if modo == "fantasma":
+                pass  # "?" é o ponto do deck fantasma
+            elif n.get("ilustrativo"):
+                aviso(f"número {n['id']}: sem valor (ilustrativo)")
+            else:
+                falha(f"número {n['id']}: sem valor e sem marca — "
+                      "use fonte, fórmula ou '?' explícito")
+        if (n.get("valor") is not None and not tem_fonte
+                and not tem_formula and not n.get("ilustrativo")):
+            falha(f"número {n['id']}: valor sem fonte, sem fórmula e sem "
+                  "marca de ilustrativo — número inventado não entra")
+
+    # fontes completas
+    for f in spec.get("fontes", []):
+        for campo in ("nome", "periodo"):
+            if not f.get(campo):
+                aviso(f"fonte {f['id']}: sem {campo}")
+        if f.get("url") and not f.get("acesso"):
+            aviso(f"fonte {f['id']}: URL sem data de acesso")
+
+    # números citados nos títulos existem nos dados?
+    for sl in slides:
+        citados = re.findall(r"(?<![A-Za-zÀ-ÿ])\d+(?:[.,]\d+)?%?(?![A-Za-zÀ-ÿ])", sl["titulo_acao"])
+        do_slide = [n for n in numeros if n.get("slide") == sl["id"]]
+        if citados and not do_slide:
+            aviso(f"slide {sl['id']}: título cita número mas o slide não "
+                  "tem nenhum número registrado")
+
+    return relatar(falhas, avisos)
+
+
+def relatar(falhas, avisos):
+    for a in avisos:
+        print(f"AVISO  {a}")
+    for f in falhas:
+        print(f"FALHA  {f}")
+    if falhas:
+        print(f"\n{len(falhas)} falha(s), {len(avisos)} aviso(s). "
+              "Corrija as falhas antes de renderizar.")
+        return 1
+    print(f"ok — nenhuma falha, {len(avisos)} aviso(s).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

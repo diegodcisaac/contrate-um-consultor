@@ -1,0 +1,484 @@
+{
+ "meta": {
+  "titulo": "Entrar no canal digital direto ao consumidor?",
+  "subtitulo": "Decisão de canal — apresentação ao conselho",
+  "cliente": "Alimentos Serra Alta (empresa fictícia)",
+  "data": "19/12/2026",
+  "autor": "Diego Isaac",
+  "tema": "verde_mata",
+  "modo": "criar",
+  "audiencia": "conselho",
+  "decisao": "aprovar piloto de D2C com teto de investimento"
+ },
+ "pensamento_governante": "Devemos entrar no digital direto ao consumidor como piloto controlado, não como canal principal: o D2C entrega margem e dado do consumidor, mas só fecha a conta em cestas acima de R$ 180 e sem canibalizar o varejo que paga a fábrica hoje",
+ "sumario_executivo": [
+  {
+   "texto": "A compra de alimentos pela internet deixou de ser nicho e cresce dois dígitos ao ano, mesmo com a base ainda pequena",
+   "secao": "s1"
+  },
+  {
+   "texto": "Nossa margem no varejo tradicional vem sendo comprimida por três anos seguidos — depender de um canal só ficou caro",
+   "secao": "s2"
+  },
+  {
+   "texto": "O D2C só fecha a conta em cesta alta e assinatura; pedido avulso pequeno destrói margem com frete e mídia",
+   "secao": "s3"
+  },
+  {
+   "texto": "O piloto de seis meses testa as duas hipóteses com teto de R$ 2,4 milhões e gatilhos claros de continuar ou parar",
+   "secao": "s4"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "O canal digital virou estrutural"
+  },
+  {
+   "id": "s2",
+   "titulo": "Depender só do varejo ficou caro"
+  },
+  {
+   "id": "s3",
+   "titulo": "A conta do D2C tem condição"
+  },
+  {
+   "id": "s4",
+   "titulo": "Piloto controlado, decisão com gatilho"
+  }
+ ],
+ "slides": [
+  {
+   "id": "mercado",
+   "secao": "s1",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Alimentos pela internet crescem dois dígitos ao ano e já movem uma fatia relevante do consumo urbano",
+   "unidade": "Crescimento das vendas on-line de alimentos e bebidas, % ao ano, 2023–2026",
+   "dados": {
+    "categorias": [
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "series": [
+     {
+      "nome": "Crescimento anual",
+      "valores": [
+       18,
+       16,
+       15,
+       14
+      ],
+      "destaque": true
+     }
+    ],
+    "casas_decimais": 0
+   },
+   "lateral": {
+    "titulo": "Leitura",
+    "bullets": [
+     "O ritmo desacelera da base pequena, mas segue três vezes acima do varejo alimentar físico",
+     "A compra recorrente (assinatura e recompra programada) é a parte que mais cresce — e a que combina com nosso portfólio"
+    ]
+   },
+   "fontes": [
+    "ebit",
+    "ibge-pmc"
+   ]
+  },
+  {
+   "id": "margem",
+   "secao": "s2",
+   "tipo": "grafico_linha",
+   "titulo_acao": "Nossa margem bruta no varejo caiu 4,6 pontos percentuais em três anos, sem contrapartida em volume",
+   "unidade": "Margem bruta no canal varejo tradicional, % da receita líquida, 2023–2026",
+   "dados": {
+    "categorias": [
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "series": [
+     {
+      "nome": "Margem bruta — varejo",
+      "valores": [
+       31.2,
+       29.8,
+       28.1,
+       26.6
+      ],
+      "destaque": true
+     }
+    ],
+    "casas_decimais": 1
+   },
+   "lateral": {
+    "titulo": "O que está por trás",
+    "bullets": [
+     "Verba comercial e desconto promocional explicam a maior parte da queda; custo de matéria-prima explica o resto",
+     "Volume no canal cresceu só 2% ao ano no período: estamos pagando mais para vender quase o mesmo"
+    ]
+   },
+   "fontes": [
+    "interno"
+   ]
+  },
+  {
+   "id": "cesta",
+   "secao": "s3",
+   "tipo": "grafico_barras",
+   "titulo_acao": "A margem do pedido D2C só fica positiva acima de R$ 180 de cesta — abaixo, frete e mídia comem tudo",
+   "unidade": "Margem de contribuição por pedido D2C, R$ por faixa de cesta",
+   "dados": {
+    "categorias": [
+     "Até R$ 90",
+     "R$ 91–140",
+     "R$ 141–180",
+     "Acima de R$ 180"
+    ],
+    "series": [
+     {
+      "nome": "Margem por pedido",
+      "valores": [
+       -18,
+       -4,
+       9,
+       27
+      ],
+      "destaque": true
+     }
+    ],
+    "casas_decimais": 0
+   },
+   "lateral": {
+    "titulo": "Implicação",
+    "bullets": [
+     "O desenho da oferta precisa empurrar a cesta: kits, assinatura com desconto progressivo e frete grátis só acima de R$ 180",
+     "Pedido avulso pequeno é aquisição cara disfarçada de venda — deve ser exceção, não estratégia"
+    ]
+   },
+   "fontes": [
+    "interno",
+    "correios"
+   ]
+  },
+  {
+   "id": "assinatura",
+   "secao": "s3",
+   "tipo": "numero_grande",
+   "titulo_acao": "Assinante vale 3,1 vezes o comprador avulso no primeiro ano — a assinatura é o produto, não um recurso",
+   "numero": {
+    "valor": "3,1x",
+    "rotulo": "Receita de 12 meses: assinante × comprador avulso",
+    "contexto": "Assinante compra 7,2 vezes ao ano com cesta média de R$ 168; comprador avulso, 2,6 vezes com cesta de R$ 150. Números de benchmark de marcas de alimentos com D2C no Brasil, a validar no piloto."
+   },
+   "lateral": {
+    "titulo": "Base",
+    "bullets": [
+     "Benchmark externo, não dado nosso: é a hipótese central que o piloto precisa confirmar",
+     "Se a recompra real ficar abaixo de 6 vezes ao ano, a conta do canal não fecha"
+    ]
+   },
+   "fontes": [
+    "benchmark"
+   ]
+  },
+  {
+   "id": "conflito",
+   "secao": "s3",
+   "tipo": "bullets",
+   "titulo_acao": "O maior risco do D2C não é logístico, é o conflito com o varejo que hoje paga a fábrica",
+   "bullets": [
+    "Os cinco maiores clientes de varejo são 61% da receita; uma retaliação de espaço em gôndola custa mais que todo o ganho esperado do piloto",
+    "Preço no D2C nunca abaixo do preço de gôndola do mesmo item: o canal vende conveniência, kit e assinatura — não desconto",
+    "Sortimento do D2C começa com itens exclusivos e kits, não com o portfólio que o varejo anuncia"
+   ],
+   "fontes": [
+    "interno"
+   ]
+  },
+  {
+   "id": "piloto",
+   "secao": "s4",
+   "tipo": "tabela",
+   "titulo_acao": "O piloto de seis meses custa no máximo R$ 2,4 milhões e responde às duas hipóteses que importam",
+   "unidade": "Desenho do piloto D2C, primeiro semestre de 2027",
+   "tabela": {
+    "cabecalhos": [
+     "Item",
+     "Desenho",
+     "Teto"
+    ],
+    "linhas": [
+     [
+      "Praças",
+      "São Paulo capital + Campinas (entrega em 48h)",
+      "—"
+     ],
+     [
+      "Oferta",
+      "Kits e assinatura; frete grátis acima de R$ 180",
+      "—"
+     ],
+     [
+      "Investimento",
+      "Plataforma, mídia de aquisição e operação",
+      "R$ 2,4 mi"
+     ],
+     [
+      "Hipóteses",
+      "Cesta média ≥ R$ 180 · recompra ≥ 6x ao ano",
+      "—"
+     ]
+    ],
+    "larguras": [
+     1.8,
+     4.4,
+     1.4
+    ]
+   },
+   "fontes": [
+    "interno"
+   ]
+  },
+  {
+   "id": "gatilhos",
+   "secao": "s4",
+   "tipo": "tabela",
+   "titulo_acao": "Três gatilhos decidem o futuro do canal no fim do piloto — sem eles, o D2C vira custo fixo disfarçado",
+   "unidade": "Gatilhos de decisão ao fim de seis meses",
+   "tabela": {
+    "cabecalhos": [
+     "Métrica",
+     "Meta",
+     "Se não bater"
+    ],
+    "linhas": [
+     [
+      "Cesta média",
+      "≥ R$ 180",
+      "Redesenhar oferta ou encerrar"
+     ],
+     [
+      "Recompra anualizada do assinante",
+      "≥ 6 vezes",
+      "Não escalar; manter só como vitrine"
+     ],
+     [
+      "Margem de contribuição por pedido",
+      "≥ R$ 15",
+      "Encerrar o piloto e proteger o varejo"
+     ]
+    ],
+    "larguras": [
+     2.8,
+     1.6,
+     3.4
+    ]
+   },
+   "fontes": [
+    "interno"
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "ebit",
+   "nome": "Ebit/Nielsen, Webshoppers",
+   "periodo": "2026",
+   "url": "https://www.ebit.com.br",
+   "trecho": "[ilustrativo — caso fictício] Crescimento do e-commerce de alimentos e bebidas. Em uso real: edição, página e trecho literal.",
+   "acesso": "19/12/2026"
+  },
+  {
+   "id": "ibge-pmc",
+   "nome": "IBGE, Pesquisa Mensal de Comércio",
+   "periodo": "2026",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9227-pesquisa-mensal-de-comercio.html",
+   "trecho": "[ilustrativo — caso fictício] Varejo alimentar físico como comparação.",
+   "acesso": "19/12/2026"
+  },
+  {
+   "id": "interno",
+   "nome": "Dados internos comerciais e financeiros (fictícios neste exemplo)",
+   "periodo": "2023–2026",
+   "url": "",
+   "trecho": "Margem por canal e concentração de clientes. Em uso real: sistema, relatório e data.",
+   "acesso": "19/12/2026"
+  },
+  {
+   "id": "correios",
+   "nome": "Correios e transportadoras, tabelas de frete",
+   "periodo": "2026",
+   "url": "https://www.correios.com.br",
+   "trecho": "[ilustrativo — caso fictício] Frete médio por faixa de peso e praça do piloto.",
+   "acesso": "19/12/2026"
+  },
+  {
+   "id": "benchmark",
+   "nome": "Benchmark de marcas brasileiras de alimentos com D2C",
+   "periodo": "2026",
+   "url": "",
+   "trecho": "[ilustrativo — caso fictício] Recompra e cesta de assinantes em operações comparáveis; hipótese a validar no piloto.",
+   "acesso": "19/12/2026"
+  }
+ ],
+ "numeros": [
+  {
+   "id": "n1",
+   "slide": "margem",
+   "rotulo": "Margem bruta no varejo, 2023",
+   "valor": 31.2,
+   "unidade": "%",
+   "fonte_id": "interno",
+   "ilustrativo": true
+  },
+  {
+   "id": "n2",
+   "slide": "margem",
+   "rotulo": "Margem bruta no varejo, 2026",
+   "valor": 26.6,
+   "unidade": "%",
+   "fonte_id": "interno",
+   "ilustrativo": true
+  },
+  {
+   "id": "n3",
+   "slide": "margem",
+   "rotulo": "Queda da margem bruta 2023–2026",
+   "valor": 4.6,
+   "unidade": "p.p.",
+   "formula": "{n1} - {n2}",
+   "entradas": [
+    "n1",
+    "n2"
+   ]
+  },
+  {
+   "id": "n4",
+   "slide": "assinatura",
+   "rotulo": "Receita anual do assinante (7,2 compras × R$ 168)",
+   "valor": 1209.6,
+   "unidade": "R$/ano",
+   "formula": "{n6} * {n7}",
+   "entradas": [
+    "n6",
+    "n7"
+   ],
+   "estimativa": true,
+   "premissas": [
+    "Benchmark externo de marcas comparáveis; a validar no piloto"
+   ]
+  },
+  {
+   "id": "n5",
+   "slide": "assinatura",
+   "rotulo": "Receita anual do comprador avulso (2,6 compras × R$ 150)",
+   "valor": 390.0,
+   "unidade": "R$/ano",
+   "formula": "{n8} * {n9}",
+   "entradas": [
+    "n8",
+    "n9"
+   ],
+   "estimativa": true,
+   "premissas": [
+    "Benchmark externo de marcas comparáveis; a validar no piloto"
+   ]
+  },
+  {
+   "id": "n6",
+   "slide": "assinatura",
+   "rotulo": "Compras do assinante ao ano",
+   "valor": 7.2,
+   "unidade": "vezes/ano",
+   "fonte_id": "benchmark",
+   "ilustrativo": true
+  },
+  {
+   "id": "n7",
+   "slide": "assinatura",
+   "rotulo": "Cesta média do assinante",
+   "valor": 168,
+   "unidade": "R$",
+   "fonte_id": "benchmark",
+   "ilustrativo": true
+  },
+  {
+   "id": "n8",
+   "slide": "assinatura",
+   "rotulo": "Compras do comprador avulso ao ano",
+   "valor": 2.6,
+   "unidade": "vezes/ano",
+   "fonte_id": "benchmark",
+   "ilustrativo": true
+  },
+  {
+   "id": "n9",
+   "slide": "assinatura",
+   "rotulo": "Cesta média do comprador avulso",
+   "valor": 150,
+   "unidade": "R$",
+   "fonte_id": "benchmark",
+   "ilustrativo": true
+  },
+  {
+   "id": "n10",
+   "slide": "assinatura",
+   "rotulo": "Razão de receita assinante × avulso",
+   "valor": 3.1,
+   "unidade": "vezes",
+   "formula": "{n4} / {n5}",
+   "entradas": [
+    "n4",
+    "n5"
+   ],
+   "estimativa": true,
+   "premissas": [
+    "Razão bruta de receita; margem por pedido difere entre os perfis"
+   ]
+  },
+  {
+   "id": "n11",
+   "slide": "cesta",
+   "rotulo": "Cesta mínima para margem positiva por pedido",
+   "valor": 180,
+   "unidade": "R$",
+   "fonte_id": "interno",
+   "ilustrativo": true
+  },
+  {
+   "id": "n12",
+   "slide": "piloto",
+   "rotulo": "Teto de investimento do piloto",
+   "valor": 2400000,
+   "unidade": "R$",
+   "fonte_id": "interno",
+   "ilustrativo": true
+  }
+ ],
+ "proximos_passos": [
+  {
+   "acao": "Aprovar o piloto com teto de R$ 2,4 milhões",
+   "responsavel": "Conselho",
+   "prazo": "dez/2026"
+  },
+  {
+   "acao": "Definir sortimento exclusivo e regra de preço × gôndola",
+   "responsavel": "Comercial + Marketing",
+   "prazo": "jan/2027"
+  },
+  {
+   "acao": "Contratar operação logística nas duas praças do piloto",
+   "responsavel": "Operações",
+   "prazo": "fev/2027"
+  },
+  {
+   "acao": "Avaliar os três gatilhos e decidir escalar, manter ou encerrar",
+   "responsavel": "Conselho",
+   "prazo": "jul/2027"
+  }
+ ]
+}

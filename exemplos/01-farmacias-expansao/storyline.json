@@ -1,0 +1,530 @@
+{
+ "fontes": [
+  {
+   "acesso": "19/12/2026",
+   "id": "abrafarma",
+   "nome": "ABRAFARMA, dados do setor",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Em uso real, aqui vai o trecho literal da fonte de onde o valor saiu.",
+   "url": "https://www.abrafarma.com.br"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "ibge-pmc",
+   "nome": "IBGE, Pesquisa Mensal de Comércio",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Trecho literal da publicação do IBGE.",
+   "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9227-pesquisa-mensal-de-comercio.html"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "ibge-pnad",
+   "nome": "IBGE, PNAD Contínua",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Trecho literal da PNAD Contínua.",
+   "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9171-pesquisa-nacional-por-amostra-de-domicilios-continua-mensal.html"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "ibge-censo",
+   "nome": "IBGE, Censo Demográfico",
+   "periodo": "2022",
+   "trecho": "[ilustrativo — caso fictício] População municipal do Censo 2022; é a edição vigente para recorte por cidade.",
+   "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/22827-censo-demografico-2022.html"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "sebrae",
+   "nome": "Sebrae / DataSebrae, perfil das empresas",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Cruzamento CNPJ × RAIS por município e porte.",
+   "url": "https://datasebrae.com.br"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "anvisa",
+   "nome": "ANVISA, cadastro de farmácias e drogarias",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Base de estabelecimentos autorizados.",
+   "url": "https://www.gov.br/anvisa"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "caged",
+   "nome": "Ministério do Trabalho, CAGED",
+   "periodo": "2026",
+   "trecho": "[ilustrativo — caso fictício] Admissões e desligamentos por ocupação e município.",
+   "url": "https://www.gov.br/trabalho-e-emprego"
+  },
+  {
+   "acesso": "19/12/2026",
+   "id": "interno",
+   "nome": "Dados internos da rede (fictícios neste exemplo)",
+   "periodo": "2026",
+   "trecho": "Modelo financeiro da loja-modelo, aba Premissas. Em uso real: arquivo, aba e célula.",
+   "url": ""
+  }
+ ],
+ "meta": {
+  "audiencia": "diretoria",
+  "autor": "Diego Isaac",
+  "cliente": "Rede FarmaVida (empresa fictícia)",
+  "data": "19/12/2026",
+  "decisao": "aprovar ou vetar a expansão",
+  "modo": "criar",
+  "subtitulo": "Decisão de investimento — apresentação à diretoria",
+  "tema": "azul_noturno",
+  "titulo": "Expansão para cidades médias do interior"
+ },
+ "numeros": [
+  {
+   "fonte_id": "abrafarma",
+   "id": "n1",
+   "ilustrativo": true,
+   "rotulo": "Crescimento das vendas no interior, 12 meses até 2026",
+   "slide": "crescimento",
+   "unidade": "%",
+   "valor": 11.4
+  },
+  {
+   "fonte_id": "abrafarma",
+   "id": "n2",
+   "ilustrativo": true,
+   "rotulo": "Crescimento das vendas nas capitais, 12 meses até 2026",
+   "slide": "crescimento",
+   "unidade": "%",
+   "valor": 6.3
+  },
+  {
+   "entradas": [
+    "n1",
+    "n2"
+   ],
+   "formula": "{n1} - {n2}",
+   "id": "n3",
+   "rotulo": "Diferença de crescimento interior × capital, 2026",
+   "slide": "crescimento",
+   "unidade": "p.p.",
+   "valor": 5.1
+  },
+  {
+   "entradas": [
+    "n5",
+    "n6"
+   ],
+   "formula": "{n5} + {n6}",
+   "id": "n4",
+   "rotulo": "Independentes + redes locais, % das lojas em cidades médias",
+   "slide": "concorrencia",
+   "unidade": "%",
+   "valor": 70
+  },
+  {
+   "fonte_id": "sebrae",
+   "id": "n5",
+   "ilustrativo": true,
+   "rotulo": "Participação de farmácias independentes",
+   "slide": "concorrencia",
+   "unidade": "%",
+   "valor": 46
+  },
+  {
+   "fonte_id": "sebrae",
+   "id": "n6",
+   "ilustrativo": true,
+   "rotulo": "Participação de redes locais até 20 lojas",
+   "slide": "concorrencia",
+   "unidade": "%",
+   "valor": 24
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n7",
+   "ilustrativo": true,
+   "rotulo": "Investimento por loja-modelo",
+   "slide": "payback",
+   "unidade": "R$",
+   "valor": 1900000
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n8",
+   "ilustrativo": true,
+   "rotulo": "Geração de caixa mensal média a partir do 2º ano",
+   "slide": "payback",
+   "unidade": "R$/mês",
+   "valor": 56000
+  },
+  {
+   "entradas": [
+    "n7",
+    "n8"
+   ],
+   "estimativa": true,
+   "formula": "{n7} / {n8}",
+   "id": "n9",
+   "premissas": [
+    "Geração de caixa constante a partir do 2º ano; curva de maturação detalhada no slide seguinte",
+    "Sem valor residual do ponto comercial"
+   ],
+   "rotulo": "Payback da loja-modelo",
+   "slide": "payback",
+   "unidade": "meses",
+   "valor": 33.9
+  },
+  {
+   "fonte_id": "interno",
+   "id": "n10",
+   "ilustrativo": true,
+   "rotulo": "Ponto de equilíbrio mensal da loja-modelo",
+   "slide": "curva",
+   "unidade": "R$ mil/mês",
+   "valor": 330
+  }
+ ],
+ "pensamento_governante": "Devemos expandir para cidades médias do interior a partir de 2027, começando por 12 praças onde a concorrência regional é fraca e a loja nova paga o investimento em menos de três anos",
+ "proximos_passos": [
+  {
+   "acao": "Aprovar o piloto em 3 praças e o orçamento de R$ 5,7 milhões",
+   "prazo": "dez/2026",
+   "responsavel": "Diretoria"
+  },
+  {
+   "acao": "Fechar parceria com faculdades de farmácia das praças do piloto",
+   "prazo": "fev/2027",
+   "responsavel": "RH + Expansão"
+  },
+  {
+   "acao": "Assinar os três pontos comerciais do piloto",
+   "prazo": "mar/2027",
+   "responsavel": "Expansão"
+  },
+  {
+   "acao": "Avaliar os gatilhos do piloto e decidir a primeira onda",
+   "prazo": "mês 12 do piloto",
+   "responsavel": "Diretoria"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "O interior cresce mais rápido que a capital"
+  },
+  {
+   "id": "s2",
+   "titulo": "A concorrência ainda é local e fragmentada"
+  },
+  {
+   "id": "s3",
+   "titulo": "A economia da loja fecha em 34 meses"
+  },
+  {
+   "id": "s4",
+   "titulo": "O risco é gente, não demanda"
+  }
+ ],
+ "slides": [
+  {
+   "dados": {
+    "casas_decimais": 1,
+    "categorias": [
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "series": [
+     {
+      "destaque": true,
+      "nome": "Cidades médias do interior",
+      "valores": [
+       9.8,
+       10.6,
+       11.4
+      ]
+     },
+     {
+      "nome": "Capitais e regiões metropolitanas",
+      "valores": [
+       5.9,
+       6.1,
+       6.3
+      ]
+     }
+    ]
+   },
+   "fontes": [
+    "abrafarma",
+    "ibge-pmc"
+   ],
+   "id": "crescimento",
+   "lateral": {
+    "bullets": [
+     "A diferença de 5,1 pontos percentuais em 2026 não é um ano bom: é o terceiro ano seguido de abertura do gap",
+     "Quem cresce no interior hoje captura a praça antes que as grandes redes nacionais cheguem com força"
+    ],
+    "titulo": "O que isso muda"
+   },
+   "secao": "s1",
+   "tipo": "grafico_barras",
+   "titulo_acao": "O interior cresce quase o dobro da capital e já responde pela maior parte do ganho do setor",
+   "unidade": "Crescimento das vendas do varejo farmacêutico, % em 12 meses, 2024–2026"
+  },
+  {
+   "bullets": [
+    "A massa de renda das cidades médias cresceu acima da média nacional nos últimos três anos, com emprego formal puxado por agro, logística e serviços",
+    "A população acima de 60 anos cresce mais rápido no interior, e é quem mais consome medicamento de uso contínuo",
+    "A interiorização do crédito e do e-commerce elevou o padrão de consumo sem elevar na mesma proporção a oferta local de varejo organizado"
+   ],
+   "fontes": [
+    "ibge-pnad",
+    "ibge-censo"
+   ],
+   "id": "motores",
+   "secao": "s1",
+   "tipo": "bullets",
+   "titulo_acao": "Renda, envelhecimento e crédito explicam o ritmo do interior — nenhum dos três depende de um ciclo curto"
+  },
+  {
+   "dados": {
+    "casas_decimais": 0,
+    "categorias": [
+     "Independentes",
+     "Redes locais (até 20 lojas)",
+     "Redes regionais",
+     "Redes nacionais"
+    ],
+    "series": [
+     {
+      "destaque": true,
+      "nome": "Participação",
+      "valores": [
+       46,
+       24,
+       18,
+       12
+      ]
+     }
+    ]
+   },
+   "fontes": [
+    "sebrae",
+    "anvisa"
+   ],
+   "id": "concorrencia",
+   "lateral": {
+    "bullets": [
+     "Independentes e redes locais somam 70% das lojas, mas competem sem escala de compra, sem marca própria forte e sem programa de fidelidade",
+     "A janela é de consolidação: entrar agora é comprar praça barata; entrar depois é disputar com rede nacional"
+    ],
+    "titulo": "Leitura"
+   },
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Nas cidades médias, sete em cada dez farmácias ainda são independentes ou de redes locais pequenas",
+   "unidade": "Participação no número de lojas, % por tipo de operador, cidades de 80 mil a 300 mil habitantes, 2026"
+  },
+  {
+   "fontes": [
+    "ibge-censo",
+    "sebrae"
+   ],
+   "id": "pracas",
+   "lateral": {
+    "bullets": [
+     "Densidade de lojas quase metade da capital indica mercado subatendido, não mercado fraco: a renda per capita das 12 praças está acima da média do estado",
+     "Praça sem hospital regional ou polo de serviços ficou fora, mesmo com população alta"
+    ],
+    "titulo": "Critério"
+   },
+   "secao": "s2",
+   "tabela": {
+    "cabecalhos": [
+     "Recorte",
+     "Praças",
+     "População média",
+     "Lojas por 10 mil hab."
+    ],
+    "larguras": [
+     3,
+     1,
+     1.6,
+     1.8
+    ],
+    "linhas": [
+     [
+      "Piloto (3 praças)",
+      "3",
+      "164 mil",
+      "3,1"
+     ],
+     [
+      "Primeira onda (9 praças)",
+      "9",
+      "142 mil",
+      "3,4"
+     ],
+     [
+      "Capitais onde já operamos",
+      "—",
+      "—",
+      "5,8"
+     ]
+    ]
+   },
+   "tipo": "tabela",
+   "titulo_acao": "Doze praças combinam população, renda e concorrência fraca — são o mapa do piloto e da primeira onda",
+   "unidade": "Critérios de seleção de praças, onda 1 (2027)"
+  },
+  {
+   "fontes": [
+    "interno"
+   ],
+   "id": "payback",
+   "lateral": {
+    "bullets": [
+     "Aluguel por metro quadrado 58% menor que na capital e folha 22% menor para o mesmo quadro",
+     "Faturamento por metro quadrado 18% menor — a conta fecha pelo custo, não pela venda"
+    ],
+    "titulo": "Base da conta"
+   },
+   "numero": {
+    "contexto": "Investimento de R$ 1,9 milhão por loja (obra, estoque inicial e capital de giro) contra geração de caixa média de R$ 56 mil por mês a partir do segundo ano. Na capital, o mesmo formato leva 47 meses, puxado por aluguel e ponto comercial.",
+    "rotulo": "Payback da loja-modelo em cidade média",
+    "valor": "34 meses"
+   },
+   "secao": "s3",
+   "tipo": "numero_grande",
+   "titulo_acao": "A loja-modelo do interior paga o investimento em 34 meses, mesmo faturando menos que a loja da capital"
+  },
+  {
+   "dados": {
+    "casas_decimais": 0,
+    "categorias": [
+     "Mês 6",
+     "Mês 12",
+     "Mês 18",
+     "Mês 24",
+     "Mês 30",
+     "Mês 36"
+    ],
+    "series": [
+     {
+      "destaque": true,
+      "nome": "Faturamento mensal",
+      "valores": [
+       212,
+       298,
+       356,
+       402,
+       431,
+       448
+      ]
+     },
+     {
+      "nome": "Ponto de equilíbrio",
+      "valores": [
+       330,
+       330,
+       330,
+       330,
+       330,
+       330
+      ]
+     }
+    ]
+   },
+   "fontes": [
+    "interno"
+   ],
+   "id": "curva",
+   "lateral": {
+    "bullets": [
+     "Os primeiros 14 meses consomem caixa: abrir 12 lojas de uma vez exige fôlego que o piloto em 3 praças reduz",
+     "A curva pressupõe programa de fidelidade ativo desde a abertura; sem ele, a maturidade atrasa cerca de um ano"
+    ],
+    "titulo": "Implicação"
+   },
+   "secao": "s3",
+   "tipo": "grafico_linha",
+   "titulo_acao": "A loja nova atinge o ponto de equilíbrio no mês 14 e a maturidade de vendas no terceiro ano",
+   "unidade": "Faturamento mensal da loja-modelo, R$ mil, meses desde a abertura"
+  },
+  {
+   "bullets": [
+    "Cada loja precisa de farmacêutico responsável em tempo integral; nas 12 praças, a oferta local cobre menos da metade da necessidade da primeira onda",
+    "Gerente importado da capital custa 30% a mais e gira rápido: nas lojas atuais fora da capital, a rotatividade de gerentes é o dobro da média da rede",
+    "O piloto testa justamente isso: formar gerente local em 6 meses e fechar parceria com faculdades de farmácia da região"
+   ],
+   "fontes": [
+    "caged",
+    "interno"
+   ],
+   "id": "risco-gente",
+   "secao": "s4",
+   "tipo": "bullets",
+   "titulo_acao": "O gargalo da expansão é contratar farmacêutico e gerente locais — demanda não é o problema"
+  },
+  {
+   "fontes": [
+    "interno"
+   ],
+   "id": "gatilhos",
+   "secao": "s4",
+   "tabela": {
+    "cabecalhos": [
+     "Métrica",
+     "Meta do piloto",
+     "Se não bater"
+    ],
+    "larguras": [
+     2.6,
+     1.8,
+     3.4
+    ],
+    "linhas": [
+     [
+      "Faturamento mensal médio",
+      "≥ R$ 300 mil",
+      "Revisar praças e formato antes da onda 1"
+     ],
+     [
+      "Margem bruta",
+      "≥ 28%",
+      "Renegociar mix e marca própria"
+     ],
+     [
+      "Rotatividade de gerentes",
+      "≤ 20% ao ano",
+      "Pausar e redesenhar o modelo de gente"
+     ],
+     [
+      "Payback projetado",
+      "≤ 40 meses",
+      "Não aprovar a primeira onda"
+     ]
+    ]
+   },
+   "tipo": "tabela",
+   "titulo_acao": "A expansão avança por gatilhos: se o piloto não bater as metas, a primeira onda não sai do papel",
+   "unidade": "Gatilhos de decisão do piloto, avaliação no mês 12"
+  }
+ ],
+ "sumario_executivo": [
+  {
+   "secao": "s1",
+   "texto": "O varejo farmacêutico do interior cresce quase o dobro da capital, puxado por renda e envelhecimento da população"
+  },
+  {
+   "secao": "s2",
+   "texto": "Nas cidades de 80 mil a 300 mil habitantes, a concorrência ainda é local e fragmentada — há espaço para uma rede com padrão nacional"
+  },
+  {
+   "secao": "s3",
+   "texto": "A loja-modelo do interior fatura menos por metro quadrado, mas custa muito menos para abrir e operar, e paga em 34 meses"
+  },
+  {
+   "secao": "s4",
+   "texto": "O risco principal é gente, não demanda: sem farmacêutico e gerente locais, a expansão trava — por isso o piloto vem antes da escala"
+  }
+ ]
+}
