@@ -21,8 +21,11 @@ from pathlib import Path
 from pptx import Presentation
 from pptx.chart.data import CategoryChartData
 from pptx.dml.color import RGBColor
-from pptx.enum.chart import XL_CHART_TYPE, XL_LEGEND_POSITION, XL_LABEL_POSITION
+from pptx.enum.chart import (XL_CHART_TYPE, XL_LEGEND_POSITION,
+                             XL_LABEL_POSITION, XL_MARKER_STYLE)
+from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt, Emu
 
 from openpyxl import Workbook
@@ -30,34 +33,50 @@ from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
 # ---------------------------------------------------------------- temas
+# Disciplina de cor: tinta quase preta, UM acento, seu tint de 30% para
+# comparação/contexto, wash de 12% para painéis e dois cinzas. Nenhuma
+# segunda cor de destaque compete com a mensagem.
 TEMAS = {
     "azul_noturno": {
-        "fundo": "FFFFFF", "tinta": "12263A", "suave": "5A6B7B",
-        "destaque": "1F5FA8", "apoio": "B9C9D8", "linha": "D8E1EA",
-        "capa_fundo": "12263A", "capa_tinta": "FFFFFF",
-        "series": ["1F5FA8", "8FA9C4", "C7D5E4", "E0A458"],
+        "fundo": "FFFFFF", "tinta": "101820", "suave": "66727E",
+        "destaque": "1F5FA8", "linha": "D9E0E7",
+        "capa_fundo": "102A43", "capa_tinta": "FFFFFF",
     },
     "grafite": {
-        "fundo": "FFFFFF", "tinta": "1C1C1E", "suave": "6B6B70",
-        "destaque": "B03A2E", "apoio": "C9C9CE", "linha": "E3E3E6",
-        "capa_fundo": "1C1C1E", "capa_tinta": "FFFFFF",
-        "series": ["3A3A3E", "9A9AA0", "CFCFD4", "B03A2E"],
+        "fundo": "FFFFFF", "tinta": "17181A", "suave": "6B6B70",
+        "destaque": "B03A2E", "linha": "E1E1E4",
+        "capa_fundo": "17181A", "capa_tinta": "FFFFFF",
     },
     "verde_mata": {
-        "fundo": "FFFFFF", "tinta": "17352B", "suave": "5F7268",
-        "destaque": "1E7A5A", "apoio": "A9C6B8", "linha": "DCE7E0",
-        "capa_fundo": "17352B", "capa_tinta": "FFFFFF",
-        "series": ["1E7A5A", "7FAE9B", "C2D8CC", "D9A441"],
+        "fundo": "FFFFFF", "tinta": "12211B", "suave": "63736A",
+        "destaque": "1E7A5A", "linha": "DCE5DF",
+        "capa_fundo": "12372A", "capa_tinta": "FFFFFF",
     },
 }
 
 FONTE = "Calibri"
 LARG, ALT = Inches(13.333), Inches(7.5)
-MARGEM = Inches(0.65)
+# Grade fixa (polegadas): margens laterais de 0,55; título entre 0,38 e
+# 1,35; conteúdo até 6,80; rodapé entre 7,02 e 7,30.
+MARGEM = Inches(0.55)
+LARG_UTIL = LARG - 2 * MARGEM
+CONTEUDO_Y = Inches(1.80)
+CONTEUDO_FIM = Inches(6.80)
+RODAPE_Y = Inches(7.02)
 
 
 def cor(hexstr):
     return RGBColor.from_string(hexstr)
+
+
+def mistura(hexstr, percentual, fundo="FFFFFF"):
+    """Mistura uma cor com o fundo: 30 = tint, 12 = wash."""
+    canais = []
+    for i in (0, 2, 4):
+        frente = int(hexstr[i:i + 2], 16)
+        base = int(fundo[i:i + 2], 16)
+        canais.append(round(base + (frente - base) * percentual / 100))
+    return "".join(f"{c:02X}" for c in canais)
 
 
 def fmt_num(valor, casas=1):
@@ -71,7 +90,17 @@ def fmt_num(valor, casas=1):
 class Deck:
     def __init__(self, spec, tema):
         self.spec = spec
-        self.t = TEMAS[tema]
+        self.t = dict(TEMAS[tema])
+        acento = self.t["destaque"]
+        self.t["tint"] = mistura(acento, 30)
+        self.t["wash"] = mistura(acento, 12)
+        self.t["apoio"] = mistura(acento, 38)
+        self.t["cinza"] = "9AA3AB"
+        self.t["cinza_claro"] = "EEF1F3"
+        self.t["series"] = [acento, self.t["tint"], self.t["cinza"],
+                            self.t["linha"]]
+        self.secoes = {s["id"]: s["titulo"]
+                       for s in spec.get("secoes", [])}
         self.prs = Presentation()
         self.prs.slide_width = LARG
         self.prs.slide_height = ALT
@@ -84,7 +113,7 @@ class Deck:
     def novo_slide(self, fundo=None):
         s = self.prs.slides.add_slide(self.branco)
         fundo = fundo or self.t["fundo"]
-        forma = s.shapes.add_shape(1, 0, 0, LARG, ALT)
+        forma = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, 0, 0, LARG, ALT)
         forma.fill.solid()
         forma.fill.fore_color.rgb = cor(fundo)
         forma.line.fill.background()
@@ -92,13 +121,15 @@ class Deck:
         self.pagina += 1
         return s
 
-    def texto(self, slide, x, y, larg, alt, conteudo, tamanho=14,
+    def texto(self, slide, x, y, larg, alt, conteudo, tamanho=13,
               negrito=False, cor_hex=None, alinhamento=PP_ALIGN.LEFT,
-              ancora=MSO_ANCHOR.TOP, espacamento=1.05):
+              ancora=MSO_ANCHOR.TOP, espacamento=1.25):
         caixa = slide.shapes.add_textbox(x, y, larg, alt)
         tf = caixa.text_frame
         tf.word_wrap = True
         tf.vertical_anchor = ancora
+        tf.margin_left = tf.margin_right = 0
+        tf.margin_top = tf.margin_bottom = 0
         linhas = conteudo if isinstance(conteudo, list) else [conteudo]
         for i, linha in enumerate(linhas):
             p = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
@@ -108,6 +139,8 @@ class Deck:
                 trechos = linha.get("trechos", [])
                 p.space_before = Pt(linha.get("antes", 0))
                 p.space_after = Pt(linha.get("depois", 0))
+                if linha.get("espacamento"):
+                    p.line_spacing = linha["espacamento"]
             else:
                 trechos = [{"texto": linha}]
             for tr in trechos:
@@ -120,15 +153,57 @@ class Deck:
                 r.font.color.rgb = cor(tr.get("cor", cor_hex or self.t["tinta"]))
         return caixa
 
-    def regua(self, slide, x, y, larg, cor_hex=None, espessura=1.0):
-        forma = slide.shapes.add_shape(1, x, y, larg, Pt(espessura))
-        forma.fill.solid()
-        forma.fill.fore_color.rgb = cor(cor_hex or self.t["linha"])
-        forma.line.fill.background()
+    def retangulo(self, slide, x, y, larg, alt, preenchimento=None,
+                  borda=None, espessura=0.75, arredondado=False):
+        tipo = (MSO_SHAPE.ROUNDED_RECTANGLE if arredondado
+                else MSO_SHAPE.RECTANGLE)
+        forma = slide.shapes.add_shape(tipo, x, y, larg, alt)
+        if arredondado:
+            try:
+                forma.adjustments[0] = 0.035
+            except Exception:
+                pass
+        if preenchimento:
+            forma.fill.solid()
+            forma.fill.fore_color.rgb = cor(preenchimento)
+        else:
+            forma.fill.background()
+        if borda:
+            forma.line.color.rgb = cor(borda)
+            forma.line.width = Pt(espessura)
+        else:
+            forma.line.fill.background()
         forma.shadow.inherit = False
+        # LibreOffice às vezes reaplica sombra do tema; effectLst vazio
+        # fixa "sem efeito" no XML.
+        sp_pr = forma._element.spPr
+        for antigo in sp_pr.findall(qn("a:effectLst")):
+            sp_pr.remove(antigo)
+        sp_pr.append(sp_pr.makeelement(qn("a:effectLst"), {}))
         return forma
 
-    def rodape(self, slide, slide_spec=None):
+    def regua(self, slide, x, y, larg, cor_hex=None, espessura=0.75):
+        return self.retangulo(slide, x, y, larg, Pt(espessura),
+                              preenchimento=cor_hex or self.t["linha"])
+
+    def pilula(self, slide, x, y, texto, cor_texto=None, fundo=None,
+               tamanho=9):
+        larg = Inches(max(0.72, 0.105 * len(texto) + 0.34))
+        forma = self.retangulo(slide, x, y, larg, Inches(0.30),
+                               preenchimento=fundo or self.t["wash"],
+                               arredondado=True)
+        try:
+            forma.adjustments[0] = 0.5
+        except Exception:
+            pass
+        self.texto(slide, x + Inches(0.08), y + Inches(0.045),
+                   larg - Inches(0.16), Inches(0.22), texto,
+                   tamanho=tamanho, negrito=True,
+                   cor_hex=cor_texto or self.t["destaque"],
+                   alinhamento=PP_ALIGN.CENTER, espacamento=1.0)
+        return larg
+
+    def rodape(self, slide, slide_spec=None, claro=False):
         partes = []
         if slide_spec:
             nomes = []
@@ -146,96 +221,162 @@ class Deck:
             if any(n.get("ilustrativo") for n in self.numeros
                    if n["id"] in ids):
                 partes.append("Números ilustrativos — caso fictício.")
-            if any(n.get("valor") is None for n in self.numeros
-                   if n["id"] in ids):
+            if any(n.get("faltante") or n.get("valor") is None
+                   for n in self.numeros if n["id"] in ids):
                 partes.append("DADO NECESSÁRIO (?) — ver caderno de fontes.")
+        cor_rodape = self.t["apoio"] if claro else self.t["suave"]
+        if not claro:
+            self.regua(slide, MARGEM, RODAPE_Y, LARG_UTIL)
         if partes:
-            self.texto(slide, MARGEM, ALT - Inches(0.52),
-                       LARG - 2 * MARGEM - Inches(0.7), Inches(0.4),
-                       " ".join(partes), tamanho=9, cor_hex=self.t["suave"])
-        self.texto(slide, LARG - MARGEM - Inches(0.6), ALT - Inches(0.52),
-                   Inches(0.6), Inches(0.4), str(self.pagina), tamanho=9,
-                   cor_hex=self.t["suave"], alinhamento=PP_ALIGN.RIGHT)
+            nota = " ".join(partes)
+            self.texto(slide, MARGEM, RODAPE_Y + Inches(0.055),
+                       LARG_UTIL - Inches(0.75), Inches(0.24), nota,
+                       tamanho=7.5 if len(nota) > 155 else 8,
+                       cor_hex=cor_rodape, espacamento=1.0)
+        self.texto(slide, LARG - MARGEM - Inches(0.6),
+                   RODAPE_Y + Inches(0.045), Inches(0.6), Inches(0.24),
+                   str(self.pagina), tamanho=9, cor_hex=cor_rodape,
+                   alinhamento=PP_ALIGN.RIGHT, espacamento=1.0)
 
     # ---------------------------------------------------------- slides
     def capa(self):
         m = self.spec["meta"]
         s = self.novo_slide(fundo=self.t["capa_fundo"])
-        self.regua(s, MARGEM, Inches(1.55), Inches(1.1),
+        eyebrow = " · ".join(x for x in [m.get("cliente"),
+                                         m.get("audiencia")] if x)
+        if eyebrow:
+            self.texto(s, MARGEM, Inches(0.62), LARG_UTIL, Inches(0.3),
+                       eyebrow.upper(), tamanho=11, negrito=True,
+                       cor_hex=self.t["apoio"], espacamento=1.0)
+        self.regua(s, MARGEM, Inches(2.02), Inches(0.72),
                    cor_hex=self.t["destaque"], espessura=3)
-        self.texto(s, MARGEM, Inches(1.85), LARG - 2 * MARGEM, Inches(2.2),
-                   m["titulo"], tamanho=40, negrito=True,
-                   cor_hex=self.t["capa_tinta"], espacamento=1.02)
+        self.texto(s, MARGEM, Inches(2.28), Inches(11.4), Inches(1.9),
+                   m["titulo"], tamanho=44, negrito=True,
+                   cor_hex=self.t["capa_tinta"], espacamento=1.08)
         if m.get("subtitulo"):
-            self.texto(s, MARGEM, Inches(4.15), LARG - 2 * MARGEM,
-                       Inches(1.0), m["subtitulo"], tamanho=18,
-                       cor_hex=self.t["apoio"])
-        rodape = " · ".join(x for x in [m.get("cliente"), m.get("data"),
-                                        m.get("autor")] if x)
-        self.texto(s, MARGEM, ALT - Inches(0.95), LARG - 2 * MARGEM,
-                   Inches(0.5), rodape, tamanho=12, cor_hex=self.t["apoio"])
+            self.texto(s, MARGEM, Inches(4.48), Inches(9.8), Inches(0.75),
+                       m["subtitulo"], tamanho=16,
+                       cor_hex=self.t["apoio"], espacamento=1.25)
+        rodape = " · ".join(x for x in [m.get("data"), m.get("autor")] if x)
+        self.regua(s, MARGEM, RODAPE_Y, LARG_UTIL,
+                   cor_hex=mistura(self.t["capa_tinta"], 28,
+                                   self.t["capa_fundo"]))
+        self.texto(s, MARGEM, RODAPE_Y + Inches(0.07), LARG_UTIL,
+                   Inches(0.25), rodape, tamanho=10,
+                   cor_hex=self.t["apoio"], espacamento=1.0)
 
     def sumario(self):
         s = self.novo_slide()
-        self.texto(s, MARGEM, Inches(0.45), LARG - 2 * MARGEM, Inches(0.5),
-                   "Sumário executivo", tamanho=13, negrito=True,
-                   cor_hex=self.t["destaque"])
-        self.texto(s, MARGEM, Inches(0.9), LARG - 2 * MARGEM, Inches(1.1),
-                   self.spec["pensamento_governante"], tamanho=24,
-                   negrito=True, espacamento=1.08)
-        self.regua(s, MARGEM, Inches(2.15), LARG - 2 * MARGEM)
-        y = 2.45
-        for i, item in enumerate(self.spec["sumario_executivo"], 1):
-            self.texto(s, MARGEM, Inches(y), Inches(0.55), Inches(0.5),
-                       str(i), tamanho=18, negrito=True,
-                       cor_hex=self.t["destaque"])
-            self.texto(s, MARGEM + Inches(0.6), Inches(y + 0.03),
-                       LARG - 2 * MARGEM - Inches(0.6), Inches(0.85),
-                       item["texto"], tamanho=15, espacamento=1.12)
-            y += 0.98
+        self.texto(s, MARGEM, Inches(0.38), LARG_UTIL, Inches(0.25),
+                   "SUMÁRIO EXECUTIVO", tamanho=9, negrito=True,
+                   cor_hex=self.t["destaque"], espacamento=1.0)
+        pensamento = self.spec["pensamento_governante"]
+        tamanho = 25 if len(pensamento) <= 165 else 23 if len(pensamento) <= 200 else 21
+        self.texto(s, MARGEM, Inches(0.66), LARG_UTIL, Inches(1.18),
+                   pensamento, tamanho=tamanho, negrito=True,
+                   espacamento=1.12)
+        itens = self.spec["sumario_executivo"][:6]
+        colunas = 2 if len(itens) <= 4 else 3
+        linhas = (len(itens) + colunas - 1) // colunas
+        gutter = Inches(0.26)
+        larg_card = (LARG_UTIL - gutter * (colunas - 1)) / colunas
+        topo = Inches(2.28)
+        alt_card = (Inches(6.62) - topo - gutter * (linhas - 1)) / linhas
+        for i, item in enumerate(itens):
+            col, lin = i % colunas, i // colunas
+            x = MARGEM + col * (larg_card + gutter)
+            y = topo + lin * (alt_card + gutter)
+            # No máximo dois cartões ganham wash; os demais ficam neutros.
+            fundo = self.t["wash"] if i < 2 else "FFFFFF"
+            self.retangulo(s, x, y, larg_card, alt_card,
+                           preenchimento=fundo, borda=self.t["linha"],
+                           arredondado=True)
+            self.pilula(s, x + Inches(0.24), y + Inches(0.22),
+                        f"{i + 1:02d}", fundo="FFFFFF" if i < 2
+                        else self.t["wash"])
+            self.texto(s, x + Inches(0.24), y + Inches(0.72),
+                       larg_card - Inches(0.48), alt_card - Inches(0.92),
+                       item["texto"], tamanho=13.5 if colunas == 2 else 12,
+                       espacamento=1.28)
         self.rodape(s)
 
     def divisor(self, numero, titulo):
         s = self.novo_slide(fundo=self.t["capa_fundo"])
-        self.texto(s, MARGEM, Inches(2.6), Inches(2), Inches(1),
-                   f"{numero:02d}", tamanho=44, negrito=True,
-                   cor_hex=self.t["destaque"])
-        self.texto(s, MARGEM, Inches(3.7), LARG - 2 * MARGEM, Inches(1.4),
-                   titulo, tamanho=30, negrito=True,
-                   cor_hex=self.t["capa_tinta"], espacamento=1.05)
-        self.rodape(s)
+        self.texto(s, MARGEM, Inches(4.18), LARG_UTIL, Inches(0.3),
+                   f"{numero:02d} — SEÇÃO", tamanho=11, negrito=True,
+                   cor_hex=self.t["apoio"], espacamento=1.0)
+        self.regua(s, MARGEM, Inches(4.58), Inches(0.72),
+                   cor_hex=self.t["destaque"], espessura=3)
+        self.texto(s, MARGEM, Inches(4.82), Inches(11.6), Inches(1.55),
+                   titulo, tamanho=40, negrito=True,
+                   cor_hex=self.t["capa_tinta"], espacamento=1.08)
+        self.rodape(s, claro=True)
 
-    def cabecalho(self, s, slide_spec):
-        self.texto(s, MARGEM, Inches(0.42), LARG - 2 * MARGEM, Inches(1.25),
-                   slide_spec["titulo_acao"], tamanho=23, negrito=True,
-                   espacamento=1.08)
-        if slide_spec.get("unidade"):
-            self.texto(s, MARGEM, Inches(1.62), LARG - 2 * MARGEM,
-                       Inches(0.35), slide_spec["unidade"], tamanho=11,
-                       cor_hex=self.t["suave"], )
-        self.regua(s, MARGEM, Inches(2.02), LARG - 2 * MARGEM)
+    def cabecalho(self, s, slide_spec, eyebrow=None):
+        if eyebrow is None:
+            eyebrow = slide_spec.get("eyebrow") or self.secoes.get(
+                slide_spec.get("secao"), "")
+        if eyebrow:
+            self.texto(s, MARGEM, Inches(0.38), LARG_UTIL, Inches(0.24),
+                       str(eyebrow).upper(), tamanho=9, negrito=True,
+                       cor_hex=self.t["destaque"], espacamento=1.0)
+        self.texto(s, MARGEM, Inches(0.60), LARG_UTIL, Inches(0.74),
+                   slide_spec["titulo_acao"], tamanho=26, negrito=True,
+                   espacamento=1.0)
+        subtitulo = slide_spec.get("subtitulo") or slide_spec.get("unidade")
+        if subtitulo:
+            self.texto(s, MARGEM, Inches(1.43), LARG_UTIL, Inches(0.28),
+                       subtitulo, tamanho=12.5, cor_hex=self.t["suave"],
+                       espacamento=1.1)
+        else:
+            self.regua(s, MARGEM, Inches(1.42), LARG_UTIL)
+        return CONTEUDO_Y
 
     def lateral(self, s, slide_spec, x, larg):
         lat = slide_spec.get("lateral")
         if not lat:
             return
-        self.regua(s, x, Inches(2.3), Pt(2.5), cor_hex=self.t["destaque"])
-        # régua vertical fina
-        forma = s.shapes.add_shape(1, x, Inches(2.3), Pt(2.5), Inches(4.2))
-        forma.fill.solid()
-        forma.fill.fore_color.rgb = cor(self.t["destaque"])
-        forma.line.fill.background()
-        forma.shadow.inherit = False
+        y, alt = CONTEUDO_Y, CONTEUDO_FIM - CONTEUDO_Y
+        self.retangulo(s, x, y, larg, alt, preenchimento=self.t["wash"],
+                       arredondado=True)
+        self.retangulo(s, x, y, larg, Pt(3),
+                       preenchimento=self.t["destaque"])
         linhas = []
         if lat.get("titulo"):
-            linhas.append({"trechos": [{"texto": lat["titulo"],
-                                        "negrito": True, "tamanho": 14}],
-                           "depois": 8})
+            linhas.append({"trechos": [{"texto": lat["titulo"].upper(),
+                                        "negrito": True, "tamanho": 11,
+                                        "cor": self.t["destaque"]}],
+                           "depois": 12, "espacamento": 1.15})
         for b in lat.get("bullets", []):
-            linhas.append({"trechos": [{"texto": "—  " + b, "tamanho": 12.5}],
-                           "depois": 7})
-        self.texto(s, x + Inches(0.28), Inches(2.3), larg - Inches(0.28),
-                   Inches(4.3), linhas, espacamento=1.14)
+            linhas.append({"trechos": [{"texto": "—  " + b,
+                                        "tamanho": 11.5}],
+                           "depois": 10, "espacamento": 1.28})
+        self.texto(s, x + Inches(0.26), y + Inches(0.28),
+                   larg - Inches(0.52), alt - Inches(0.52), linhas)
+
+    def _grafico_sem_moldura(self, graf):
+        """Remove borda/fundo do chart e da área de plotagem via XML."""
+        espaco = graf._chartSpace
+        for tag in ("c:spPr",):
+            for el in espaco.findall(qn(tag)):
+                espaco.remove(el)
+        # <c:spPr> precisa vir depois de <c:chart>; anexar ao fim é válido
+        # na ordem do schema quando txPr/externalData estão ausentes.
+        sp = espaco.makeelement(qn("c:spPr"), {})
+        preenchimento = sp.makeelement(qn("a:noFill"), {})
+        linha = sp.makeelement(qn("a:ln"), {})
+        linha.append(linha.makeelement(qn("a:noFill"), {}))
+        sp.append(preenchimento)
+        sp.append(linha)
+        espaco.append(sp)
+        area = espaco.find(".//" + qn("c:plotArea"))
+        if area is not None:
+            sp_area = area.makeelement(qn("c:spPr"), {})
+            sp_area.append(sp_area.makeelement(qn("a:noFill"), {}))
+            linha_area = sp_area.makeelement(qn("a:ln"), {})
+            linha_area.append(linha_area.makeelement(qn("a:noFill"), {}))
+            sp_area.append(linha_area)
+            area.append(sp_area)
 
     def grafico(self, s, slide_spec, x, y, larg, alt):
         dados = slide_spec["dados"]
@@ -245,82 +386,198 @@ class Deck:
             cd.add_series(serie["nome"],
                           [v if v is not None else 0
                            for v in serie["valores"]])
-        tipo = (XL_CHART_TYPE.LINE_MARKERS
-                if slide_spec["tipo"] == "grafico_linha"
+        eh_linha = slide_spec["tipo"] == "grafico_linha"
+        tipo = (XL_CHART_TYPE.LINE_MARKERS if eh_linha
                 else XL_CHART_TYPE.COLUMN_CLUSTERED)
         forma = s.shapes.add_chart(tipo, x, y, larg, alt, cd)
         graf = forma.chart
         graf.has_title = False
-        graf.has_legend = len(dados["series"]) > 1
+        # Rótulo direto dispensa legenda; ela só aparece com 3+ séries.
+        graf.has_legend = len(dados["series"]) >= 3
         if graf.has_legend:
             graf.legend.position = XL_LEGEND_POSITION.BOTTOM
             graf.legend.include_in_layout = False
-            graf.legend.font.size = Pt(10)
+            graf.legend.font.size = Pt(9)
             graf.legend.font.name = FONTE
+            graf.legend.font.color.rgb = cor(self.t["suave"])
+        elif len(dados["series"]) == 2:
+            # Nome da série junto ao gráfico, sem caixa de legenda.
+            dx = x
+            for i, meta in enumerate(dados["series"]):
+                cor_serie = (self.t["destaque"] if meta.get("destaque")
+                             else self.t["series"][i % len(self.t["series"])])
+                self.retangulo(s, dx, y - Inches(0.30), Inches(0.22),
+                               Pt(3), preenchimento=cor_serie)
+                larg_nome = Inches(0.16 + 0.082 * len(meta["nome"]))
+                self.texto(s, dx + Inches(0.30), y - Inches(0.39),
+                           larg_nome, Inches(0.24), meta["nome"],
+                           tamanho=9.5, negrito=bool(meta.get("destaque")),
+                           cor_hex=self.t["tinta"], espacamento=1.0)
+                dx += Inches(0.42) + larg_nome
+
         eixo_cat = graf.category_axis
-        eixo_cat.tick_labels.font.size = Pt(10.5)
+        eixo_cat.has_major_gridlines = False
+        eixo_cat.has_minor_gridlines = False
+        eixo_cat.tick_labels.font.size = Pt(10)
         eixo_cat.tick_labels.font.name = FONTE
-        eixo_cat.format.line.color.rgb = cor(self.t["linha"])
+        eixo_cat.tick_labels.font.color.rgb = cor(self.t["suave"])
+        eixo_cat.format.line.color.rgb = cor(self.t["cinza"])
+        eixo_cat.format.line.width = Pt(0.75)
+
         eixo_val = graf.value_axis
-        eixo_val.has_major_gridlines = True
-        eixo_val.major_gridlines.format.line.color.rgb = cor(self.t["linha"])
-        eixo_val.tick_labels.font.size = Pt(9.5)
+        # Com cada ponto rotulado, grade e escala viram ruído.
+        eixo_val.has_major_gridlines = False
+        eixo_val.has_minor_gridlines = False
+        eixo_val.visible = False
+        eixo_val.tick_labels.font.size = Pt(9)
         eixo_val.tick_labels.font.name = FONTE
-        eixo_val.tick_labels.number_format = '#.##0'
+        eixo_val.tick_labels.font.color.rgb = cor(self.t["suave"])
         if dados.get("maximo"):
             eixo_val.maximum_scale = dados["maximo"]
+        else:
+            valores = [v for serie in dados["series"]
+                       for v in serie["valores"] if v is not None]
+            if valores and min(valores) >= 0:
+                eixo_val.minimum_scale = 0
+                # Folga para o rótulo acima da maior barra/ponto.
+                eixo_val.maximum_scale = max(valores) * 1.14
+
+        if not eh_linha:
+            graf.plots[0].gap_width = {2: 115, 3: 92, 4: 76}.get(
+                len(dados["categorias"]), 58)
+            graf.plots[0].overlap = -10
+
         casas = dados.get("casas_decimais", 1)
+        formato = '[$-pt-BR]#,##0' + ('.' + '0' * casas if casas else '')
+        maximo = max([v for serie in dados["series"]
+                      for v in serie["valores"] if v is not None],
+                     default=0)
         for i, serie in enumerate(graf.series):
             meta = dados["series"][i]
-            cor_serie = (self.t["destaque"] if meta.get("destaque")
-                         else self.t["series"][i % len(self.t["series"])])
-            if slide_spec["tipo"] == "grafico_linha":
+            if meta.get("destaque"):
+                cor_serie = self.t["destaque"]
+            elif len(dados["series"]) == 1:
+                cor_serie = self.t["destaque"]
+            else:
+                cor_serie = self.t["series"][i % len(self.t["series"])]
+                if cor_serie == self.t["destaque"]:
+                    cor_serie = self.t["tint"]
+            if eh_linha:
                 serie.format.line.color.rgb = cor(cor_serie)
-                serie.format.line.width = Pt(2.75 if meta.get("destaque")
+                serie.format.line.width = Pt(2.5 if meta.get("destaque")
                                              else 1.75)
                 serie.smooth = False
+                marcador = serie.marker
+                marcador.style = XL_MARKER_STYLE.CIRCLE
+                marcador.size = 5
+                marcador.format.fill.solid()
+                marcador.format.fill.fore_color.rgb = cor(cor_serie)
+                marcador.format.line.color.rgb = cor("FFFFFF")
+                marcador.format.line.width = Pt(1)
             else:
                 serie.format.fill.solid()
                 serie.format.fill.fore_color.rgb = cor(cor_serie)
+                serie.format.line.fill.background()
             serie.has_data_labels = True
             rot = serie.data_labels
-            rot.font.size = Pt(10)
+            rot.show_value = True
+            rot.show_category_name = False
+            rot.show_series_name = False
+            rot.show_legend_key = False
+            rot.show_leader_lines = False
+            rot.font.size = Pt(11)
             rot.font.name = FONTE
-            rot.font.bold = bool(meta.get("destaque"))
+            rot.font.bold = bool(meta.get("destaque")
+                                 or len(dados["series"]) == 1)
             rot.font.color.rgb = cor(self.t["tinta"])
-            rot.number_format = '#.##0' + (',' + '0' * casas if casas else '')
-            if slide_spec["tipo"] != "grafico_linha":
-                rot.position = XL_LABEL_POSITION.OUTSIDE_END
+            rot.number_format = formato
+            rot.number_format_is_linked = False
+            rot.position = (XL_LABEL_POSITION.ABOVE if eh_linha
+                            else XL_LABEL_POSITION.OUTSIDE_END)
+            if not eh_linha:
+                # Barra alta o bastante recebe o valor dentro, em branco;
+                # barra baixa mantém o valor acima, em tinta.
+                for ponto, valor in zip(serie.points, meta["valores"]):
+                    if valor is None or not maximo:
+                        continue
+                    if valor >= maximo * 0.42:
+                        rotulo = ponto.data_label
+                        rotulo.position = XL_LABEL_POSITION.INSIDE_END
+                        rotulo.font.size = Pt(11)
+                        rotulo.font.name = FONTE
+                        rotulo.font.bold = True
+                        rotulo.font.color.rgb = cor("FFFFFF")
+                        rotulo.number_format = formato
+                        rotulo.number_format_is_linked = False
+                        d_lbl = rotulo._dLbl
+                        for antigo in d_lbl.findall(qn("c:numFmt")):
+                            d_lbl.remove(antigo)
+                        num_fmt = d_lbl.makeelement(
+                            qn("c:numFmt"),
+                            {"formatCode": formato, "sourceLinked": "0"})
+                        d_lbl.insert(0, num_fmt)
+        self._grafico_sem_moldura(graf)
         return forma
+
+    def _bordas_celula(self, celula, cor_hex, espessura=0.5):
+        tc_pr = celula._tc.get_or_add_tcPr()
+        for lado in ("a:lnL", "a:lnR", "a:lnT", "a:lnB"):
+            for antigo in tc_pr.findall(qn(lado)):
+                tc_pr.remove(antigo)
+            ln = tc_pr.makeelement(qn(lado), {"w": str(int(espessura * 12700)),
+                                               "cap": "flat"})
+            fill = ln.makeelement(qn("a:solidFill"), {})
+            cor_el = fill.makeelement(qn("a:srgbClr"), {"val": cor_hex})
+            fill.append(cor_el)
+            ln.append(fill)
+            tc_pr.append(ln)
 
     def conteudo(self, slide_spec):
         s = self.novo_slide()
         self.cabecalho(s, slide_spec)
         tem_lateral = bool(slide_spec.get("lateral"))
-        larg_corpo = (Inches(8.1) if tem_lateral
-                      else LARG - 2 * MARGEM)
+        larg_corpo = Inches(8.62) if tem_lateral else LARG_UTIL
         tipo = slide_spec["tipo"]
         if tipo in ("grafico_barras", "grafico_linha"):
-            self.grafico(s, slide_spec, MARGEM, Inches(2.3),
-                         larg_corpo, Inches(4.35))
+            # Sem lateral, o gráfico respira no centro da grade.
+            x = MARGEM if tem_lateral else MARGEM + Inches(0.55)
+            larg = larg_corpo if tem_lateral else LARG_UTIL - Inches(1.1)
+            duas_series = len(slide_spec["dados"]["series"]) == 2
+            self.grafico(s, slide_spec, x,
+                         Inches(2.10 if duas_series else 2.00), larg,
+                         Inches(4.48 if duas_series else 4.62))
         elif tipo == "numero_grande":
             n = slide_spec["numero"]
-            self.texto(s, MARGEM, Inches(2.7), larg_corpo, Inches(1.6),
-                       n["valor"], tamanho=72, negrito=True,
-                       cor_hex=self.t["destaque"])
-            self.texto(s, MARGEM, Inches(4.45), larg_corpo, Inches(0.6),
-                       n["rotulo"], tamanho=17, negrito=True)
+            self.retangulo(s, MARGEM, Inches(2.02), Pt(4), Inches(2.55),
+                           preenchimento=self.t["destaque"])
+            x = MARGEM + Inches(0.42)
+            larg = larg_corpo - Inches(0.42)
+            self.texto(s, x, Inches(1.96), larg, Inches(1.05),
+                       n["valor"], tamanho=54, negrito=True,
+                       cor_hex=self.t["destaque"], espacamento=1.0)
+            y = Inches(3.12)
+            if n.get("delta"):
+                larg_pilula = self.pilula(s, x, y, n["delta"])
+                y += Inches(0.48)
+            self.texto(s, x, y, min(larg, Inches(7.6)), Inches(0.62),
+                       n["rotulo"], tamanho=13, negrito=True,
+                       espacamento=1.22)
             if n.get("contexto"):
-                self.texto(s, MARGEM, Inches(5.1), larg_corpo, Inches(1.1),
-                           n["contexto"], tamanho=13.5,
-                           cor_hex=self.t["suave"], espacamento=1.2)
+                self.texto(s, x, y + Inches(0.72),
+                           min(larg, Inches(7.6)), Inches(1.25),
+                           n["contexto"], tamanho=12.5,
+                           cor_hex=self.t["suave"], espacamento=1.32)
         elif tipo == "tabela":
             tab = slide_spec["tabela"]
             linhas = [tab["cabecalhos"]] + tab["linhas"]
+            alt_linha = min(0.62, 4.55 / max(1, len(linhas)))
             forma = s.shapes.add_table(len(linhas), len(tab["cabecalhos"]),
-                                       MARGEM, Inches(2.35), larg_corpo,
-                                       Inches(0.42 * len(linhas)))
+                                       MARGEM, Inches(1.88), larg_corpo,
+                                       Inches(alt_linha * len(linhas)))
             tabela = forma.table
+            # Sem banding/estilo padrão: só hairlines e wash alternado.
+            tabela.first_row = False
+            tabela.horz_banding = False
             larguras = tab.get("larguras")
             if larguras:
                 total = sum(larguras)
@@ -328,34 +585,50 @@ class Deck:
                     tabela.columns[j].width = Emu(
                         int(larg_corpo * w / total))
             for i, linha in enumerate(linhas):
+                tabela.rows[i].height = Inches(alt_linha)
                 for j, celula in enumerate(linha):
                     c = tabela.cell(i, j)
-                    c.text = str(celula)
+                    c.text = str(celula).upper() if i == 0 else str(celula)
                     c.vertical_anchor = MSO_ANCHOR.MIDDLE
-                    c.margin_left = Inches(0.12)
-                    c.margin_right = Inches(0.08)
-                    for p in c.text_frame.paragraphs:
-                        p.alignment = (PP_ALIGN.LEFT if j == 0
-                                       else PP_ALIGN.RIGHT)
-                        for r in p.runs:
+                    c.margin_left = Inches(0.14)
+                    c.margin_right = Inches(0.10)
+                    c.margin_top = Inches(0.03)
+                    c.margin_bottom = Inches(0.03)
+                    for par in c.text_frame.paragraphs:
+                        par.alignment = (PP_ALIGN.LEFT if j == 0
+                                         else PP_ALIGN.RIGHT)
+                        par.line_spacing = 1.12
+                        for r in par.runs:
                             r.font.name = FONTE
-                            r.font.size = Pt(12.5)
+                            r.font.size = Pt(10 if i == 0 else 12)
                             r.font.bold = (i == 0)
                             r.font.color.rgb = cor(
-                                "FFFFFF" if i == 0 else self.t["tinta"])
+                                self.t["suave"] if i == 0
+                                else self.t["tinta"])
                     c.fill.solid()
                     c.fill.fore_color.rgb = cor(
-                        self.t["tinta"] if i == 0
-                        else ("F2F5F8" if i % 2 == 0 else "FFFFFF"))
+                        "FFFFFF" if i == 0
+                        else (self.t["wash"] if i % 2 == 0
+                              else "FFFFFF"))
+                    self._bordas_celula(c, self.t["linha"])
+            self.regua(s, MARGEM, Inches(1.88 + alt_linha), larg_corpo,
+                       cor_hex=self.t["cinza"], espessura=1)
         elif tipo == "bullets":
-            linhas = [{"trechos": [{"texto": "—  " + b, "tamanho": 15}],
-                       "depois": 12}
-                      for b in slide_spec.get("bullets", [])]
-            self.texto(s, MARGEM, Inches(2.45), larg_corpo, Inches(4.2),
-                       linhas, espacamento=1.2)
+            bullets = slide_spec.get("bullets", [])
+            y = 1.86
+            alt_item = min(0.94, 4.72 / max(1, len(bullets)))
+            for i, b in enumerate(bullets, 1):
+                self.pilula(s, MARGEM, Inches(y + 0.03), f"{i:02d}")
+                self.texto(s, MARGEM + Inches(0.92), Inches(y),
+                           larg_corpo - Inches(0.92),
+                           Inches(alt_item - 0.16), b, tamanho=13,
+                           espacamento=1.28)
+                y += alt_item
+                if i < len(bullets):
+                    self.regua(s, MARGEM, Inches(y - 0.10), larg_corpo)
         if tem_lateral:
-            self.lateral(s, slide_spec, MARGEM + Inches(8.45),
-                         LARG - MARGEM - (MARGEM + Inches(8.45)))
+            self.lateral(s, slide_spec, MARGEM + Inches(8.98),
+                         LARG_UTIL - Inches(8.98))
         self.rodape(s, slide_spec)
 
     def proximos_passos(self):
@@ -363,43 +636,53 @@ class Deck:
         if not passos:
             return
         s = self.novo_slide()
-        self.texto(s, MARGEM, Inches(0.45), LARG - 2 * MARGEM, Inches(0.6),
-                   "Próximos passos", tamanho=24, negrito=True)
-        self.regua(s, MARGEM, Inches(1.25), LARG - 2 * MARGEM)
-        y = 1.7
-        for p in passos:
-            self.texto(s, MARGEM, Inches(y), Inches(7.6), Inches(0.8),
-                       p["acao"], tamanho=15, espacamento=1.15)
-            self.texto(s, Inches(8.6), Inches(y), Inches(2.2), Inches(0.5),
-                       p.get("responsavel", ""), tamanho=13,
-                       cor_hex=self.t["suave"])
-            self.texto(s, Inches(10.9), Inches(y), Inches(1.8), Inches(0.5),
-                       p.get("prazo", ""), tamanho=13, negrito=True,
-                       cor_hex=self.t["destaque"],
-                       alinhamento=PP_ALIGN.RIGHT)
-            y += 0.92
+        self.cabecalho(s, {"titulo_acao": "Próximos passos"},
+                       eyebrow="Decisão e responsáveis")
+        y = 1.86
+        alt_item = min(1.02, 4.72 / max(1, len(passos)))
+        for i, p in enumerate(passos, 1):
+            self.pilula(s, MARGEM, Inches(y + 0.03), f"{i:02d}")
+            self.texto(s, MARGEM + Inches(0.92), Inches(y), Inches(6.7),
+                       Inches(alt_item - 0.16), p["acao"], tamanho=13.5,
+                       espacamento=1.26)
+            self.texto(s, Inches(8.55), Inches(y + 0.02), Inches(2.15),
+                       Inches(0.55), p.get("responsavel", ""), tamanho=11.5,
+                       cor_hex=self.t["suave"], espacamento=1.2)
+            if p.get("prazo"):
+                texto_prazo = p["prazo"]
+                larg_p = Inches(max(0.9, 0.105 * len(texto_prazo) + 0.34))
+                self.pilula(s, LARG - MARGEM - larg_p, Inches(y),
+                            texto_prazo)
+            y += alt_item
+            if i < len(passos):
+                self.regua(s, MARGEM, Inches(y - 0.12), LARG_UTIL)
         self.rodape(s)
 
     def apendice_fontes(self):
         if not self.spec.get("fontes"):
             return
         s = self.novo_slide()
-        self.texto(s, MARGEM, Inches(0.45), LARG - 2 * MARGEM, Inches(0.6),
-                   "Apêndice — fontes", tamanho=24, negrito=True)
-        self.regua(s, MARGEM, Inches(1.25), LARG - 2 * MARGEM)
-        linhas = []
-        for f in self.spec["fontes"]:
-            trecho = f["nome"]
-            if f.get("periodo"):
-                trecho += f", {f['periodo']}"
-            if f.get("url"):
-                trecho += f" — {f['url']}"
-            if f.get("acesso"):
-                trecho += f" (acesso em {f['acesso']})"
-            linhas.append({"trechos": [{"texto": "—  " + trecho,
-                                        "tamanho": 11.5}], "depois": 6})
-        self.texto(s, MARGEM, Inches(1.55), LARG - 2 * MARGEM, Inches(5.2),
-                   linhas, espacamento=1.15)
+        self.cabecalho(s, {"titulo_acao": "Apêndice — fontes"},
+                       eyebrow="Rastreabilidade")
+        fontes = self.spec["fontes"]
+        meio = (len(fontes) + 1) // 2
+        colunas = [fontes[:meio], fontes[meio:]]
+        larg_col = (LARG_UTIL - Inches(0.42)) / 2
+        for col, grupo in enumerate(colunas):
+            x = MARGEM + col * (larg_col + Inches(0.42))
+            linhas = []
+            for f in grupo:
+                trecho = f["nome"]
+                if f.get("periodo"):
+                    trecho += f", {f['periodo']}"
+                if f.get("url"):
+                    trecho += f" — {f['url']}"
+                if f.get("acesso"):
+                    trecho += f" (acesso em {f['acesso']})"
+                linhas.append({"trechos": [{"texto": "—  " + trecho,
+                                            "tamanho": 11}],
+                               "depois": 9, "espacamento": 1.22})
+            self.texto(s, x, Inches(1.86), larg_col, Inches(4.72), linhas)
         self.rodape(s)
 
     def montar(self):

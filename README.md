@@ -119,7 +119,7 @@ De fontes públicas e primárias, escolhidas conforme a pergunta: IBGE para popu
 
 ## Para quem quer olhar por dentro
 
-A skill mora em [`skills/contrate-um-consultor/`](skills/contrate-um-consultor/SKILL.md): o fluxo completo está no `SKILL.md`, e as referências explicam as regras de cada slide, como montar a história, o guia de fontes brasileiras, o estilo em português e o formato do arquivo que gera tudo. Os temas visuais são três, sóbrios e sem identidade de nenhuma consultoria real: `azul_noturno`, `grafite` e `verde_mata`.
+A skill mora em [`skills/contrate-um-consultor/`](skills/contrate-um-consultor/SKILL.md): o fluxo completo está no `SKILL.md`, e as referências explicam as regras de cada slide, como montar a história, o guia de fontes brasileiras, o estilo em português e o formato do arquivo que gera tudo. Os temas visuais são três, sóbrios e sem identidade de nenhuma consultoria real: `azul_noturno`, `grafite` e `verde_mata`. O desenho segue grade fixa, um acento por deck, gráfico rotulado direto sem legenda e fonte no rodapé de cada slide — sistema documentado em `references/estilo.md`, com referências de composição estudadas no Deck.Gallery.
 
 ## Inspiração e atribuição
 

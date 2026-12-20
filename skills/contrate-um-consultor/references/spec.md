@@ -44,13 +44,14 @@ gera o `.pptx` e o `-fontes.xlsx` com o mesmo nome-base do arquivo
 Campos comuns: `id`, `secao`, `tipo`, `titulo_acao`, `unidade` (linha sob
 o título), `fontes` (ids das fontes do rodapé), `lateral` opcional
 (`{"titulo": "...", "bullets": ["...", "..."]}` — interpreta o exhibit,
-não repete).
+não repete). Opcionais visuais: `eyebrow` (sobrescreve o nome da seção
+acima do título) e `subtitulo` (sobrescreve a linha de unidade).
 
 | `tipo` | Corpo |
 |---|---|
 | `grafico_barras` | `dados: {categorias: [...], series: [{nome, valores: [...], destaque: true}], casas_decimais: 1, maximo: 100}` |
 | `grafico_linha` | idem |
-| `numero_grande` | `numero: {valor: "R$ 48 mi", rotulo: "...", contexto: "..."}` |
+| `numero_grande` | `numero: {valor: "R$ 48 mi", rotulo: "...", contexto: "...", delta: "+12% no ano"}` (`delta` opcional, vira pílula) |
 | `tabela` | `tabela: {cabecalhos: [...], linhas: [[...]], larguras: [3,1,1]}` |
 | `bullets` | `bullets: ["frase completa...", "..."]` |
 
