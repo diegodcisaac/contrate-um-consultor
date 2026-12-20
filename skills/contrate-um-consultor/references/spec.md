@@ -98,9 +98,9 @@ Variantes:
   (obrigatório) e, quando possível, `formula`.
 - **Ilustrativo:** `"ilustrativo": true` — caso fictício ou exemplo; o
   rodapé do slide avisa.
-- **Faltante ("?"):** `"valor": null` + `rotulo` dizendo qual dado é
-  necessário. No modo `fantasma` é o esperado; nos outros, o slide ganha
-  o selo "ILUSTRATIVO — DADO NECESSÁRIO".
+- **Faltante ("?"):** `"valor": null` + `"faltante": true` + `rotulo`
+  dizendo qual dado é necessário. No modo `fantasma` é o esperado; nos
+  outros, o rodapé do slide ganha o aviso "DADO NECESSÁRIO (?)".
 
 ## O que o check.py cobra
 

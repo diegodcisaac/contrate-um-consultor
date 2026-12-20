@@ -148,7 +148,7 @@ class Deck:
                 partes.append("Números ilustrativos — caso fictício.")
             if any(n.get("valor") is None for n in self.numeros
                    if n["id"] in ids):
-                partes.append("ILUSTRATIVO — DADO NECESSÁRIO")
+                partes.append("DADO NECESSÁRIO (?) — ver caderno de fontes.")
         if partes:
             self.texto(slide, MARGEM, ALT - Inches(0.52),
                        LARG - 2 * MARGEM - Inches(0.7), Inches(0.4),
@@ -494,6 +494,7 @@ def montar_planilha(spec):
         for n in [x for x in numeros if x.get("slide") == sl["id"]]:
             f = fontes.get(n.get("fonte_id") or "", {})
             tipo = ("calculado" if n.get("formula")
+                    else "faltante (?)" if n.get("faltante")
                     else "ilustrativo" if n.get("ilustrativo")
                     else "estimativa" if n.get("estimativa") else "fonte")
             valores = [n["id"], n["rotulo"], None, n.get("unidade", ""),

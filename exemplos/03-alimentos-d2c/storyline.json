@@ -1,484 +1,583 @@
 {
- "meta": {
-  "titulo": "Entrar no canal digital direto ao consumidor?",
-  "subtitulo": "Decisão de canal — apresentação ao conselho",
-  "cliente": "Alimentos Serra Alta (empresa fictícia)",
-  "data": "19/12/2026",
-  "autor": "Diego Isaac",
-  "tema": "verde_mata",
-  "modo": "criar",
-  "audiencia": "conselho",
-  "decisao": "aprovar piloto de D2C com teto de investimento"
- },
- "pensamento_governante": "Devemos entrar no digital direto ao consumidor como piloto controlado, não como canal principal: o D2C entrega margem e dado do consumidor, mas só fecha a conta em cestas acima de R$ 180 e sem canibalizar o varejo que paga a fábrica hoje",
- "sumario_executivo": [
-  {
-   "texto": "A compra de alimentos pela internet deixou de ser nicho e cresce dois dígitos ao ano, mesmo com a base ainda pequena",
-   "secao": "s1"
+  "meta": {
+    "titulo": "Entrar no canal direto sem brigar com o varejo?",
+    "subtitulo": "Decisão de canal — apresentação ao conselho",
+    "cliente": "Indústria de alimentos (empresa genérica; dados de mercado reais)",
+    "data": "19/12/2026",
+    "autor": "Diego Isaac",
+    "tema": "verde_mata",
+    "modo": "criar",
+    "audiencia": "conselho",
+    "decisao": "aprovar piloto D2C com teto de investimento"
   },
-  {
-   "texto": "Nossa margem no varejo tradicional vem sendo comprimida por três anos seguidos — depender de um canal só ficou caro",
-   "secao": "s2"
-  },
-  {
-   "texto": "O D2C só fecha a conta em cesta alta e assinatura; pedido avulso pequeno destrói margem com frete e mídia",
-   "secao": "s3"
-  },
-  {
-   "texto": "O piloto de seis meses testa as duas hipóteses com teto de R$ 2,4 milhões e gatilhos claros de continuar ou parar",
-   "secao": "s4"
-  }
- ],
- "secoes": [
-  {
-   "id": "s1",
-   "titulo": "O canal digital virou estrutural"
-  },
-  {
-   "id": "s2",
-   "titulo": "Depender só do varejo ficou caro"
-  },
-  {
-   "id": "s3",
-   "titulo": "A conta do D2C tem condição"
-  },
-  {
-   "id": "s4",
-   "titulo": "Piloto controlado, decisão com gatilho"
-  }
- ],
- "slides": [
-  {
-   "id": "mercado",
-   "secao": "s1",
-   "tipo": "grafico_barras",
-   "titulo_acao": "Alimentos pela internet crescem dois dígitos ao ano e já movem uma fatia relevante do consumo urbano",
-   "unidade": "Crescimento das vendas on-line de alimentos e bebidas, % ao ano, 2023–2026",
-   "dados": {
-    "categorias": [
-     "2023",
-     "2024",
-     "2025",
-     "2026"
-    ],
-    "series": [
-     {
-      "nome": "Crescimento anual",
-      "valores": [
-       18,
-       16,
-       15,
-       14
+  "pensamento_governante": "Devemos aprovar um piloto de canal direto com teto de investimento: o online de alimentos ainda é 1,4% do valor, mas cresce 25% ao ano — entrar pequeno agora compra aprendizado sem ameaçar o varejo que paga as contas",
+  "sumario_executivo": [
+    {
+      "texto": "A indústria fatura R$ 1,388 trilhão e o varejo concentra o canal: os 10 maiores supermercados têm cerca de um terço das vendas",
+      "secao": "s1"
+    },
+    {
+      "texto": "Alimentos online é só 1,4% do valor, mas o consumo massivo online cresce 25% e já alcança 29,6% dos lares",
+      "secao": "s2"
+    },
+    {
+      "texto": "O brasileiro já compra comida pelo celular — 180 milhões de pedidos num mês no iFood — e conversa antes de comprar",
+      "secao": "s3"
+    },
+    {
+      "texto": "Piloto complementar com teto e gatilhos: relacionamento, dados e recorrência primeiro; escala só com margem provada",
+      "secao": "s4"
+    }
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "O canal atual é enorme e concentrado"
+    },
+    {
+      "id": "s2",
+      "titulo": "Online pequeno, crescendo rápido"
+    },
+    {
+      "id": "s3",
+      "titulo": "O hábito já mudou"
+    },
+    {
+      "id": "s4",
+      "titulo": "Piloto com teto, sem guerra com o varejo"
+    }
+  ],
+  "slides": [
+    {
+      "id": "industria",
+      "secao": "s1",
+      "tipo": "grafico_barras",
+      "titulo_acao": "A indústria de alimentos fatura R$ 1,388 trilhão e o varejo segue sendo o canal que manda",
+      "unidade": "Faturamento da indústria e composição do mercado interno, R$ bilhões, 2025 (ABIA)",
+      "fontes": [
+        "abia-2025"
       ],
-      "destaque": true
-     }
-    ],
-    "casas_decimais": 0
-   },
-   "lateral": {
-    "titulo": "Leitura",
-    "bullets": [
-     "O ritmo desacelera da base pequena, mas segue três vezes acima do varejo alimentar físico",
-     "A compra recorrente (assinatura e recompra programada) é a parte que mais cresce — e a que combina com nosso portfólio"
-    ]
-   },
-   "fontes": [
-    "ebit",
-    "ibge-pmc"
-   ]
-  },
-  {
-   "id": "margem",
-   "secao": "s2",
-   "tipo": "grafico_linha",
-   "titulo_acao": "Nossa margem bruta no varejo caiu 4,6 pontos percentuais em três anos, sem contrapartida em volume",
-   "unidade": "Margem bruta no canal varejo tradicional, % da receita líquida, 2023–2026",
-   "dados": {
-    "categorias": [
-     "2023",
-     "2024",
-     "2025",
-     "2026"
-    ],
-    "series": [
-     {
-      "nome": "Margem bruta — varejo",
-      "valores": [
-       31.2,
-       29.8,
-       28.1,
-       26.6
+      "dados": {
+        "categorias": [
+          "Indústria de alimentos e bebidas (total)",
+          "Vendas via varejo",
+          "Vendas via food service"
+        ],
+        "series": [
+          {
+            "nome": "R$ bilhões",
+            "valores": [
+              1388,
+              732,
+              287.9
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 0
+      },
+      "lateral": {
+        "titulo": "O que isso muda",
+        "bullets": [
+          "Crescimento de 8,02% em 2025 e 10,9% do PIB: é setor grande demais para canal novo ser aposta existencial",
+          "R$ 732 bilhões passam pelo varejo — qualquer D2C que pareça roubo de venda encontra resistência de quem sustenta a empresa"
+        ]
+      }
+    },
+    {
+      "id": "concentracao",
+      "secao": "s1",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Os cinco maiores supermercados concentram cerca de 26,0% do varejo alimentar",
+      "unidade": "Faturamento do varejo alimentar e dos maiores grupos, R$ bilhões, 2025 (ABRAS/NielsenIQ)",
+      "fontes": [
+        "abras-2026"
       ],
-      "destaque": true
-     }
-    ],
-    "casas_decimais": 1
-   },
-   "lateral": {
-    "titulo": "O que está por trás",
-    "bullets": [
-     "Verba comercial e desconto promocional explicam a maior parte da queda; custo de matéria-prima explica o resto",
-     "Volume no canal cresceu só 2% ao ano no período: estamos pagando mais para vender quase o mesmo"
-    ]
-   },
-   "fontes": [
-    "interno"
-   ]
-  },
-  {
-   "id": "cesta",
-   "secao": "s3",
-   "tipo": "grafico_barras",
-   "titulo_acao": "A margem do pedido D2C só fica positiva acima de R$ 180 de cesta — abaixo, frete e mídia comem tudo",
-   "unidade": "Margem de contribuição por pedido D2C, R$ por faixa de cesta",
-   "dados": {
-    "categorias": [
-     "Até R$ 90",
-     "R$ 91–140",
-     "R$ 141–180",
-     "Acima de R$ 180"
-    ],
-    "series": [
-     {
-      "nome": "Margem por pedido",
-      "valores": [
-       -18,
-       -4,
-       9,
-       27
+      "dados": {
+        "categorias": [
+          "Varejo alimentar total",
+          "5 maiores redes",
+          "10 maiores redes"
+        ],
+        "series": [
+          {
+            "nome": "R$ bilhões",
+            "valores": [
+              1145,
+              298.2,
+              374.1
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "Poder de barganha",
+        "bullets": [
+          "São mais de 439 mil lojas e R$ 1,145 trilhão de faturamento: o varejo alimentar é o maior canal de alimentos do país",
+          "Concentração no topo significa que poucos compradores decidem gôndola, preço e promoção — dado próprio de consumidor vira moeda de negociação"
+        ]
+      }
+    },
+    {
+      "id": "online-pequeno",
+      "secao": "s2",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Alimentos online é só 1,4% do valor vendido — a janela de entrar barato ainda está aberta",
+      "unidade": "Importância do canal online em valor, por cesta, 2024 (NielsenIQ Ebit Webshoppers 51)",
+      "fontes": [
+        "webshoppers-51"
       ],
-      "destaque": true
-     }
-    ],
-    "casas_decimais": 0
-   },
-   "lateral": {
-    "titulo": "Implicação",
-    "bullets": [
-     "O desenho da oferta precisa empurrar a cesta: kits, assinatura com desconto progressivo e frete grátis só acima de R$ 180",
-     "Pedido avulso pequeno é aquisição cara disfarçada de venda — deve ser exceção, não estratégia"
-    ]
-   },
-   "fontes": [
-    "interno",
-    "correios"
-   ]
-  },
-  {
-   "id": "assinatura",
-   "secao": "s3",
-   "tipo": "numero_grande",
-   "titulo_acao": "Assinante vale 3,1 vezes o comprador avulso no primeiro ano — a assinatura é o produto, não um recurso",
-   "numero": {
-    "valor": "3,1x",
-    "rotulo": "Receita de 12 meses: assinante × comprador avulso",
-    "contexto": "Assinante compra 7,2 vezes ao ano com cesta média de R$ 168; comprador avulso, 2,6 vezes com cesta de R$ 150. Números de benchmark de marcas de alimentos com D2C no Brasil, a validar no piloto."
-   },
-   "lateral": {
-    "titulo": "Base",
-    "bullets": [
-     "Benchmark externo, não dado nosso: é a hipótese central que o piloto precisa confirmar",
-     "Se a recompra real ficar abaixo de 6 vezes ao ano, a conta do canal não fecha"
-    ]
-   },
-   "fontes": [
-    "benchmark"
-   ]
-  },
-  {
-   "id": "conflito",
-   "secao": "s3",
-   "tipo": "bullets",
-   "titulo_acao": "O maior risco do D2C não é logístico, é o conflito com o varejo que hoje paga a fábrica",
-   "bullets": [
-    "Os cinco maiores clientes de varejo são 61% da receita; uma retaliação de espaço em gôndola custa mais que todo o ganho esperado do piloto",
-    "Preço no D2C nunca abaixo do preço de gôndola do mesmo item: o canal vende conveniência, kit e assinatura — não desconto",
-    "Sortimento do D2C começa com itens exclusivos e kits, não com o portfólio que o varejo anuncia"
-   ],
-   "fontes": [
-    "interno"
-   ]
-  },
-  {
-   "id": "piloto",
-   "secao": "s4",
-   "tipo": "tabela",
-   "titulo_acao": "O piloto de seis meses custa no máximo R$ 2,4 milhões e responde às duas hipóteses que importam",
-   "unidade": "Desenho do piloto D2C, primeiro semestre de 2027",
-   "tabela": {
-    "cabecalhos": [
-     "Item",
-     "Desenho",
-     "Teto"
-    ],
-    "linhas": [
-     [
-      "Praças",
-      "São Paulo capital + Campinas (entrega em 48h)",
-      "—"
-     ],
-     [
-      "Oferta",
-      "Kits e assinatura; frete grátis acima de R$ 180",
-      "—"
-     ],
-     [
-      "Investimento",
-      "Plataforma, mídia de aquisição e operação",
-      "R$ 2,4 mi"
-     ],
-     [
-      "Hipóteses",
-      "Cesta média ≥ R$ 180 · recompra ≥ 6x ao ano",
-      "—"
-     ]
-    ],
-    "larguras": [
-     1.8,
-     4.4,
-     1.4
-    ]
-   },
-   "fontes": [
-    "interno"
-   ]
-  },
-  {
-   "id": "gatilhos",
-   "secao": "s4",
-   "tipo": "tabela",
-   "titulo_acao": "Três gatilhos decidem o futuro do canal no fim do piloto — sem eles, o D2C vira custo fixo disfarçado",
-   "unidade": "Gatilhos de decisão ao fim de seis meses",
-   "tabela": {
-    "cabecalhos": [
-     "Métrica",
-     "Meta",
-     "Se não bater"
-    ],
-    "linhas": [
-     [
-      "Cesta média",
-      "≥ R$ 180",
-      "Redesenhar oferta ou encerrar"
-     ],
-     [
-      "Recompra anualizada do assinante",
-      "≥ 6 vezes",
-      "Não escalar; manter só como vitrine"
-     ],
-     [
-      "Margem de contribuição por pedido",
-      "≥ R$ 15",
-      "Encerrar o piloto e proteger o varejo"
-     ]
-    ],
-    "larguras": [
-     2.8,
-     1.6,
-     3.4
-    ]
-   },
-   "fontes": [
-    "interno"
-   ]
-  }
- ],
- "fontes": [
-  {
-   "id": "ebit",
-   "nome": "Ebit/Nielsen, Webshoppers",
-   "periodo": "2026",
-   "url": "https://www.ebit.com.br",
-   "trecho": "[ilustrativo — caso fictício] Crescimento do e-commerce de alimentos e bebidas. Em uso real: edição, página e trecho literal.",
-   "acesso": "19/12/2026"
-  },
-  {
-   "id": "ibge-pmc",
-   "nome": "IBGE, Pesquisa Mensal de Comércio",
-   "periodo": "2026",
-   "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9227-pesquisa-mensal-de-comercio.html",
-   "trecho": "[ilustrativo — caso fictício] Varejo alimentar físico como comparação.",
-   "acesso": "19/12/2026"
-  },
-  {
-   "id": "interno",
-   "nome": "Dados internos comerciais e financeiros (fictícios neste exemplo)",
-   "periodo": "2023–2026",
-   "url": "",
-   "trecho": "Margem por canal e concentração de clientes. Em uso real: sistema, relatório e data.",
-   "acesso": "19/12/2026"
-  },
-  {
-   "id": "correios",
-   "nome": "Correios e transportadoras, tabelas de frete",
-   "periodo": "2026",
-   "url": "https://www.correios.com.br",
-   "trecho": "[ilustrativo — caso fictício] Frete médio por faixa de peso e praça do piloto.",
-   "acesso": "19/12/2026"
-  },
-  {
-   "id": "benchmark",
-   "nome": "Benchmark de marcas brasileiras de alimentos com D2C",
-   "periodo": "2026",
-   "url": "",
-   "trecho": "[ilustrativo — caso fictício] Recompra e cesta de assinantes em operações comparáveis; hipótese a validar no piloto.",
-   "acesso": "19/12/2026"
-  }
- ],
- "numeros": [
-  {
-   "id": "n1",
-   "slide": "margem",
-   "rotulo": "Margem bruta no varejo, 2023",
-   "valor": 31.2,
-   "unidade": "%",
-   "fonte_id": "interno",
-   "ilustrativo": true
-  },
-  {
-   "id": "n2",
-   "slide": "margem",
-   "rotulo": "Margem bruta no varejo, 2026",
-   "valor": 26.6,
-   "unidade": "%",
-   "fonte_id": "interno",
-   "ilustrativo": true
-  },
-  {
-   "id": "n3",
-   "slide": "margem",
-   "rotulo": "Queda da margem bruta 2023–2026",
-   "valor": 4.6,
-   "unidade": "p.p.",
-   "formula": "{n1} - {n2}",
-   "entradas": [
-    "n1",
-    "n2"
-   ]
-  },
-  {
-   "id": "n4",
-   "slide": "assinatura",
-   "rotulo": "Receita anual do assinante (7,2 compras × R$ 168)",
-   "valor": 1209.6,
-   "unidade": "R$/ano",
-   "formula": "{n6} * {n7}",
-   "entradas": [
-    "n6",
-    "n7"
-   ],
-   "estimativa": true,
-   "premissas": [
-    "Benchmark externo de marcas comparáveis; a validar no piloto"
-   ]
-  },
-  {
-   "id": "n5",
-   "slide": "assinatura",
-   "rotulo": "Receita anual do comprador avulso (2,6 compras × R$ 150)",
-   "valor": 390.0,
-   "unidade": "R$/ano",
-   "formula": "{n8} * {n9}",
-   "entradas": [
-    "n8",
-    "n9"
-   ],
-   "estimativa": true,
-   "premissas": [
-    "Benchmark externo de marcas comparáveis; a validar no piloto"
-   ]
-  },
-  {
-   "id": "n6",
-   "slide": "assinatura",
-   "rotulo": "Compras do assinante ao ano",
-   "valor": 7.2,
-   "unidade": "vezes/ano",
-   "fonte_id": "benchmark",
-   "ilustrativo": true
-  },
-  {
-   "id": "n7",
-   "slide": "assinatura",
-   "rotulo": "Cesta média do assinante",
-   "valor": 168,
-   "unidade": "R$",
-   "fonte_id": "benchmark",
-   "ilustrativo": true
-  },
-  {
-   "id": "n8",
-   "slide": "assinatura",
-   "rotulo": "Compras do comprador avulso ao ano",
-   "valor": 2.6,
-   "unidade": "vezes/ano",
-   "fonte_id": "benchmark",
-   "ilustrativo": true
-  },
-  {
-   "id": "n9",
-   "slide": "assinatura",
-   "rotulo": "Cesta média do comprador avulso",
-   "valor": 150,
-   "unidade": "R$",
-   "fonte_id": "benchmark",
-   "ilustrativo": true
-  },
-  {
-   "id": "n10",
-   "slide": "assinatura",
-   "rotulo": "Razão de receita assinante × avulso",
-   "valor": 3.1,
-   "unidade": "vezes",
-   "formula": "{n4} / {n5}",
-   "entradas": [
-    "n4",
-    "n5"
-   ],
-   "estimativa": true,
-   "premissas": [
-    "Razão bruta de receita; margem por pedido difere entre os perfis"
-   ]
-  },
-  {
-   "id": "n11",
-   "slide": "cesta",
-   "rotulo": "Cesta mínima para margem positiva por pedido",
-   "valor": 180,
-   "unidade": "R$",
-   "fonte_id": "interno",
-   "ilustrativo": true
-  },
-  {
-   "id": "n12",
-   "slide": "piloto",
-   "rotulo": "Teto de investimento do piloto",
-   "valor": 2400000,
-   "unidade": "R$",
-   "fonte_id": "interno",
-   "ilustrativo": true
-  }
- ],
- "proximos_passos": [
-  {
-   "acao": "Aprovar o piloto com teto de R$ 2,4 milhões",
-   "responsavel": "Conselho",
-   "prazo": "dez/2026"
-  },
-  {
-   "acao": "Definir sortimento exclusivo e regra de preço × gôndola",
-   "responsavel": "Comercial + Marketing",
-   "prazo": "jan/2027"
-  },
-  {
-   "acao": "Contratar operação logística nas duas praças do piloto",
-   "responsavel": "Operações",
-   "prazo": "fev/2027"
-  },
-  {
-   "acao": "Avaliar os três gatilhos e decidir escalar, manter ou encerrar",
-   "responsavel": "Conselho",
-   "prazo": "jul/2027"
-  }
- ]
+      "dados": {
+        "categorias": [
+          "Alimentos",
+          "Bebidas",
+          "Consumo massivo (FMCG)"
+        ],
+        "series": [
+          {
+            "nome": "% online em valor",
+            "valores": [
+              1.4,
+              2.4,
+              4.3
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "Leitura honesta",
+        "bullets": [
+          "Participação pequena não é fracasso do canal: é estágio inicial, com custo de aprendizado ainda baixo",
+          "Quem espera o online virar 10% do valor paga mais caro por cliente e negocia pior com plataformas"
+        ]
+      }
+    },
+    {
+      "id": "online-cresce",
+      "secao": "s2",
+      "tipo": "grafico_barras",
+      "titulo_acao": "O consumo massivo online cresce 25% ao ano e já alcança 29,6% dos lares",
+      "unidade": "Vendas online de FMCG e penetração nos lares, ano móvel até jun/2026 (NielsenIQ)",
+      "fontes": [
+        "nielseniq-fmcg"
+      ],
+      "dados": {
+        "categorias": [
+          "Penetração nos lares, dois anos atrás",
+          "Penetração nos lares, até jun/2026"
+        ],
+        "series": [
+          {
+            "nome": "% dos lares",
+            "valores": [
+              19.6,
+              29.6
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "Velocidade, não tamanho",
+        "bullets": [
+          "Vendas online de bens de consumo massivo somaram R$ 26 bilhões, alta de 25% em valor em um ano",
+          "Penetração subiu 10 pontos percentuais em dois anos: o hábito se forma agora, e marca ausente não entra na lista de recompra"
+        ]
+      }
+    },
+    {
+      "id": "ecommerce-total",
+      "secao": "s2",
+      "tipo": "numero_grande",
+      "titulo_acao": "O e-commerce brasileiro já movimenta R$ 351 bilhões — alimento é a categoria atrasada, não a exceção",
+      "unidade": "Vendas do e-commerce brasileiro, 2024 (NielsenIQ Ebit Webshoppers 51)",
+      "fontes": [
+        "webshoppers-51"
+      ],
+      "numero": {
+        "valor": "R$ 351 bi",
+        "rotulo": "em vendas do e-commerce brasileiro em 2024, segundo a NielsenIQ Ebit",
+        "contexto": "O consumidor já compra quase tudo online; alimento, com 1,4% do valor, é a fronteira que falta. Entrar agora é ocupar espaço antes que plataformas e varejistas fechem a prateleira digital."
+      },
+      "lateral": {
+        "titulo": "Por que agora",
+        "bullets": [
+          "Categoria atrasada em canal maduro costuma virar rápido quando logística e hábito se encontram — foi assim com farmácia e pet",
+          "O piloto compra posição nessa virada com teto de gasto, em vez de comprar participação depois, mais caro"
+        ]
+      }
+    },
+    {
+      "id": "orcamento",
+      "secao": "s3",
+      "tipo": "numero_grande",
+      "titulo_acao": "Alimentação é 14,0% do orçamento da família — R$ 1.113 por mês disputados item a item",
+      "unidade": "Despesa média mensal familiar com alimentação, POF 2024–2025 (IBGE)",
+      "fontes": [
+        "ibge-pof-alim"
+      ],
+      "numero": {
+        "valor": "R$ 1.113",
+        "rotulo": "por mês é a despesa média da família brasileira com alimentação, 14,0% do orçamento",
+        "contexto": "Do total, 67,9% é alimentação dentro de casa e 32,1% fora. Com inflação de alimentos de 1,70% só em novembro de 2026, contra 0,36% do IPCA geral, o consumidor compara preço em cada compra — canal direto precisa de proposta clara, não só de loja bonita."
+      },
+      "lateral": {
+        "titulo": "Implicação para o piloto",
+        "bullets": [
+          "Recorrência e cesta programada atacam a parte previsível do orçamento: o item que a família repõe todo mês",
+          "Preço do canal direto não pode humilhar o varejo nem assustar o consumidor: paridade com benefício de conveniência"
+        ]
+      }
+    },
+    {
+      "id": "habito",
+      "secao": "s3",
+      "tipo": "numero_grande",
+      "titulo_acao": "O iFood fez 180 milhões de pedidos num único mês: pedir comida pelo celular virou rotina",
+      "unidade": "Pedidos totais do iFood, nov/2025 (release oficial da empresa)",
+      "fontes": [
+        "ifood-2025",
+        "cetic-empresas"
+      ],
+      "numero": {
+        "valor": "180 mi",
+        "rotulo": "de pedidos em um mês no iFood, com 60 milhões de brasileiros na plataforma",
+        "contexto": "É pedido de restaurante, mercado e outras frentes somados — não é só supermercado. O ponto para o conselho é outro: o comportamento de comprar alimento pelo celular já está formado; a marca é que ainda não está lá."
+      },
+      "lateral": {
+        "titulo": "E o canal de conversa",
+        "bullets": [
+          "Entre empresas que vendem online, 79% usam WhatsApp ou Telegram: no Brasil, vender online é conversar antes de vender",
+          "Piloto que nasce só com site ignora o canal onde o brasileiro já tira dúvida, pede e recompra"
+        ]
+      }
+    },
+    {
+      "id": "piloto",
+      "secao": "s4",
+      "tipo": "bullets",
+      "titulo_acao": "Piloto complementar com teto: dados, recorrência e teste — sem prometer substituir o varejo",
+      "unidade": "Desenho do piloto, gatilhos e dados necessários",
+      "fontes": [
+        "vindi-assinaturas"
+      ],
+      "bullets": [
+        "Escopo: poucas categorias de recompra previsível, preço em paridade com o varejo e benefício de conveniência e assinatura",
+        "Assinatura de produto físico ainda é minoria: só 9% têm exclusivamente assinaturas físicas, contra 72% só digitais — clube é teste, não premissa",
+        "Gatilho de escala: recompra e margem por pedido provadas no piloto, com custo logístico medido pedido a pedido",
+        "Dado necessário (?): tamanho real do D2C de alimentos no Brasil — não há fonte pública confiável; não dimensionamos o piloto sobre chute",
+        "Dado necessário (?): custo de última milha para nossa cesta e região — benchmark público defensável não existe; medimos no piloto"
+      ],
+      "lateral": {
+        "titulo": "Auditoria da recomendação",
+        "bullets": [
+          "Alternativa forte: vender via marketplaces e aplicativos de mercado, sem loja própria — menos dado, menos conflito, menos investimento",
+          "O piloto compara os dois caminhos com o mesmo teto; escala quem entregar margem e aprendizado, não quem fizer mais barulho"
+        ]
+      }
+    }
+  ],
+  "fontes": [
+    {
+      "id": "abia-2025",
+      "nome": "ABIA, balanço anual da indústria de alimentos e bebidas",
+      "periodo": "2025",
+      "url": "https://abia.org.br/release/industria-de-alimentos-contribui-para-conter-inflacao-lidera-a-geracao-de-empregos-e-sustenta-crescimento-em-2025/",
+      "trecho": "Encerrou 2025 com faturamento de R$ 1,388 trilhão, alta de 8,02% em relação ao ano anterior... sendo R$ 732 bilhões decorrentes do varejo e R$ 287,9 bilhões do food service.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "abras-2026",
+      "nome": "ABRAS/NielsenIQ, Ranking ABRAS 2026",
+      "periodo": "2025",
+      "url": "https://www.abras.com.br/eventos/ranking-abras/2026",
+      "trecho": "O faturamento conjunto das empresas supermercadistas alcançou um novo patamar histórico: R$ 1,145 trilhão, 9,02% do PIB, mais de 439 mil lojas. Tabelão do ranking: Total 5 Maiores 298.237.442.808; 10 maiores, R$ 374,1 bilhões.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "webshoppers-51",
+      "nome": "NielsenIQ Ebit, Webshoppers 51 (versão free)",
+      "periodo": "2024",
+      "url": "https://nielseniq.com/wp-content/uploads/sites/4/2025/04/NIQ-E-commerce-Webshoppers_Free_-Ed.51.pdf",
+      "trecho": "Importância do canal online em valor: Alimentos 1,4%; Bebidas 2,4%; FMCG total 4,3% (categorias omni, cerca de 80 categorias). E-commerce brasileiro: R$ 351 bilhões em vendas em 2024.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "nielseniq-fmcg",
+      "nome": "NielsenIQ, Do Clique à Comodidade: Presente e Futuro do E-commerce",
+      "periodo": "ano móvel até jun/2026",
+      "url": "https://nielseniq.com/global/pt/insights/analysis/2026/do-clique-a-comodidade-presente-e-futuro-do-ecommerce/",
+      "trecho": "As vendas online de FMCG alcançaram R$ 26 bilhões, registrando crescimento de 25% em valor... a penetração do e-commerce para categorias de consumo massivo passou de 19,6% para 29,6% dos lares brasileiros.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "ibge-pof-alim",
+      "nome": "IBGE, Pesquisa de Orçamentos Familiares (POF) 2024–2025; IPCA nov/2026",
+      "periodo": "2024–2025",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48781-despesas-com-alimentacao-e-saude-ganham-espaco-no-orcamento-das-familias",
+      "trecho": "A despesa média mensal familiar com alimentação foi de R$ 1.113, 14,0% da despesa familiar; 67,9% dentro de casa e 32,1% fora. IPCA de novembro de 2026: Alimentação e bebidas +1,70% no mês, contra +0,36% do índice geral.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "ifood-2025",
+      "nome": "iFood, release institucional oficial",
+      "periodo": "nov/2025",
+      "url": "https://institucional.ifood.com.br/releases/ifood-bate-novo-recorde-no-mes-de-novembro-com-180-milhoes-de-pedidos-totais",
+      "trecho": "A empresa realizou 180 milhões de pedidos em um único mês, com 60 milhões de brasileiros na plataforma (restaurantes, mercados e outras frentes).",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "cetic-empresas",
+      "nome": "Cetic.br/NIC.br, TIC Empresas 2025",
+      "periodo": "2025",
+      "url": "https://nic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf",
+      "trecho": "68% das empresas com mais de dez pessoas ocupadas afirmando vender por algum canal online; entre elas, 79% usaram WhatsApp ou Telegram.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "vindi-assinaturas",
+      "nome": "Vindi + Opinion Box, Pesquisa de Assinaturas 2026 (n=1.040)",
+      "periodo": "jun–jul/2026",
+      "url": "https://blog.vindi.com.br/pesquisa-de-assinaturas/",
+      "trecho": "72% dos brasileiros entrevistados possuem apenas assinaturas digitais; 9% usam exclusivamente assinaturas físicas.",
+      "acesso": "19/12/2026"
+    }
+  ],
+  "numeros": [
+    {
+      "id": "n1",
+      "slide": "industria",
+      "rotulo": "Faturamento da indústria de alimentos e bebidas, 2025 (ABIA)",
+      "valor": 1388,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abia-2025"
+    },
+    {
+      "id": "n2",
+      "slide": "industria",
+      "rotulo": "Crescimento do faturamento da indústria, 2025",
+      "valor": 8.02,
+      "unidade": "%",
+      "fonte_id": "abia-2025"
+    },
+    {
+      "id": "n3",
+      "slide": "industria",
+      "rotulo": "Vendas da indústria via varejo, 2025",
+      "valor": 732,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abia-2025"
+    },
+    {
+      "id": "n4",
+      "slide": "industria",
+      "rotulo": "Vendas da indústria via food service, 2025",
+      "valor": 287.9,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abia-2025"
+    },
+    {
+      "id": "n5",
+      "slide": "concentracao",
+      "rotulo": "Faturamento do varejo alimentar, 2025 (ABRAS/NielsenIQ)",
+      "valor": 1145,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abras-2026"
+    },
+    {
+      "id": "n6",
+      "slide": "concentracao",
+      "rotulo": "Faturamento das 5 maiores redes supermercadistas, 2025",
+      "valor": 298.2,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abras-2026"
+    },
+    {
+      "id": "n7",
+      "slide": "concentracao",
+      "rotulo": "Faturamento das 10 maiores redes supermercadistas, 2025",
+      "valor": 374.1,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abras-2026"
+    },
+    {
+      "id": "n8",
+      "slide": "concentracao",
+      "rotulo": "Participação das 5 maiores no varejo alimentar (298,2 ÷ 1.145)",
+      "valor": 26.0,
+      "unidade": "%",
+      "formula": "{n6}/{n5}*100",
+      "entradas": [
+        "n6",
+        "n5"
+      ]
+    },
+    {
+      "id": "n9",
+      "slide": "concentracao",
+      "rotulo": "Participação das 10 maiores no varejo alimentar (374,1 ÷ 1.145)",
+      "valor": 32.7,
+      "unidade": "%",
+      "formula": "{n7}/{n5}*100",
+      "entradas": [
+        "n7",
+        "n5"
+      ]
+    },
+    {
+      "id": "n10",
+      "slide": "online-pequeno",
+      "rotulo": "Alimentos vendidos online, importância em valor, 2024",
+      "valor": 1.4,
+      "unidade": "%",
+      "fonte_id": "webshoppers-51"
+    },
+    {
+      "id": "n11",
+      "slide": "online-pequeno",
+      "rotulo": "Bebidas vendidas online, importância em valor, 2024",
+      "valor": 2.4,
+      "unidade": "%",
+      "fonte_id": "webshoppers-51"
+    },
+    {
+      "id": "n12",
+      "slide": "online-pequeno",
+      "rotulo": "Consumo massivo vendido online, importância em valor, 2024",
+      "valor": 4.3,
+      "unidade": "%",
+      "fonte_id": "webshoppers-51"
+    },
+    {
+      "id": "n13",
+      "slide": "online-cresce",
+      "rotulo": "Vendas online de consumo massivo, ano móvel até jun/2026",
+      "valor": 26,
+      "unidade": "R$ bilhões",
+      "fonte_id": "nielseniq-fmcg"
+    },
+    {
+      "id": "n14",
+      "slide": "online-cresce",
+      "rotulo": "Crescimento das vendas online de consumo massivo em valor",
+      "valor": 25,
+      "unidade": "%",
+      "fonte_id": "nielseniq-fmcg"
+    },
+    {
+      "id": "n15",
+      "slide": "online-cresce",
+      "rotulo": "Lares que compram consumo massivo online, até jun/2026",
+      "valor": 29.6,
+      "unidade": "%",
+      "fonte_id": "nielseniq-fmcg"
+    },
+    {
+      "id": "n16",
+      "slide": "online-cresce",
+      "rotulo": "Lares que compravam consumo massivo online dois anos antes",
+      "valor": 19.6,
+      "unidade": "%",
+      "fonte_id": "nielseniq-fmcg"
+    },
+    {
+      "id": "n17",
+      "slide": "orcamento",
+      "rotulo": "Despesa média mensal familiar com alimentação (POF)",
+      "valor": 1113,
+      "unidade": "R$/mês",
+      "fonte_id": "ibge-pof-alim"
+    },
+    {
+      "id": "n18",
+      "slide": "orcamento",
+      "rotulo": "Alimentação na despesa familiar (POF)",
+      "valor": 14.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pof-alim"
+    },
+    {
+      "id": "n19",
+      "slide": "habito",
+      "rotulo": "Pedidos do iFood em um mês, nov/2025",
+      "valor": 180,
+      "unidade": "milhões de pedidos",
+      "fonte_id": "ifood-2025"
+    },
+    {
+      "id": "n20",
+      "slide": "habito",
+      "rotulo": "Empresas que vendem online e usam WhatsApp/Telegram (TIC Empresas)",
+      "valor": 79,
+      "unidade": "%",
+      "fonte_id": "cetic-empresas"
+    },
+    {
+      "id": "n21",
+      "slide": "piloto",
+      "rotulo": "Assinantes só de produtos físicos (Vindi/Opinion Box)",
+      "valor": 9,
+      "unidade": "%",
+      "fonte_id": "vindi-assinaturas"
+    },
+    {
+      "id": "n22",
+      "slide": "piloto",
+      "rotulo": "Assinantes só digitais (Vindi/Opinion Box)",
+      "valor": 72,
+      "unidade": "%",
+      "fonte_id": "vindi-assinaturas"
+    },
+    {
+      "id": "n23",
+      "slide": "piloto",
+      "rotulo": "? Tamanho do D2C de alimentos no Brasil — sem fonte pública confiável localizada",
+      "valor": null,
+      "unidade": "R$ bilhões",
+      "faltante": true
+    },
+    {
+      "id": "n24",
+      "slide": "piloto",
+      "rotulo": "? Custo de última milha da nossa cesta/região — medir no piloto, sem benchmark público defensável",
+      "valor": null,
+      "unidade": "R$/pedido",
+      "faltante": true
+    },
+    {
+      "id": "n25",
+      "slide": "ecommerce-total",
+      "rotulo": "Vendas do e-commerce brasileiro, 2024 (NielsenIQ Ebit)",
+      "valor": 351,
+      "unidade": "R$ bilhões",
+      "fonte_id": "webshoppers-51"
+    }
+  ],
+  "proximos_passos": [
+    {
+      "acao": "Aprovar piloto D2C com teto de investimento e categorias de recompra",
+      "responsavel": "Conselho",
+      "prazo": "dez/2026"
+    },
+    {
+      "acao": "Desenhar paridade de preço e conversa com varejo antes do lançamento",
+      "responsavel": "Comercial",
+      "prazo": "jan/2027"
+    },
+    {
+      "acao": "Medir custo de última milha e recompra pedido a pedido (?)",
+      "responsavel": "Operações",
+      "prazo": "mar/2027"
+    },
+    {
+      "acao": "Revisar gatilhos e decidir escala, marketplace ou parada",
+      "responsavel": "Conselho",
+      "prazo": "jun/2027"
+    }
+  ]
 }

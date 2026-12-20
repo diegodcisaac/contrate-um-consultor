@@ -1,14 +1,14 @@
 # Exemplos
 
-Três casos fictícios brasileiros, cada um rodado de ponta a ponta: storyline aprovada no papel, QA pelo `check.py`, deck e caderno de fontes gerados pelo `render.py`. Os números são ilustrativos e estão marcados como tal; as referências de fonte mostram onde cada dado seria buscado de verdade.
+Três casos brasileiros rodados de verdade pela skill, de ponta a ponta: storyline, pesquisa em fontes públicas reais, QA pelo `check.py`, deck e caderno de fontes gerados pelo `render.py`. As empresas são genéricas — uma rede regional, uma fintech, uma indústria — mas **os números de mercado são reais**, pesquisados em 19/12/2026, cada um com fonte, período, URL e trecho literal no caderno de fontes. O que é dado interno da empresa, ou não existe em fonte pública confiável, aparece como "?" dizendo o que falta. Nada de número plausível inventado.
 
 | Caso | Decisão | Público | Tema | O que ele demonstra |
 |---|---|---|---|---|
-| [01 — Farmácias: expansão para o interior](01-farmacias-expansao/README.md) | Investir em 12 praças novas | Diretoria | `azul_noturno` | Fontes públicas brasileiras (IBGE, Sebrae, CAGED), payback calculado, piloto com gatilhos |
-| [02 — Fintech B2B: churn dobrando](02-fintech-churn/README.md) | Aprovar plano de retenção de 90 dias | Diretoria | `grafite` | Diagnóstico com hipótese descartada, custo de reposição como fórmula viva |
-| [03 — Alimentos: entrar no D2C](03-alimentos-d2c/README.md) | Aprovar piloto com teto de investimento | Conselho | `verde_mata` | Benchmark tratado como hipótese, conflito de canal, decisão por gatilhos |
+| [01 — Farmácias: expansão para o interior](01-farmacias-expansao/README.md) | Aprovar piloto em cidades médias, com gatilhos | Diretoria | `azul_noturno` | Mercado de R$ 247,75 bilhões (IQVIA), cidades médias com 67,5% do crescimento populacional (IBGE), payback marcado como "?" por ser dado interno |
+| [02 — Fintech: onde investir para reter](02-fintech-churn/README.md) | Aprovar plano de retenção de 90 dias | Diretoria | `grafite` | 596 milhões de contas ativas (FEBRABAN), motivos de saída empatados, portabilidade salarial que vaza (Zetta), valor do cliente maduro (releases) |
+| [03 — Alimentos: canal direto sem guerra com o varejo](03-alimentos-d2c/README.md) | Aprovar piloto D2C com teto de investimento | Conselho | `verde_mata` | Indústria de R$ 1,388 trilhão (ABIA), alimentos online em 1,4% do valor crescendo rápido (NielsenIQ), tamanho do D2C como "?" honesto |
 
-Cada pasta tem `storyline.json` (a spec completa) e um README com o prompt que reproduz o caso, o pensamento governante, os títulos de ação e as contas. Os binários gerados (`.pptx` e `-fontes.xlsx`) não vão para o repositório — regenere com:
+Cada pasta tem `storyline.json` (a spec completa, com todas as fontes) e um README com o prompt que reproduz o caso, o pensamento governante, os títulos de ação, a tabela de fontes reais e o que ficou como "?". Os binários gerados (`.pptx` e `-fontes.xlsx`) não vão para o repositório — regenere com:
 
 ```bash
 pip install python-pptx openpyxl

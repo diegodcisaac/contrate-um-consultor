@@ -116,6 +116,8 @@ def main():
         if n.get("valor") is None and not tem_formula:
             if modo == "fantasma":
                 pass  # "?" é o ponto do deck fantasma
+            elif n.get("faltante"):
+                pass  # "?" explícito: dado necessário nomeado no rótulo
             elif n.get("ilustrativo"):
                 aviso(f"número {n['id']}: sem valor (ilustrativo)")
             else:

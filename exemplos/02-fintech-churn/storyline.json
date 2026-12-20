@@ -1,453 +1,632 @@
 {
- "fontes": [
-  {
-   "acesso": "19/12/2026",
-   "id": "interno",
-   "nome": "Dados internos de produto e CRM (fictícios neste exemplo)",
-   "periodo": "2025–2026",
-   "trecho": "Base de clientes ativos e cancelamentos por porte, extração de dez/2026. Em uso real: sistema, consulta e data da extração.",
-   "url": ""
+  "meta": {
+    "titulo": "Onde investir para o cliente ficar?",
+    "subtitulo": "Diagnóstico de cancelamento e plano de retenção — diretoria",
+    "cliente": "Fintech de conta digital (empresa genérica; dados de mercado reais)",
+    "data": "19/12/2026",
+    "autor": "Diego Isaac",
+    "tema": "grafite",
+    "modo": "criar",
+    "audiencia": "diretoria",
+    "decisao": "aprovar plano de retenção de 90 dias"
   },
-  {
-   "acesso": "19/12/2026",
-   "id": "sebrae",
-   "nome": "Sebrae, perfil das micro e pequenas empresas",
-   "periodo": "2026",
-   "trecho": "[ilustrativo — caso fictício] Recorte de porte por número de funcionários (RAIS).",
-   "url": "https://datasebrae.com.br"
-  }
- ],
- "meta": {
-  "audiencia": "diretoria",
-  "autor": "Diego Isaac",
-  "cliente": "PagaFácil B2B (empresa fictícia)",
-  "data": "19/12/2026",
-  "decisao": "aprovar o plano de retenção de 90 dias",
-  "modo": "criar",
-  "subtitulo": "Diagnóstico para a diretoria",
-  "tema": "grafite",
-  "titulo": "Por que o churn dobrou — e o que fazer nos próximos 90 dias"
- },
- "numeros": [
-  {
-   "fonte_id": "interno",
-   "id": "n1",
-   "ilustrativo": true,
-   "rotulo": "Churn mensal em jan/2025",
-   "slide": "salto",
-   "unidade": "%/mês",
-   "valor": 2.1
-  },
-  {
-   "fonte_id": "interno",
-   "id": "n2",
-   "ilustrativo": true,
-   "rotulo": "Churn mensal em dez/2026",
-   "slide": "salto",
-   "unidade": "%/mês",
-   "valor": 4.3
-  },
-  {
-   "entradas": [
-    "n2",
-    "n1"
-   ],
-   "formula": "{n2} / {n1}",
-   "id": "n3",
-   "rotulo": "Múltiplo de aumento do churn",
-   "slide": "salto",
-   "unidade": "vezes",
-   "valor": 2.05
-  },
-  {
-   "entradas": [
-    "n5",
-    "n2"
-   ],
-   "estimativa": true,
-   "formula": "{n5} * {n2} / 100 * 12",
-   "id": "n4",
-   "premissas": [
-    "Base média constante de 10 mil clientes ativos",
-    "Churn mensal constante no nível de dez/2026"
-   ],
-   "rotulo": "Cancelamentos estimados ao ano",
-   "slide": "custo",
-   "unidade": "clientes/ano",
-   "valor": 5160
-  },
-  {
-   "fonte_id": "interno",
-   "id": "n5",
-   "ilustrativo": true,
-   "rotulo": "Base média de clientes ativos",
-   "slide": "custo",
-   "unidade": "clientes",
-   "valor": 10000
-  },
-  {
-   "fonte_id": "interno",
-   "id": "n6",
-   "ilustrativo": true,
-   "rotulo": "Custo de aquisição médio por cliente",
-   "slide": "custo",
-   "unidade": "R$",
-   "valor": 2210
-  },
-  {
-   "entradas": [
-    "n4",
-    "n6"
-   ],
-   "estimativa": true,
-   "formula": "{n4} * {n6}",
-   "id": "n7",
-   "premissas": [
-    "Custo de aquisição médio igual para reposição e crescimento"
-   ],
-   "rotulo": "Custo anual de reposição",
-   "slide": "custo",
-   "unidade": "R$/ano",
-   "valor": 11403600
-  },
-  {
-   "fonte_id": "interno",
-   "id": "n8",
-   "ilustrativo": true,
-   "rotulo": "Churn mensal de microempresas, 4T26",
-   "slide": "mix",
-   "unidade": "%/mês",
-   "valor": 6.8
-  },
-  {
-   "fonte_id": "interno",
-   "id": "n9",
-   "ilustrativo": true,
-   "rotulo": "Churn mensal de empresas médias, 4T26",
-   "slide": "mix",
-   "unidade": "%/mês",
-   "valor": 1.6
-  },
-  {
-   "entradas": [
-    "n8",
-    "n9"
-   ],
-   "formula": "{n8} / {n9}",
-   "id": "n10",
-   "rotulo": "Razão de churn micro × média",
-   "slide": "mix",
-   "unidade": "vezes",
-   "valor": 4.25
-  },
-  {
-   "id": "n11",
-   "slide": "plano",
-   "rotulo": "Horizonte do plano de retenção",
-   "valor": 90,
-   "unidade": "dias",
-   "fonte_id": "interno",
-   "ilustrativo": true
-  }
- ],
- "pensamento_governante": "O churn dobrou porque trocamos o cliente que atendemos sem trocar o produto: a entrada de microempresas, que cancelam mais de quatro vezes mais, explica a maior parte da alta — e é reversível em 90 dias sem fechar a torneira de aquisição",
- "proximos_passos": [
-  {
-   "acao": "Aprovar o plano de 90 dias e a pausa de mídia para microempresas",
-   "prazo": "dez/2026",
-   "responsavel": "Diretoria"
-  },
-  {
-   "acao": "Lançar onboarding assistido com meta de primeira cobrança em 7 dias",
-   "prazo": "jan/2027",
-   "responsavel": "Sucesso do cliente"
-  },
-  {
-   "acao": "Separar a oferta por porte e revisar o preço do plano micro",
-   "prazo": "fev/2027",
-   "responsavel": "Produto + Comercial"
-  },
-  {
-   "acao": "Avaliar os três gatilhos e decidir a retomada da aquisição",
-   "prazo": "mar/2027",
-   "responsavel": "Diretoria"
-  }
- ],
- "secoes": [
-  {
-   "id": "s1",
-   "titulo": "O tamanho do problema"
-  },
-  {
-   "id": "s2",
-   "titulo": "A causa é mix de cliente"
-  },
-  {
-   "id": "s3",
-   "titulo": "O que não explica a dobra"
-  },
-  {
-   "id": "s4",
-   "titulo": "Plano de 90 dias com gatilhos"
-  }
- ],
- "slides": [
-  {
-   "dados": {
-    "casas_decimais": 1,
-    "categorias": [
-     "jan/25",
-     "abr/25",
-     "jul/25",
-     "out/25",
-     "jan/26",
-     "abr/26",
-     "jul/26",
-     "out/26",
-     "dez/26"
-    ],
-    "series": [
-     {
-      "destaque": true,
-      "nome": "Churn mensal",
-      "valores": [
-       2.1,
-       2.2,
-       2.3,
-       2.5,
-       2.8,
-       3.2,
-       3.7,
-       4.1,
-       4.3
+  "pensamento_governante": "O problema não é abrir conta, é virar a conta principal: investir em portabilidade de salário que funciona, recuperação após negativa de crédito e atendimento — não em mais aquisição",
+  "sumario_executivo": [
+    {
+      "texto": "São 596 milhões de contas ativas e 87% dos clientes têm mais de uma conta — aquisição não é o gargalo",
+      "secao": "s1"
+    },
+    {
+      "texto": "Quem sai, sai por benefício, tarifa e atendimento, em empate técnico perto de 20% cada motivo",
+      "secao": "s2"
+    },
+    {
+      "texto": "Salário ancora a conta principal, mas mais da metade dos pedidos de portabilidade é recusada",
+      "secao": "s3"
+    },
+    {
+      "texto": "Cliente maduro vale muito mais que o custo de reposição: plano de 90 dias com gatilhos de principalidade",
+      "secao": "s4"
+    }
+  ],
+  "secoes": [
+    {
+      "id": "s1",
+      "titulo": "Conta sobra; principalidade falta"
+    },
+    {
+      "id": "s2",
+      "titulo": "Por que o cliente sai"
+    },
+    {
+      "id": "s3",
+      "titulo": "A âncora é o salário — e ela vaza"
+    },
+    {
+      "id": "s4",
+      "titulo": "Reter vale mais que repor"
+    }
+  ],
+  "slides": [
+    {
+      "id": "contas",
+      "secao": "s1",
+      "tipo": "numero_grande",
+      "titulo_acao": "O Brasil tem 596 milhões de contas ativas: abrir conta deixou de ser o problema",
+      "unidade": "Contas ativas e abertura digital, 2025 (FEBRABAN/Deloitte)",
+      "fontes": [
+        "febraban-2026"
+      ],
+      "numero": {
+        "valor": "596 mi",
+        "rotulo": "de contas ativas no Brasil em 2025; 19,4 milhões foram abertas digitalmente, 54% das aberturas",
+        "contexto": "Abertura digital já é majoritária e cresce 13% ao ano, enquanto a presencial cai 7%. Cada real a mais em aquisição compra cliente que já tem conta em outro lugar."
+      },
+      "lateral": {
+        "titulo": "O que isso muda",
+        "bullets": [
+          "Com 83% das transações em canais digitais e 78% pelo celular, a disputa é dentro do aplicativo, não na agência",
+          "O Pix tem 154 milhões de usuários pessoas físicas, 89% da população adulta: meio de pagamento não diferencia mais ninguém"
+        ]
+      }
+    },
+    {
+      "id": "multibanco",
+      "secao": "s1",
+      "tipo": "grafico_barras",
+      "titulo_acao": "87% dos clientes têm mais de uma conta e 28% pretendem trocar a principal em seis meses",
+      "unidade": "Multibancarização e intenção de troca, pesquisas 2026 (%)",
+      "fontes": [
+        "stefanini-principalidade",
+        "binds-2026"
+      ],
+      "dados": {
+        "categorias": [
+          "Têm mais de uma conta",
+          "Já deixaram de usar uma instituição",
+          "Pretendem trocar a conta principal em 6 meses"
+        ],
+        "series": [
+          {
+            "nome": "% dos entrevistados",
+            "valores": [
+              87,
+              84.2,
+              28
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "Leitura para a decisão",
+        "bullets": [
+          "A média é de 4,77 instituições por pessoa; só 8,6% usam uma única instituição financeira",
+          "Cancelar é o sintoma tardio: antes, o cliente só muda o salário e o Pix de lugar — e a conta morre em silêncio"
+        ]
+      }
+    },
+    {
+      "id": "motivos",
+      "secao": "s2",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Benefício, tarifa e atendimento empatam como motivo de saída — nenhum é preço sozinho",
+      "unidade": "Motivos para deixar de usar uma instituição, % dos que já saíram (binds.co, 2026; n=1.092)",
+      "fontes": [
+        "binds-2026"
+      ],
+      "dados": {
+        "categorias": [
+          "Benefícios melhores em outro banco",
+          "Tarifas altas",
+          "Atendimento ruim"
+        ],
+        "series": [
+          {
+            "nome": "%",
+            "valores": [
+              20.9,
+              20.5,
+              20.1
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "Onde investir primeiro",
+        "bullets": [
+          "Empate técnico entre os três motivos: cortar tarifa sem melhorar atendimento e benefício resolve um terço do problema",
+          "Atendimento é o motivo mais barato de atacar rápido — e o que aparece no ranking de reclamações do Banco Central"
+        ]
+      }
+    },
+    {
+      "id": "negativa",
+      "secao": "s2",
+      "tipo": "numero_grande",
+      "titulo_acao": "Negativa de crédito rompe ou enfraquece a relação para 79% dos clientes",
+      "unidade": "Reação após negativa de crédito, pesquisa Stefanini/Ecglobal 2026 (cerca de 1,5 mil consumidores)",
+      "fontes": [
+        "stefanini-principalidade"
+      ],
+      "numero": {
+        "valor": "79%",
+        "rotulo": "dos consumidores rompem ou enfraquecem o relacionamento após uma negativa de crédito",
+        "contexto": "Num país com inadimplência das famílias em 8,2% no crédito livre, o maior nível da série do Banco Central, negativa virou experiência de massa. Quem explica o porquê e oferece caminho de volta retém; quem só diz não, perde o cliente para o concorrente."
+      },
+      "lateral": {
+        "titulo": "Implicação prática",
+        "bullets": [
+          "Fluxo pós-negativa com motivo claro, limite alternativo e prazo de reavaliação é retenção, não cortesia",
+          "Medir: percentual de clientes que voltam a transacionar 90 dias após a negativa, com e sem o novo fluxo"
+        ]
+      }
+    },
+    {
+      "id": "salario",
+      "secao": "s3",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Salário é o motivo número um da conta principal — confiança e facilidade vêm logo atrás",
+      "unidade": "Razões para escolher a conta principal, % (Mobile Time/Opinion Box, set/2026; n=4.037)",
+      "fontes": [
+        "opinionbox-principalidade"
+      ],
+      "dados": {
+        "categorias": [
+          "Onde cai o salário",
+          "Conta mais antiga",
+          "Confiança na instituição",
+          "Facilidade de uso"
+        ],
+        "series": [
+          {
+            "nome": "%",
+            "valores": [
+              20.5,
+              19.9,
+              19.8,
+              18.4
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "A âncora",
+        "bullets": [
+          "Quem recebe o salário tende a concentrar Pix, cartão e saldo — principalidade se ganha no dia do pagamento",
+          "O Nubank é a conta principal de 16,1% dos entrevistados: a referência de principalidade hoje é uma fintech, não um bancão"
+        ]
+      }
+    },
+    {
+      "id": "portabilidade",
+      "secao": "s3",
+      "tipo": "bullets",
+      "titulo_acao": "Mais da metade dos pedidos de portabilidade salarial é recusada — a âncora vaza na operação",
+      "unidade": "Portabilidade salarial no Brasil, estudo Zetta 2026",
+      "fontes": [
+        "zetta-portabilidade"
+      ],
+      "bullets": [
+        "Mais da metade dos pedidos de portabilidade salarial foi recusada em 2025, segundo estudo da Zetta",
+        "Entre 2022 e 2024, mais de 10 milhões de solicitações de portabilidade também foram rejeitadas",
+        "De 69% a 79% de quem pediu portabilidade continuou recebendo o salário na instituição de origem",
+        "Cada pedido recusado sem acompanhamento é um cliente que tentou virar principal aqui e desistiu no caminho",
+        "Dado necessário (?): nossa taxa interna de sucesso de portabilidade, por etapa — sem ela não dimensionamos o ganho"
+      ],
+      "lateral": {
+        "titulo": "Investimento com retorno direto",
+        "bullets": [
+          "Acompanhar o pedido até o salário cair — aviso, correção de dado, novo pedido — ataca o vazamento medido, não uma hipótese",
+          "Gatilho: taxa de portabilidade concluída vira métrica semanal da diretoria durante os 90 dias"
+        ]
+      }
+    },
+    {
+      "id": "reclamacoes",
+      "secao": "s3",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Reclamação procedente separa quem retém de quem expulsa: de 12,04 a 55,52 por milhão de clientes",
+      "unidade": "Índice de reclamações procedentes do Banco Central, 4T25 (por milhão de clientes)",
+      "fontes": [
+        "bcb-reclamacoes"
+      ],
+      "dados": {
+        "categorias": [
+          "Nu Pagamentos",
+          "Inter",
+          "Bradesco",
+          "C6",
+          "PicPay"
+        ],
+        "series": [
+          {
+            "nome": "Reclamações procedentes por milhão",
+            "valores": [
+              12.04,
+              39.23,
+              43.89,
+              51.92,
+              55.52
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 2
+      },
+      "lateral": {
+        "titulo": "Atendimento é número público",
+        "bullets": [
+          "O ranking do Banco Central é público e comparável: cliente e imprensa leem a mesma tabela que a diretoria",
+          "Estar no topo do índice é churn anunciado — atendimento ruim já é um dos três motivos de saída empatados"
+        ]
+      }
+    },
+    {
+      "id": "valor-reter",
+      "secao": "s4",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Cliente ativo gera US$ 17,7 por mês e custa US$ 1,1 para servir — perder o maduro é o prejuízo",
+      "unidade": "Receita e custo por cliente ativo do Nubank, 3T26 (release oficial)",
+      "fontes": [
+        "nu-3t26"
+      ],
+      "dados": {
+        "categorias": [
+          "Receita média mensal por cliente ativo",
+          "Custo mensal de servir por cliente ativo"
+        ],
+        "series": [
+          {
+            "nome": "US$/mês",
+            "valores": [
+              17.7,
+              1.1
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
+      },
+      "lateral": {
+        "titulo": "A conta da retenção",
+        "bullets": [
+          "A receita por cliente ativo é cerca de 16 vezes o custo de servir — margem que só existe enquanto o cliente fica e amadurece",
+          "No Inter, safras maduras passam de R$ 133 de receita bruta mensal por cliente: valor cresce com o tempo de casa",
+          "Dado necessário (?): nossa taxa interna de cancelamento e custo de aquisição comparável — não há série pública brasileira; medimos dentro de casa"
+        ]
+      }
+    }
+  ],
+  "fontes": [
+    {
+      "id": "febraban-2026",
+      "nome": "FEBRABAN/Deloitte, Pesquisa de Tecnologia Bancária 2026",
+      "periodo": "2025",
+      "url": "https://portal.febraban.org.br/noticia/4469/pt-br",
+      "trecho": "Oitenta e três por cento das transações bancárias dos brasileiros são feitas pelos canais digitais... De um total de 240,8 bilhões de transações feitas pelos brasileiros em 2025, 78% foram realizadas pelo celular. (Contas: 596 milhões ativas; 19,4 milhões abertas digitalmente, via divulgação da mesma pesquisa.)",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "bcb-pix",
+      "nome": "Banco Central do Brasil, balanço dos 6 anos do Pix (via Agência Gov)",
+      "periodo": "out/2026",
+      "url": "https://gazetadeparnaiba.com.br/2026/11/16/pix-completa-6-anos-como-motor-de-inclusao-e-supera-1-bilhao-de-chaves-cadastradas/",
+      "trecho": "Em outubro de 2026, o ecossistema registrava 154 milhões de usuários pessoas físicas – o equivalente a 89% da população adulta do país – e 14 milhões de pessoas jurídicas ativas.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "stefanini-principalidade",
+      "nome": "Grupo Stefanini/Ecglobal, pesquisa Principalidade Bancária (via Money Report)",
+      "periodo": "2026",
+      "url": "https://www.moneyreport.com.br/dinheiro-2/em-busca-de-credito-consumidor-diversifica-contas-e-acirra-disputa-entre-bancos-e-fintechs/",
+      "trecho": "Segundo o levantamento, 87% dos entrevistados possuem mais de uma conta bancária... 28% afirmam que pretendem trocar de instituição principal nos próximos seis meses... 79% dos consumidores rompem ou enfraquecem o relacionamento com o banco após uma negativa de crédito.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "binds-2026",
+      "nome": "binds.co, O Novo Comportamento Financeiro do Brasileiro 2026 (n=1.609)",
+      "periodo": "jul–ago/2026",
+      "url": "https://binds.co/conteudos/o-novo-comportamento-financeiro/",
+      "trecho": "Apenas 8,6% dos entrevistados usam uma única instituição financeira, e 84,2% já deixaram de usar pelo menos uma. Entre eles, benefícios melhores em outro banco (20,9%), tarifas altas (20,5%) e atendimento ruim (20,1%) aparecem em empate técnico.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "bcb-inadimplencia",
+      "nome": "Banco Central, Estatísticas Monetárias e de Crédito (via ZMoney)",
+      "periodo": "out/2026",
+      "url": "https://zmoney.com.br/blog/inadimplencia-familias-recorde-rotativo-outubro-2026/",
+      "trecho": "A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, o maior nível da série histórica, iniciada em março de 2011, segundo a nota de estatísticas monetárias e de crédito divulgada pelo Banco Central.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "opinionbox-principalidade",
+      "nome": "Mobile Time/Opinion Box, Super Panorama (via Let's Money; n=4.037)",
+      "periodo": "set/2026",
+      "url": "https://www.letsmoney.com.br/fintech/nubank-lidera-conta-principal-pesquisa/",
+      "trecho": "Quatro razões dividem o topo quase em empate. A primeira é ser a conta onde cai o salário, citada por 20,5%. Depois vêm o fato de a conta ser a mais antiga da pessoa (19,9%), a confiança na instituição (19,8%) e a facilidade de uso (18,4%).",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "zetta-portabilidade",
+      "nome": "Zetta, estudo de portabilidade salarial (via Finsiders Brasil)",
+      "periodo": "2025",
+      "url": "https://finsidersbrasil.com.br/economia-open/open-finance-entra-no-radar-para-reduzir-recusas-na-portabilidade-salarial/",
+      "trecho": "Mais da metade dos pedidos de portabilidade salarial foi recusada em 2025, segundo estudo da Zetta... Entre 2022 e 2024, mais de 10 milhões de solicitações também foram rejeitadas... de 69% a 79% continuaram recebendo o salário na instituição de origem.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "bcb-reclamacoes",
+      "nome": "Banco Central, Ranking de Reclamações (via Finsiders Brasil)",
+      "periodo": "4T25",
+      "url": "https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/",
+      "trecho": "O PicPay soma 3.718 reclamações procedentes na extrapolação estatística do BC... índice de 55,52 reclamações a cada milhão de clientes... Na sequência, aparece o C6, com índice de 51,92. Tabela: Nu Pagamentos 12,04; Inter 39,23; Bradesco 43,89.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "nu-3t26",
+      "nome": "Nu Holdings, release oficial de resultados",
+      "periodo": "3T26",
+      "url": "https://filemanager-cdn.mziq.com/published/59a081d2-0d63-4bb5-b786-4c07ae26bc74/a9e74bbf-2187-4c98-a99b-e4819109576e",
+      "trecho": "O Nu adicionou 3,7 milhões de clientes no trimestre, alcançando 143 milhões globalmente: quase 120 milhões no Brasil... Receita Média Mensal por Cliente Ativo (em US$) 17.7... Custo de Servir Médio Mensal por Cliente Ativo (em US$) -1.1.",
+      "acesso": "19/12/2026"
+    },
+    {
+      "id": "inter-4t25",
+      "nome": "Inter&Co, Release de Resultados 4T25",
+      "periodo": "4T25",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/b4dc0b14-a83a-40a9-9545-d9e4f18ed7af/346264e3-6f9e-2860-2cc3-e073a15767bd?origin=2",
+      "trecho": "Atingimos um total de 25 milhões de usuários ativos ao final do ano e a taxa de ativação avançou para 58%... As safras maduras superaram R$133 em ARPAC bruto.",
+      "acesso": "19/12/2026"
+    }
+  ],
+  "numeros": [
+    {
+      "id": "n1",
+      "slide": "contas",
+      "rotulo": "Contas ativas no Brasil, 2025 (FEBRABAN/Deloitte)",
+      "valor": 596,
+      "unidade": "milhões de contas",
+      "fonte_id": "febraban-2026"
+    },
+    {
+      "id": "n2",
+      "slide": "contas",
+      "rotulo": "Contas abertas digitalmente, 2025",
+      "valor": 19.4,
+      "unidade": "milhões",
+      "fonte_id": "febraban-2026"
+    },
+    {
+      "id": "n3",
+      "slide": "contas",
+      "rotulo": "Transações bancárias em canais digitais, 2025",
+      "valor": 83,
+      "unidade": "%",
+      "fonte_id": "febraban-2026"
+    },
+    {
+      "id": "n4",
+      "slide": "contas",
+      "rotulo": "Usuários pessoas físicas do Pix, out/2026 (Banco Central)",
+      "valor": 154,
+      "unidade": "milhões",
+      "fonte_id": "bcb-pix"
+    },
+    {
+      "id": "n5",
+      "slide": "multibanco",
+      "rotulo": "Clientes com mais de uma conta (Stefanini/Ecglobal)",
+      "valor": 87,
+      "unidade": "%",
+      "fonte_id": "stefanini-principalidade"
+    },
+    {
+      "id": "n6",
+      "slide": "multibanco",
+      "rotulo": "Já deixaram de usar pelo menos uma instituição (binds.co)",
+      "valor": 84.2,
+      "unidade": "%",
+      "fonte_id": "binds-2026"
+    },
+    {
+      "id": "n7",
+      "slide": "multibanco",
+      "rotulo": "Pretendem trocar a instituição principal em 6 meses (Stefanini/Ecglobal)",
+      "valor": 28,
+      "unidade": "%",
+      "fonte_id": "stefanini-principalidade"
+    },
+    {
+      "id": "n8",
+      "slide": "motivos",
+      "rotulo": "Saíram por benefícios melhores em outro banco",
+      "valor": 20.9,
+      "unidade": "%",
+      "fonte_id": "binds-2026"
+    },
+    {
+      "id": "n9",
+      "slide": "motivos",
+      "rotulo": "Saíram por tarifas altas",
+      "valor": 20.5,
+      "unidade": "%",
+      "fonte_id": "binds-2026"
+    },
+    {
+      "id": "n10",
+      "slide": "motivos",
+      "rotulo": "Saíram por atendimento ruim",
+      "valor": 20.1,
+      "unidade": "%",
+      "fonte_id": "binds-2026"
+    },
+    {
+      "id": "n11",
+      "slide": "negativa",
+      "rotulo": "Rompem ou enfraquecem a relação após negativa de crédito",
+      "valor": 79,
+      "unidade": "%",
+      "fonte_id": "stefanini-principalidade"
+    },
+    {
+      "id": "n12",
+      "slide": "negativa",
+      "rotulo": "Inadimplência das famílias no crédito livre, out/2026 (Banco Central)",
+      "valor": 8.2,
+      "unidade": "%",
+      "fonte_id": "bcb-inadimplencia"
+    },
+    {
+      "id": "n13",
+      "slide": "salario",
+      "rotulo": "Conta principal é onde cai o salário",
+      "valor": 20.5,
+      "unidade": "%",
+      "fonte_id": "opinionbox-principalidade"
+    },
+    {
+      "id": "n14",
+      "slide": "salario",
+      "rotulo": "Conta principal por ser a mais antiga",
+      "valor": 19.9,
+      "unidade": "%",
+      "fonte_id": "opinionbox-principalidade"
+    },
+    {
+      "id": "n15",
+      "slide": "salario",
+      "rotulo": "Conta principal por confiança na instituição",
+      "valor": 19.8,
+      "unidade": "%",
+      "fonte_id": "opinionbox-principalidade"
+    },
+    {
+      "id": "n16",
+      "slide": "salario",
+      "rotulo": "Conta principal por facilidade de uso",
+      "valor": 18.4,
+      "unidade": "%",
+      "fonte_id": "opinionbox-principalidade"
+    },
+    {
+      "id": "n17",
+      "slide": "portabilidade",
+      "rotulo": "? Nossa taxa interna de sucesso de portabilidade salarial, por etapa — dado interno necessário",
+      "valor": null,
+      "unidade": "%",
+      "faltante": true
+    },
+    {
+      "id": "n18",
+      "slide": "reclamacoes",
+      "rotulo": "Reclamações procedentes Nu Pagamentos, 4T25 (BC)",
+      "valor": 12.04,
+      "unidade": "por milhão de clientes",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n19",
+      "slide": "reclamacoes",
+      "rotulo": "Reclamações procedentes Inter, 4T25 (BC)",
+      "valor": 39.23,
+      "unidade": "por milhão de clientes",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n20",
+      "slide": "reclamacoes",
+      "rotulo": "Reclamações procedentes Bradesco, 4T25 (BC)",
+      "valor": 43.89,
+      "unidade": "por milhão de clientes",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n21",
+      "slide": "reclamacoes",
+      "rotulo": "Reclamações procedentes C6, 4T25 (BC)",
+      "valor": 51.92,
+      "unidade": "por milhão de clientes",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n22",
+      "slide": "reclamacoes",
+      "rotulo": "Reclamações procedentes PicPay, 4T25 (BC)",
+      "valor": 55.52,
+      "unidade": "por milhão de clientes",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n23",
+      "slide": "valor-reter",
+      "rotulo": "Receita média mensal por cliente ativo, Nubank 3T26",
+      "valor": 17.7,
+      "unidade": "US$/mês",
+      "fonte_id": "nu-3t26"
+    },
+    {
+      "id": "n24",
+      "slide": "valor-reter",
+      "rotulo": "Custo mensal de servir por cliente ativo, Nubank 3T26",
+      "valor": 1.1,
+      "unidade": "US$/mês",
+      "fonte_id": "nu-3t26"
+    },
+    {
+      "id": "n25",
+      "slide": "valor-reter",
+      "rotulo": "Receita por cliente ativo ÷ custo de servir (17,7 ÷ 1,1)",
+      "valor": 16.1,
+      "unidade": "vezes",
+      "formula": "{n23}/{n24}",
+      "entradas": [
+        "n23",
+        "n24"
       ]
-     }
-    ]
-   },
-   "fontes": [
-    "interno"
-   ],
-   "id": "salto",
-   "lateral": {
-    "bullets": [
-     "Não foi um mês ruim: são quatro trimestres de alta contínua, o que aponta causa estrutural, não incidente",
-     "A aceleração coincide com a mudança da campanha de aquisição para microempresas, em mar/2026"
-    ],
-    "titulo": "Leitura"
-   },
-   "secao": "s1",
-   "tipo": "grafico_linha",
-   "titulo_acao": "O churn mensal dobrou em doze meses, com aceleração clara a partir do segundo trimestre",
-   "unidade": "Churn de clientes, % da base ativa ao mês, jan/2025–dez/2026"
-  },
-  {
-   "fontes": [
-    "interno"
-   ],
-   "id": "custo",
-   "lateral": {
-    "bullets": [
-     "Base média de 10 mil clientes ativos e churn médio de 4,3% ao mês nos últimos três meses",
-     "Custo de aquisição inclui mídia, comissão e onboarding; não inclui suporte"
-    ],
-    "titulo": "Base da conta"
-   },
-   "numero": {
-    "contexto": "Cerca de 5.160 cancelamentos ao ano a um custo de aquisição médio de R$ 2.210 por cliente. A receita nova de aquisição no mesmo período é de R$ 12,8 milhões: estamos pagando para andar de lado.",
-    "rotulo": "Custo anual de reposição de clientes cancelados",
-    "valor": "R$ 11,4 mi"
-   },
-   "secao": "s1",
-   "tipo": "numero_grande",
-   "titulo_acao": "Repor quem cancela custa R$ 11,4 milhões ao ano — quase tudo que a aquisição nova traz de receita"
-  },
-  {
-   "dados": {
-    "casas_decimais": 1,
-    "categorias": [
-     "Micro (até 9 func.)",
-     "Pequena (10–49)",
-     "Média (50–249)"
-    ],
-    "series": [
-     {
-      "destaque": true,
-      "nome": "Churn mensal",
-      "valores": [
-       6.8,
-       2.9,
-       1.6
-      ]
-     }
-    ]
-   },
-   "fontes": [
-    "interno",
-    "sebrae"
-   ],
-   "id": "mix",
-   "lateral": {
-    "bullets": [
-     "Microempresas são 58% dos clientes novos desde mar/2026, contra 31% um ano antes",
-     "Mesmo sem piora em nenhum porte, só a mudança de mix elevaria o churn total de 2,1% para cerca de 3,6%"
-    ],
-    "titulo": "O que isso muda"
-   },
-   "secao": "s2",
-   "tipo": "grafico_barras",
-   "titulo_acao": "Microempresa cancela mais de quatro vezes mais que a empresa média — e virou a maioria da base nova",
-   "unidade": "Churn mensal por porte, % ao mês, média do 4T26"
-  },
-  {
-   "dados": {
-    "casas_decimais": 0,
-    "categorias": [
-     "Emitiu em até 7 dias",
-     "Emitiu depois de 7 dias",
-     "Nunca emitiu"
-    ],
-    "series": [
-     {
-      "destaque": true,
-      "nome": "Meses até cancelar",
-      "valores": [
-       14,
-       8,
-       3
-      ]
-     }
-    ]
-   },
-   "fontes": [
-    "interno"
-   ],
-   "id": "ativacao",
-   "lateral": {
-    "bullets": [
-     "A ativação é o ponto de maior alavanca: 41% das microempresas novas nunca emitem a primeira cobrança",
-     "O onboarding atual pressupõe financeiro dedicado — exatamente o que a microempresa não tem"
-    ],
-    "titulo": "Implicação"
-   },
-   "secao": "s2",
-   "tipo": "grafico_barras",
-   "titulo_acao": "Quem não emite a primeira cobrança em sete dias cancela na metade do tempo de quem emite",
-   "unidade": "Tempo mediano até o cancelamento, meses, por comportamento na primeira semana"
-  },
-  {
-   "bullets": [
-    "O reajuste de 9% em jan/2026 elevou cancelamentos por preço, mas eles são 12% do total — e o churn já subia antes dele",
-    "O tempo de resposta do suporte dobrou no pico, porém clientes que nunca abriram chamado cancelam na mesma taxa dos demais",
-    "Dois concorrentes lançaram planos para microempresas, mas a perda para concorrente direto é menor que a perda por abandono silencioso"
-   ],
-   "fontes": [
-    "interno"
-   ],
-   "id": "nao-explica",
-   "secao": "s3",
-   "tipo": "bullets",
-   "titulo_acao": "Preço, suporte e concorrência pioram o quadro, mas nenhum dos três explica a dobra"
-  },
-  {
-   "fontes": [
-    "interno"
-   ],
-   "id": "plano",
-   "secao": "s4",
-   "tabela": {
-    "cabecalhos": [
-     "Frente",
-     "O que muda",
-     "Dono"
-    ],
-    "larguras": [
-     1.8,
-     4.2,
-     1.8
-    ],
-    "linhas": [
-     [
-      "Oferta por porte",
-      "Plano micro com preço e limites próprios; fim do desconto que atrai quem não fica",
-      "Produto + Comercial"
-     ],
-     [
-      "Ativação em 7 dias",
-      "Onboarding assistido e meta de primeira cobrança na primeira semana",
-      "Sucesso do cliente"
-     ],
-     [
-      "Aquisição",
-      "Pausar mídia para microempresa até a ativação passar de 60%",
-      "Marketing"
-     ],
-     [
-      "Suporte",
-      "Fila separada para cliente novo nos primeiros 90 dias",
-      "Operações"
-     ]
-    ]
-   },
-   "tipo": "tabela",
-   "titulo_acao": "O plano de 90 dias separa a oferta por porte e ataca a ativação antes de gastar mais em aquisição",
-   "unidade": "Frentes do plano de retenção, próximos 90 dias"
-  },
-  {
-   "fontes": [
-    "interno"
-   ],
-   "id": "gatilhos",
-   "secao": "s4",
-   "tabela": {
-    "cabecalhos": [
-     "Métrica",
-     "Meta",
-     "Se não bater"
-    ],
-    "larguras": [
-     2.6,
-     1.4,
-     3.8
-    ],
-    "linhas": [
-     [
-      "Ativação em 7 dias (micro)",
-      "≥ 60%",
-      "Manter pausa de mídia e redesenhar onboarding"
-     ],
-     [
-      "Churn mensal total",
-      "≤ 3,2%",
-      "Revisar preço e oferta do plano micro"
-     ],
-     [
-      "Churn de microempresas",
-      "≤ 5,0%",
-      "Avaliar sair do segmento micro"
-     ]
-    ]
-   },
-   "tipo": "tabela",
-   "titulo_acao": "No fim do trimestre, três números decidem se voltamos a acelerar a aquisição de microempresas",
-   "unidade": "Gatilhos de decisão, avaliação em mar/2027"
-  }
- ],
- "sumario_executivo": [
-  {
-   "secao": "s1",
-   "texto": "O churn mensal saltou de 2,1% para 4,3% em doze meses, e o custo de reposição já consome a margem de crescimento"
-  },
-  {
-   "secao": "s2",
-   "texto": "A causa principal é mix: microempresas viraram 58% da base nova e cancelam mais de quatro vezes mais que o cliente tradicional"
-  },
-  {
-   "secao": "s3",
-   "texto": "Preço e suporte pioram o quadro, mas não explicam a dobra — o produto foi desenhado para outro cliente"
-  },
-  {
-   "secao": "s4",
-   "texto": "O plano de 90 dias separa a oferta por porte, corrige a ativação e coloca gatilho de decisão no fim do trimestre"
-  }
- ]
+    },
+    {
+      "id": "n26",
+      "slide": "valor-reter",
+      "rotulo": "Receita bruta mensal por cliente das safras maduras, Inter 4T25 (acima de)",
+      "valor": 133,
+      "unidade": "R$/mês",
+      "fonte_id": "inter-4t25"
+    },
+    {
+      "id": "n27",
+      "slide": "valor-reter",
+      "rotulo": "? Nossa taxa interna de cancelamento mensal e custo de aquisição — sem série pública brasileira comparável",
+      "valor": null,
+      "unidade": "%",
+      "faltante": true
+    }
+  ],
+  "proximos_passos": [
+    {
+      "acao": "Aprovar plano de retenção de 90 dias (portabilidade, pós-negativa, atendimento)",
+      "responsavel": "Diretoria",
+      "prazo": "dez/2026"
+    },
+    {
+      "acao": "Medir taxa interna de sucesso de portabilidade e cancelamento mensal (?)",
+      "responsavel": "Dados",
+      "prazo": "jan/2027"
+    },
+    {
+      "acao": "Lançar acompanhamento de portabilidade até o salário cair",
+      "responsavel": "Produto",
+      "prazo": "jan/2027"
+    },
+    {
+      "acao": "Revisar gatilhos: principalidade, reclamações BC e retorno pós-negativa",
+      "responsavel": "Diretoria",
+      "prazo": "mar/2027"
+    }
+  ]
 }
