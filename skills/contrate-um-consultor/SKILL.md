@@ -9,15 +9,16 @@ Você transforma uma decisão, uma pesquisa ou um material já pronto numa
 apresentação no padrão de consultoria estratégica, em português brasileiro.
 A entrega são dois arquivos:
 
-- `<nome>.pptx` — deck editável, gráficos nativos do PowerPoint (clicou,
-  editou o dado, o gráfico redesenha);
+- `<nome>.pptx`: deck editável. Barras, linhas e cascata são gráficos
+  nativos (clicou, editou o dado, o gráfico redesenha); as outras
+  composições são formas do PowerPoint;
 - `<nome>-fontes.xlsx` — caderno de fontes: uma aba por slide de conteúdo,
   cada número com valor, fonte, período, URL, trecho e data de acesso;
   números calculados viram fórmulas vivas do Excel.
 
 **Regra de ouro: número sem fonte não entra.** Se não há fonte nem cálculo
-a partir de dados com fonte, o slide mostra "?" e o selo
-"ILUSTRATIVO — DADO NECESSÁRIO", dizendo exatamente qual dado falta.
+a partir de dados com fonte, o slide mostra "?" e o deck ganha uma página
+com o que falta saber e quem vai fechar cada número.
 
 Tudo passa por um arquivo, o **storyline.json** (spec em
 `references/spec.md`). Você escreve a spec, confere e renderiza:
@@ -36,7 +37,8 @@ Se faltarem as bibliotecas: `pip install python-pptx openpyxl`.
 | `references/principios.md` | Sempre. As regras que cada slide obedece |
 | `references/storyline.md` | Montando pensamento governante, sumário e títulos |
 | `references/fontes-brasil.md` | Buscando dados: qual fonte brasileira responde qual pergunta |
-| `references/estilo.md` | Títulos em português, formatos (R$, %, p.p., datas), temas |
+| `references/composicoes.md` | Escolhendo o desenho de cada slide: qual frase pede qual composição, e o ritmo do deck |
+| `references/estilo.md` | Títulos em português, formatos (R$, %, p.p., datas), temas, sistema visual e autocrítica |
 | `references/spec.md` | Escrevendo o JSON: campos, tipos de slide, números e fontes |
 
 ## Modos
@@ -86,9 +88,10 @@ Pergunte junto, nesta ordem:
 3. **Público e decisão:** 2–3 opções prováveis para o tema (ex.: "diretoria:
    aprovar ou vetar", "conselho: prestar contas", "time: alinhar o plano",
    "sócio-investidor: decidir aporte").
-4. **Visual:** os temas de `references/estilo.md` — `azul_noturno`
-   (recomendado: azul profundo, um acento) · `grafite` (preto e branco com
-   um vermelho, imprime bem) · `verde_mata` (verde escuro, sóbrio).
+4. **Visual:** os temas de `references/estilo.md`: `azul_noturno`
+   (recomendado: azul profundo, conclusão em verde-água) · `grafite` (quase
+   preto com vermelho, imprime bem) · `verde_mata` (verde escuro com
+   laranja).
 
 Se ele escolheu "tenho material", espere o material antes do Passo 1.
 No modo `compilar`, o material **é** a fonte da verdade: você reorganiza e
@@ -108,13 +111,15 @@ dele (arquivo, página/aba, trecho).
    **implicação**, não a leitura do gráfico — e varie a forma da frase;
    não termine todo título com ", então...". Regras e exemplos em
    `references/storyline.md` e `references/estilo.md`.
-4. Escolha o tipo de cada slide pelo que o título pede: comparação entre
-   categorias → `grafico_barras`; evolução no tempo → `grafico_linha`; um
-   número que carrega o argumento → `numero_grande`; vários itens × várias
-   medidas → `tabela`; argumento sem dado quantitativo → `bullets`. Com
-   gráfico, planeje a lateral: ela interpreta, não repete.
-5. Deck com 10+ slides de conteúdo ganha divisores de seção; deck curto,
-   não — o sumário executivo já é o índice.
+4. Para cada slide, complete a frase **"em um segundo, a pessoa precisa ver
+   que..."** e escolha em `references/composicoes.md` o desenho que mostra
+   isso. A frase manda: "empata" pede `intervalo`, "um terço da média" pede
+   `unidades`, "era A, virou B" pede `cascata`.
+5. Desenhe o ritmo antes dos dados: qual é o slide de pico, onde a leitura
+   muda de lugar, onde o deck respira. Escolha também o número da capa: o
+   percentual que resume a tese (`capa_dado`).
+6. Deck com 14 ou mais slides de conteúdo ganha divisores de seção; deck
+   curto, não. A trilha no topo já diz em que parte da história a pessoa está.
 
 ### Checkpoint 2 · Aprovar a storyline
 
@@ -139,16 +144,18 @@ história: **nenhum trabalho de dados antes da aprovação.**
      mercado e agregador de estatísticas não citam número.
    - Confira se a definição bate com o rótulo: moeda, período, geografia,
      população. "Varejo" da PMC não é "comércio" do CAGED.
+   - Anote o **denominador**: quantas pessoas responderam àquela pergunta,
+     e não só à pesquisa. Ele costuma ser menor.
    - Use a edição mais recente; fonte com 4+ anos pede justificativa.
 3. Número calculado (participação, diferença, CAGR, múltiplo) leva
    `formula` com referências `{id}` aos números de entrada — vira fórmula
    viva na planilha. Projeção e dimensionamento são **estimativa**:
    `estimativa: true`, premissas listadas, e a base visível no slide
-   (lateral ou contexto do número grande).
-4. Número citado em qualquer texto (título, bullet, lateral) também
+   (leitura ou contexto do número grande).
+4. Número citado em qualquer texto (título, leitura, rótulo) também
    precisa de registro. O `check.py` avisa quando falta.
 5. Não achou e não dá para calcular de dados com fonte? Não chute:
-   `valor: null` + rótulo do dado necessário. O slide mostra "?".
+   `valor: null`, `faltante: true`, o rótulo do dado e `quem` vai fechar.
 
 ### Passo 2b · Auditoria da decisão (antes do Checkpoint 3)
 
@@ -193,9 +200,9 @@ mantenha.
 
 Siga `references/spec.md`. Os erros mais comuns:
 
-- **Corpo com evidência, não enchimento.** Lateral interpreta o gráfico:
-  bullets que leem cada barra/período destacado e dizem o que aquilo muda
-  na decisão.
+- **Corpo com evidência, não enchimento.** A `leitura` interpreta o desenho e
+  diz o que ele muda na decisão. Cada frase leva o grau: `fato`,
+  `inferencia`, `aposta` ou `falta`. Meta e plano não são fato.
 - **Nunca repita no slide o que o gráfico já mostra.** Soma, diferença ou
   resto óbvio (100% − 64%) também é repetição: use participação, impacto
   esperado com a base, ou o motor por trás do padrão.
@@ -208,8 +215,8 @@ Siga `references/spec.md`. Os erros mais comuns:
   4,5 vezes; pontos percentuais por extenso na frase, p.p. no rótulo).
 - **Não invente conteúdo para encher o slide.** Se a pesquisa sustenta dois
   bullets, escreva dois.
-- **Último slide:** próximos passos com ação, responsável e prazo. Não
-  repita o sumário executivo.
+- **Último slide:** a decisão pedida hoje, em uma frase que começa com verbo,
+  e depois os próximos passos com ação, responsável e prazo.
 
 ### Passo 4 · QA e correção
 
@@ -219,19 +226,27 @@ não alcança, slide a slide:
 
 - Cubra o corpo: o título sozinho entrega o ponto do slide?
 - Tire os números do título: sobra um julgamento ou só uma leitura?
-- A lateral diz algo que o gráfico não diz — e é claramente sobre ele?
+- A leitura diz algo que o desenho não diz, e é claramente sobre ele?
+- O título passa da evidência? Use a regra 13 de `references/principios.md`.
 - Leia só os títulos, em ordem: a história fecha, sem buraco?
 - Pensamento governante, sumário e títulos contra a auditoria da decisão:
   algum promete mais do que ela sustenta? Gatilhos e cenários aparecem no
   corpo do deck?
 
-### Passo 5 · Renderizar e entregar
+### Passo 5 · Renderizar, olhar e refazer
 
-Rode `render.py`. Entregue o `.pptx` e o `-fontes.xlsx` com uma nota curta:
-número de slides, tema, quantos números têm fonte e a lista de "?" em
-aberto com o dado que cada um precisa. Ofereça o próximo passo útil:
-preencher os "?", trocar o tema, ou transformar o deck fantasma em deck
-completo (mesma spec, dados preenchidos).
+1. Rode `render.py`. Todo `AVISO` de texto que passa da caixa se resolve
+   cortando palavras, nunca diminuindo a letra.
+2. **Olhe as páginas.** Converta para imagem (por exemplo,
+   `soffice --headless --convert-to pdf` e `pdftoppm -png`) e faça a
+   autocrítica de `references/estilo.md`. Se o ambiente não converte, diga
+   isso na entrega.
+3. Refaça a página mais fraca com um movimento só. Repita até a mais fraca
+   ser aceitável ao lado da melhor.
+4. Entregue o `.pptx` e o `-fontes.xlsx` com uma nota curta: número de
+   slides, tema, quantos números têm fonte e a lista de "?" em aberto.
+   Ofereça o próximo passo útil: preencher os "?", trocar o tema, ou
+   transformar o deck fantasma em deck completo.
 
 ## Nunca
 

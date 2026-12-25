@@ -1,10 +1,29 @@
-# Caso 3 — Indústria de alimentos: canal direto sem brigar com o varejo?
+# Caso 3: a indústria de alimentos deve entrar no canal direto sem brigar com o varejo?
 
-**Empresa:** indústria de alimentos (empresa genérica — o que é real aqui é o mercado). **Público:** conselho. **Decisão:** aprovar piloto D2C com teto de investimento. **Tema:** `verde_mata`. **Resultado:** deck de 16 slides (capa, sumário, 4 divisores, 8 de conteúdo, próximos passos, apêndice de fontes) + caderno de fontes com aba por slide e fórmulas vivas.
+![Todos os slides do caso](../../assets/slides/03-alimentos-d2c-completo.png)
 
-> **Os números de mercado são reais**, pesquisados em fontes públicas brasileiras em 19/12/2026, cada um com fonte, período, URL e trecho no caderno de fontes. O que continua genérico é a empresa — por isso os dados internos dela aparecem como "?", dizendo exatamente o que falta, em vez de valor inventado. São 21 números com fonte, 2 calculado(s) por fórmula viva e 2 faltante(s) marcado(s).
+**Empresa:** indústria de alimentos, genérica. **Público:** conselho. **Decisão:** aprovar um piloto de canal direto com teto de investimento. **Tema:** `verde_mata`. **Resultado:** 13 slides e uma planilha com 42 números com fonte, 7 calculados por fórmula viva e 5 marcados como "?".
 
-A tensão é real nos números: indústria de R$ 1,388 trilhão (ABIA), varejo alimentar de R$ 1,145 trilhão com os 10 maiores grupos em cerca de 32,7% (ABRAS/NielsenIQ) — e, ao mesmo tempo, alimentos online em só 1,4% do valor, com o consumo massivo online crescendo 25% ao ano e alcançando 29,6% dos lares (NielsenIQ). Piloto complementar com teto, não guerra com o varejo.
+O varejo leva 72% da venda da indústria no país (cálculo sobre dados da ABIA), e só 1,4% do valor de alimentos foi vendido online em 2024 (NielsenIQ Ebit). O crescimento de 25% que aparece no setor é da cesta inteira de consumo massivo, e o deck avisa que ele não vale como taxa de alimentos. O piloto é uma aposta, com o que a derrubaria escrito no slide.
+
+Os números de mercado foram pesquisados em 19/12/2026 e reconferidos na página de origem em 25/12/2026.
+
+## Pensamento governante
+
+> Devemos aprovar um piloto de canal direto com teto: pequeno para não ferir o varejo, medido para decidir a escala
+
+## Títulos dos slides
+
+Leia só eles: a história fecha.
+
+1. O varejo leva 72% da venda da indústria no país: é ele que o canal direto não pode ferir
+2. Cinco redes fazem 26% do varejo alimentar: a conversa com elas vem antes do piloto
+3. Alimento vende pela internet um terço da média do consumo massivo
+4. Três em cada dez lares já compram consumo massivo pela internet
+5. De cada R$ 100 da família, cerca de R$ 9,50 vão para comer em casa
+6. O pedido por aplicativo tem número. A compra direta da indústria é o que o piloto precisa medir
+7. Loja própria se justifica pelo dado do consumidor; se a meta for só vender, marketplace vem antes
+8. O conselho aprova um teto, não um canal: cada etapa tem regra para passar e parar
 
 ## Prompt que reproduz o caso
 
@@ -15,47 +34,43 @@ públicos brasileiros reais (ABIA, ABRAS, NielsenIQ, IBGE) com fonte para
 cada número; onde faltar dado, deixe "?".
 ```
 
-## Pensamento governante
+Depois da primeira versão, textos e gráficos foram revisados contra as fontes e o desenho foi refeito.
 
-> Devemos aprovar um piloto de canal direto com teto de investimento: o online de alimentos ainda é 1,4% do valor, mas cresce 25% ao ano — entrar pequeno agora compra aprendizado sem ameaçar o varejo que paga as contas
+## Números calculados
 
-## Títulos de ação (leia só eles: a história fecha)
+- Varejo nas vendas do mercado interno: 732 ÷ (732 + 287,9) = **cerca de 72%**
+- Cinco maiores redes no varejo alimentar: R$ 298,2 bilhões ÷ R$ 1.145 bilhões = **26,0%**
+- Comida em casa no orçamento: 14,0% × 67,9% = **cerca de R$ 9,50 de cada R$ 100**
 
-1. A indústria de alimentos fatura R$ 1,388 trilhão e o varejo segue sendo o canal que manda
-2. Os cinco maiores supermercados concentram cerca de 26,0% do varejo alimentar
-3. Alimentos online é só 1,4% do valor vendido — a janela de entrar barato ainda está aberta
-4. O consumo massivo online cresce 25% ao ano e já alcança 29,6% dos lares
-5. O e-commerce brasileiro já movimenta R$ 351 bilhões — alimento é a categoria atrasada, não a exceção
-6. Alimentação é 14,0% do orçamento da família — R$ 1.113 por mês disputados item a item
-7. O iFood fez 180 milhões de pedidos num único mês: pedir comida pelo celular virou rotina
-8. Piloto complementar com teto: dados, recorrência e teste — sem prometer substituir o varejo
+## O que ficou como "?"
 
-## Fontes reais utilizadas
+- Fatia vendida online na nossa categoria: a publicação abre só as cestas maiores.
+- Ritmo de crescimento de alimentos online isolado: a publicação só abre o consumo massivo total.
+- Tamanho do canal direto de alimentos no Brasil: sem fonte pública com método localizada.
+- Valor do teto de investimento e meta de margem por pedido: definição interna do conselho.
+- Custo de última milha da nossa cesta e região: medir no piloto.
 
-| Fonte | Período do dado | URL | Acesso |
-|---|---|---|---|
-| ABIA, balanço anual da indústria de alimentos e bebidas | 2025 | https://abia.org.br/release/industria-de-alimentos-contribui-para-conter-inflacao-lidera-a-geracao-de-empregos-e-sustenta-crescimento-em-2025/ | 19/12/2026 |
-| ABRAS/NielsenIQ, Ranking ABRAS 2026 | 2025 | https://www.abras.com.br/eventos/ranking-abras/2026 | 19/12/2026 |
-| NielsenIQ Ebit, Webshoppers 51 (versão free) | 2024 | https://nielseniq.com/wp-content/uploads/sites/4/2025/04/NIQ-E-commerce-Webshoppers_Free_-Ed.51.pdf | 19/12/2026 |
-| NielsenIQ, Do Clique à Comodidade: Presente e Futuro do E-commerce | ano móvel até jun/2026 | https://nielseniq.com/global/pt/insights/analysis/2026/do-clique-a-comodidade-presente-e-futuro-do-ecommerce/ | 19/12/2026 |
-| IBGE, Pesquisa de Orçamentos Familiares (POF) 2024–2025; IPCA nov/2026 | 2024–2025 | https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48781-despesas-com-alimentacao-e-saude-ganham-espaco-no-orcamento-das-familias | 19/12/2026 |
-| iFood, release institucional oficial | nov/2025 | https://institucional.ifood.com.br/releases/ifood-bate-novo-recorde-no-mes-de-novembro-com-180-milhoes-de-pedidos-totais | 19/12/2026 |
-| Cetic.br/NIC.br, TIC Empresas 2025 | 2025 | https://nic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf | 19/12/2026 |
-| Vindi + Opinion Box, Pesquisa de Assinaturas 2026 (n=1.040) | jun–jul/2026 | https://blog.vindi.com.br/pesquisa-de-assinaturas/ | 19/12/2026 |
+## Limites dos dados
 
-## Números calculados (fórmulas vivas no caderno)
+- O faturamento de cada rede foi lido na imprensa, arredondado a uma casa.
+- Os 180 milhões de pedidos do iFood são número da própria empresa, sem auditoria pública localizada.
 
-- Participação das 5 maiores redes no varejo alimentar: R$ 298,2 bilhões ÷ R$ 1.145 bilhões = **cerca de 26,0%** (fórmula viva)
-- Participação das 10 maiores: R$ 374,1 bilhões ÷ R$ 1.145 bilhões = **cerca de 32,7%** (fórmula viva)
+## Fontes
 
-## O que ficou como "?" — e por quê
-
-- **Tamanho do D2C de alimentos no Brasil** — os números que circulam não têm metodologia primária verificável; não dimensionamos o piloto sobre chute.
-- **Custo de última milha da nossa cesta e região** — sem benchmark público defensável; o piloto mede pedido a pedido.
+| Fonte | Período do dado | Acesso |
+|---|---|---|
+| [ABIA, balanço anual da indústria de alimentos e bebidas](https://abia.org.br/release/industria-de-alimentos-contribui-para-conter-inflacao-lidera-a-geracao-de-empregos-e-sustenta-crescimento-em-2025/) | 2025 | 25/12/2026 |
+| [ABRAS/NielsenIQ, Ranking ABRAS 2026](https://www.abras.com.br/eventos/ranking-abras/2026) | 2025 | 25/12/2026 |
+| [Ranking ABRAS 2026 (via IstoÉ Dinheiro)](https://istoedinheiro.com.br/redes-supermercado-faturam) | 2025 | 25/12/2026 |
+| [NielsenIQ Ebit, Webshoppers 51 (versão free)](https://nielseniq.com/wp-content/uploads/sites/4/2025/04/NIQ-E-commerce-Webshoppers_Free_-Ed.51.pdf) | 2023 e 2024 | 25/12/2026 |
+| [NielsenIQ, Do Clique à Comodidade: Presente e Futuro do E-commerce](https://nielseniq.com/global/pt/insights/analysis/2026/do-clique-a-comodidade-presente-e-futuro-do-ecommerce/) | ano móvel até jun/2026 | 25/12/2026 |
+| [IBGE, Pesquisa de Orçamentos Familiares (POF)](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48781-despesas-com-alimentacao-e-saude-ganham-espaco-no-orcamento-das-familias) | 2024–2025 | 25/12/2026 |
+| [IBGE, IPCA (via Agência Brasil)](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos) | nov/2026 | 25/12/2026 |
+| [iFood, número da empresa (via Mobile Time)](https://www.mobiletime.com.br/noticias/05/12/2025/ifood-180-mi-de-pedidos/) | nov/2025 | 25/12/2026 |
+| [Cetic.br/NIC.br, TIC Empresas 2025](https://nic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf) | 2025 | 25/12/2026 |
+| [Vindi + Opinion Box, Pesquisa de Assinaturas 2026 (n=1.040)](https://blog.vindi.com.br/pesquisa-de-assinaturas/) | jun–jul/2026 | 25/12/2026 |
 
 ## Como regenerar
-
-Os binários (`.pptx`, `.xlsx`) ficam fora do repositório; gere a partir da storyline:
 
 ```bash
 pip install python-pptx openpyxl

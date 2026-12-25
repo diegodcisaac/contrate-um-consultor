@@ -2,139 +2,122 @@
 
 # Contrate um consultor
 
-Você já saiu de uma reunião com a sensação de que todo mundo viu os slides, mas ninguém decidiu nada? Este projeto existe para resolver isso.
+Um deck de decisão precisa de três coisas: uma recomendação, a fonte de cada número e a lista do que ainda não se sabe. Esta skill faz o seu agente de IA (Claude Code e similares) entregar as três, em português e com dados brasileiros.
 
-O **contrate-um-consultor** é um pacote de instruções para o seu agente de IA (Claude Code e similares). Com ele, você conta qual decisão precisa tomar — expandir, cortar, lançar, investir — e recebe de volta uma apresentação clara, em português, feita para a decisão acontecer. Não é slide bonito por slide bonito: é uma história que se sustenta, um título por slide que já entrega a conclusão, e cada número com a fonte anotada, para você responder sem gaguejar quando perguntarem "de onde saiu isso?".
+Você conta a decisão que precisa tomar. Recebe um PowerPoint editável, com um título por slide que já entrega a conclusão, e uma planilha com a origem de cada número.
 
-*In English: an agent skill that turns a decision or research into a clear, consulting-style deck — rebuilt from scratch for Brazilian Portuguese, Brazilian sources and Brazilian boardroom reality.*
+![Capas dos três casos, feitas de mil quadrados cada: 675 acesos em massa, 86 espalhados e 14 em um bloco pequeno](assets/slides/capas.png)
+
+As capas já trazem um dado. São mil quadrados, e os acesos valem o número que resume a tese: 67,5%, 8,6% e 1,4%.
+
+*In English: an agent skill that turns a decision or research into a consulting-style deck, written from scratch for Brazilian Portuguese, Brazilian sources and Brazilian boardrooms.*
 
 Feito por **Diego Isaac**, estrategista de marcas (*Posicionamento. Narrativa. Cultura.*). Mais em [diegoisaac.com.br](https://diegoisaac.com.br).
 
-## Como funciona, em três passos
-
-Pense nele como um consultor que trabalha para você — e que para para alinhar nos momentos certos, em vez de sumir e voltar com 40 slides prontos.
-
-1. **Você conta a decisão.** Uma frase basta: "a diretoria precisa decidir se expandimos para o interior". Se você já tiver pesquisa, planilha ou um material pronto, pode compartilhar também. Ele faz algumas perguntas simples, sempre de múltipla escolha — você só escolhe, nunca precisa redigir nada.
-2. **Ele propõe a história, e você aprova.** Antes de qualquer número, ele mostra o raciocínio: qual é a resposta que a apresentação defende, quais são os capítulos e o título de cada slide. Você lê, ajusta o que quiser e aprova. É o momento mais barato de mudar de ideia — depois disso, ele vai atrás dos dados.
-3. **Você recebe dois arquivos.** A apresentação em PowerPoint, editável de verdade (clicou no gráfico, editou o número, o gráfico muda), e uma planilha com a fonte de cada número: de onde veio, de quando é, o link e o trecho exato. Número calculado aparece como fórmula, para qualquer pessoa conferir a conta.
-
-Uma regra ele nunca quebra: **número sem fonte não entra**. Se um dado não existe ou não foi encontrado, o slide mostra um "?" e diz exatamente o que falta — em vez de inventar um valor plausível.
-
-E tem um detalhe que faz diferença: antes de entregar, ele ataca a própria recomendação como faria a pessoa mais cética da sala. Quanto custa de verdade, qual é a alternativa mais forte, em que ponto a recomendação deixa de valer. Se a resposta não sobrevive a essas perguntas, ela muda antes de chegar em você.
-
-## O segredo está no título de cada slide
-
-Na maioria das apresentações, o título é só um rótulo: "Vendas por região". Aí cada pessoa na sala interpreta o gráfico do seu jeito, e a reunião vira debate de interpretação.
-
-Aqui, o título já entrega a conclusão — o que o gráfico significa para a decisão:
-
-| | Título |
-|---|---|
-| ❌ Só o assunto | Adoção de IA por porte de empresa |
-| ❌ Lendo o gráfico em voz alta | Empresas de 1–4 funcionários usam IA em 24,3%, contra 43,6% nas de 250 ou mais |
-| ✅ A conclusão | **Pequenas empresas usam IA na metade do ritmo das grandes — a maioria dos nossos clientes ainda não adotou** |
-
-O teste é simples: leia só os títulos, um depois do outro. Se a história inteira fizer sentido, a apresentação está pronta. Se não fizer, ainda não está.
-
-## Como usar
-
-Depois de instalar (é rápido, está logo abaixo), você conversa com o agente normalmente. Estes são os pedidos mais comuns — copie, adapte para o seu caso e cole:
-
-**Para montar uma apresentação a partir de uma decisão**
-> Monte um deck: a diretoria precisa decidir se expandimos para cidades médias do interior. Use dados públicos brasileiros.
-
-Use quando: você tem a pergunta, mas ainda não tem a análise.
-
-**Para transformar um material que você já tem**
-> Compile este arquivo num deck para o conselho. Mantenha os números e as conclusões.
-
-Use quando: a análise já existe (um texto, uma planilha, um deck antigo) e você quer ela clara e bem contada — sem mudar o conteúdo.
-
-**Para diagnosticar um problema**
-> Monte um deck a partir dos arquivos da pasta pesquisa: por que nosso churn dobrou este ano? É para a diretoria.
-
-Use quando: algo piorou (ou melhorou) e você precisa entender o porquê antes de decidir o que fazer.
-
-**Para uma decisão grande, com calma**
-> Monte um deck profundo, de 25 a 40 slides: devemos entrar no canal direto ao consumidor em 2027? Trabalhe como problema, com dados públicos.
-
-Use quando: a decisão é cara, irreversível ou cheia de perguntas abertas.
-
-**Para desenhar a história antes dos dados**
-> Monte um deck fantasma: devemos entrar no mercado de home care no interior de SP? Só a história por enquanto, sem dados.
-
-Use quando: você quer alinhar a mensagem primeiro. Os números entram depois, nos lugares marcados com "?".
-
-**Para um slide só**
-> Monte um slide só: nossas três maiores alavancas de custo, a partir desta planilha.
-
-Use quando: é uma mensagem pontual, mas que precisa estar impecável.
-
-Em todos os casos, ele vai te fazer as perguntas de múltipla escolha do passo 1. É só responder escolhendo — ou com suas próprias palavras, se preferir.
-
-## Instalação, sem mistério
-
-Você não precisa saber programar. São dois minutos:
-
-1. Abra o terminal (no Mac, o app "Terminal"; no Windows, o "Prompt de Comando" ou o PowerShell).
-2. Cole esta linha e aperte Enter:
+## Instalação
 
 ```bash
 npx skills add diegodcisaac/contrate-um-consultor
 ```
 
-3. Pronto. Abra seu agente de IA e faça um dos pedidos acima.
+Cole a linha no terminal e aperte Enter. Depois, abra seu agente e peça o deck em português comum. Prefere fazer na mão? Baixe o repositório e copie a pasta `skills/contrate-um-consultor/` para a pasta de skills do seu agente (por exemplo, `~/.agents/skills/` ou `.claude/skills/` no seu projeto).
 
-Prefere fazer na mão? Baixe este repositório e copie a pasta `skills/contrate-um-consultor/` para a pasta de skills do seu agente (por exemplo, `~/.agents/skills/` ou `.claude/skills/` dentro do seu projeto).
+Para gerar os arquivos, o computador precisa de duas bibliotecas de Python: `pip install python-pptx openpyxl`. Em geral, o próprio agente cuida disso.
 
-Um detalhe técnico, só para você não ser pego de surpresa: para gerar os arquivos do PowerPoint e da planilha, o computador precisa de duas bibliotecas de Python (`python-pptx` e `openpyxl`). Na prática, o próprio agente instala isso quando precisar — e, se um dia você quiser rodar na mão, é uma linha: `pip install python-pptx openpyxl`.
+## Como ler um slide
 
-## Veja funcionando: três histórias
+![Slide do caso das farmácias com cinco marcações numeradas](assets/slides/anatomia.png)
 
-Para você ver o resultado antes de confiar, o repositório traz três casos completos, rodados de verdade pela skill. As empresas são genéricas, mas **os números de mercado são reais** — pesquisados em fontes públicas brasileiras, cada um com fonte, link e trecho anotados. E onde o dado é interno da empresa ou simplesmente não existe em fonte confiável, o deck mostra "?" e diz o que falta, em vez de inventar um valor bonito.
+1. **O título é a conclusão.** Quem lê só os títulos, um depois do outro, entende a história inteira.
+2. **A linha de baixo diz o que o número mede.** Métrica, recorte e fonte ficam à vista.
+3. **O desenho mostra o verbo do título.** Um quarto vira dois terços, e dá para ver antes de ler.
+4. **O quadrado diz o grau de certeza.** Cheio é fato com fonte, meio é inferência, vazado é aposta, "?" é o que falta saber.
+5. **A fonte fica no rodapé.** O link e o trecho consultado estão na planilha que acompanha o deck.
 
-- **[A rede de farmácias que queria crescer](exemplos/01-farmacias-expansao/README.md)** — expandir para cidades médias do interior? O mercado farmacêutico movimenta R$ 247,75 bilhões e cresce 10,66% ao ano (IQVIA); as cidades médias absorveram 67,5% do crescimento populacional do país (IBGE); e metade das farmácias ainda é independente. A recomendação é um piloto com critérios claros para continuar ou parar — e o payback aparece como "?", porque é número interno que só a rede tem.
-- **[A fintech que estava perdendo clientes](exemplos/02-fintech-churn/README.md)** — onde investir para o cliente ficar? O diagnóstico mostra que o problema não é abrir conta (são 596 milhões de contas ativas no Brasil, segundo a FEBRABAN), é virar a conta principal: benefício, tarifa e atendimento empatam como motivo de saída, e mais da metade dos pedidos de portabilidade de salário é recusada. Termina num plano de retenção de 90 dias.
-- **[A indústria de alimentos diante do canal direto](exemplos/03-alimentos-d2c/README.md)** — vender direto ao consumidor parece óbvio, até esbarrar nos supermercados que hoje sustentam a empresa. Alimentos online ainda é só 1,4% do valor vendido, mas cresce rápido (NielsenIQ). O deck leva essa tensão ao conselho e propõe um piloto com teto de investimento — sem fingir que sabe o tamanho do canal direto no Brasil, porque esse número, honestamente, ninguém publicou direito.
+| | Título |
+|---|---|
+| Só o assunto | Motivos de saída dos clientes |
+| Lendo o gráfico em voz alta | Benefícios têm 20,9%, tarifas têm 20,5% e atendimento tem 20,1% |
+| A conclusão | **Benefício, tarifa e atendimento empatam como principal motivo de saída, perto de 20% cada** |
 
-Cada caso tem o pedido que o gerou, a história completa e os títulos de cada slide. Comece por [exemplos/README.md](exemplos/README.md).
+## Três casos completos
+
+As empresas são genéricas. Os números de mercado são públicos, pesquisados em 19/12/2026 e reconferidos na página de origem em 25/12/2026. Dado interno da empresa, ou que não tem fonte pública, aparece como "?" com a descrição do que falta.
+
+Os três decks em PowerPoint e as planilhas de fontes estão em [Releases](https://github.com/diegodcisaac/contrate-um-consultor/releases/latest).
+
+### A rede de farmácias que queria crescer
+
+Expandir para cidades médias do interior? O varejo farmacêutico movimentou R$ 247,75 bilhões nos 12 meses até janeiro de 2026, alta de 10,66% (IQVIA). No IBGE, o volume vendido pelo setor cresce 5,0% e a receita nominal, 10,0%. A recomendação é um piloto com gatilhos. O retorno fica como "?", porque só a rede tem esse número.
+
+![Quatro slides do caso das farmácias: a resposta, o peso das cidades médias, a conta do faturamento por loja e os números que faltam](assets/slides/01-farmacias-expansao.png)
+
+[Ver todos os slides, os títulos e as fontes](exemplos/01-farmacias-expansao/README.md)
+
+### A fintech que estava perdendo clientes
+
+Onde investir para o cliente ficar? Na pesquisa da Stefanini/Ecglobal, 87% dos entrevistados têm mais de uma conta. Mais da metade dos pedidos de portabilidade de salário foi recusada em 2025, segundo a Zetta. O deck aposta em ser a conta principal, com um plano de 90 dias, e lista os quatro números internos que dizem quanto vale reter.
+
+![Quatro slides do caso da fintech: a base da pesquisa, a régua de reclamações, receita e custo por cliente e a decisão pedida](assets/slides/02-fintech-churn.png)
+
+[Ver todos os slides, os títulos e as fontes](exemplos/02-fintech-churn/README.md)
+
+### A indústria de alimentos diante do canal direto
+
+Vender direto ao consumidor sem brigar com o varejo? Só 1,4% do valor de alimentos foi vendido online em 2024 (NielsenIQ Ebit), enquanto 72% da venda da indústria no país passa pelo varejo (cálculo sobre dados da ABIA). O deck propõe um piloto com teto, declara a aposta que está fazendo e diz o que a derrubaria.
+
+![Quatro slides do caso de alimentos: o peso do varejo, a fatia vendida online, o orçamento da família e o que falta medir](assets/slides/03-alimentos-d2c.png)
+
+[Ver todos os slides, os títulos e as fontes](exemplos/03-alimentos-d2c/README.md)
+
+## Como funciona
+
+1. **Você conta a decisão.** Uma frase basta: "a diretoria precisa decidir se expandimos para o interior". Pesquisa, planilha ou deck antigo ajudam. O agente faz algumas perguntas de múltipla escolha.
+2. **Ele propõe a história e você aprova.** Antes de buscar qualquer número, mostra a resposta que o deck defende, os capítulos e o título de cada slide. É o momento mais barato para mudar de ideia.
+3. **Você recebe dois arquivos.** No PowerPoint, todo texto se edita, e barras, linhas e cascata são gráficos nativos: mudou o dado, o gráfico muda. A planilha traz fonte, período, link e trecho de cada número, e as contas aparecem como fórmula.
+
+Quatro regras valem sempre:
+
+- **Número sem fonte não entra.** O slide mostra "?", e o deck ganha uma página com o que falta saber e quem vai fechar.
+- **O desenho sai da frase.** São 22 composições, cada uma para uma relação: empata, encolhe, concentra, falta. O [catálogo](skills/contrate-um-consultor/references/composicoes.md) diz qual usar.
+- **Tudo que é desenhado passa por uma conferência automática.** Barra, ponto ou quadrado sem registro reprova o deck.
+- **O agente ataca a própria recomendação.** Quanto custa, qual é a alternativa mais forte e em que ponto ela deixa de valer.
+
+## Pedidos para copiar
+
+| Quando usar | Pedido |
+|---|---|
+| Você tem a pergunta e ainda não tem a análise | `Monte um deck: a diretoria precisa decidir se expandimos para cidades médias do interior. Use dados públicos brasileiros.` |
+| A análise já existe e precisa ficar clara | `Compile este arquivo num deck para o conselho. Mantenha os números e as conclusões.` |
+| Algo piorou e você precisa entender por quê | `Monte um deck a partir dos arquivos da pasta pesquisa: por que nosso churn dobrou este ano? É para a diretoria.` |
+| A decisão é cara ou difícil de desfazer | `Monte um deck profundo, de 25 a 40 slides: devemos entrar no canal direto ao consumidor em 2027?` |
+| Você quer alinhar a mensagem antes dos dados | `Monte um deck fantasma: devemos entrar no mercado de home care no interior de SP? Só a história, sem dados.` |
+| É uma mensagem só | `Monte um slide só: nossas três maiores alavancas de custo, a partir desta planilha.` |
 
 ## Perguntas frequentes
 
-**Preciso saber programar?**
-Não. Você conversa em português, responde perguntas de múltipla escolha e recebe os arquivos prontos. A única parte "técnica" é colar uma linha no terminal para instalar — e mesmo essa tem alternativa manual, copiando uma pasta.
+**Preciso saber programar?** Não. A parte técnica é colar uma linha no terminal. O resto é conversa em português.
 
-**Funciona com os meus arquivos?**
-Sim, e é o uso mais comum. Compartilhe a pesquisa, a planilha ou o texto que você já tem: ele usa o seu material primeiro e só busca na web para preencher lacunas. Se o material já está pronto e você só quer a apresentação bem contada, peça para "compilar" — ele reorganiza sem mudar nenhum número nem conclusão sua.
+**Funciona com os meus arquivos?** Sim. O agente usa o seu material primeiro e busca na web só para preencher lacunas. No pedido de "compilar", ele reorganiza sem mudar número nem conclusão.
 
-**E se um número não tiver fonte?**
-Ele não inventa. O slide mostra "?" e explica qual dado falta, e você escolhe o que fazer: mandar o dado, pedir uma pesquisa mais fundo, aceitar uma estimativa com as premissas à mostra, ou deixar o "?" por enquanto. Na planilha de fontes, dá para ver exatamente o que está sustentado e o que não está.
+**De onde vêm os dados brasileiros?** De fontes públicas, com preferência pelas primárias: IBGE, Banco Central, reguladores, associações de setor e balanços publicados. Quando a fonte primária não está aberta, o deck cita a publicação que a reproduz e diz isso no rodapé, como "IQVIA via Febrafar".
 
-**Posso editar a apresentação depois?**
-Pode, é PowerPoint de verdade. Textos são textos, gráficos são gráficos: clique, edite o número, e o gráfico se redesenha. Nada de imagem colada que você não consegue mexer.
+**Os números dos exemplos continuam valendo?** Eles têm data. Cada caso informa o período do dado e o dia da consulta. Para usar numa decisão real, peça ao agente para atualizar.
 
-**De onde vêm os dados brasileiros?**
-De fontes públicas e primárias, escolhidas conforme a pergunta: IBGE para população e consumo, Banco Central para juros e crédito, Sebrae para pequenas empresas, CAGED para emprego, reguladores para setores regulados, balanços publicados para empresas de capital aberto. A skill traz um guia de qual fonte responde qual pergunta — e os formatos são os nossos: R$ 1.234,56, pontos percentuais, trimestres como 1T26, datas como 19/12/2026.
+## Por dentro
 
-**Serve só para diretoria e conselho?**
-É onde ele brilha, porque é onde a decisão precisa sair da sala. Mas o mesmo cuidado serve para apresentar para um sócio, um investidor, um cliente ou o próprio time — ele pergunta quem é o público no começo e ajusta o tom.
+A skill mora em [`skills/contrate-um-consultor/`](skills/contrate-um-consultor/SKILL.md). O `SKILL.md` descreve o fluxo, e as referências cobrem as regras de cada slide, a construção da história, o catálogo de composições, o guia de fontes brasileiras, o estilo em português e o formato do `storyline.json`, o arquivo que gera tudo. São três temas visuais: `azul_noturno`, `grafite` e `verde_mata`.
 
-## Para quem quer olhar por dentro
-
-A skill mora em [`skills/contrate-um-consultor/`](skills/contrate-um-consultor/SKILL.md): o fluxo completo está no `SKILL.md`, e as referências explicam as regras de cada slide, como montar a história, o guia de fontes brasileiras, o estilo em português e o formato do arquivo que gera tudo. Os temas visuais são três, sóbrios e sem identidade de nenhuma consultoria real: `azul_noturno`, `grafite` e `verde_mata`. O desenho segue grade fixa, um acento por deck, gráfico rotulado direto sem legenda e fonte no rodapé de cada slide — sistema documentado em `references/estilo.md`, com referências de composição estudadas no Deck.Gallery.
+As imagens desta página foram geradas a partir dos arquivos em `exemplos/`, no LibreOffice, com uma fonte de métrica igual à Arial. No PowerPoint, o desenho das letras muda um pouco.
 
 ## Inspiração e atribuição
 
-Este projeto nasceu inspirado no conceito de [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de Brian Lee (licença MIT, © 2026 Brian Lee): uma skill que transforma decisão e pesquisa numa apresentação no padrão de consultoria, com história bem amarrada, título que entrega a conclusão e fonte para cada número. Obrigado pela ideia, Brian.
+O projeto nasceu do conceito de [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de Brian Lee (licença MIT, © 2026 Brian Lee): uma skill que transforma decisão e pesquisa em apresentação com padrão de consultoria. Obrigado pela ideia, Brian. Textos, estrutura, formato, código e exemplos deste repositório foram escritos do zero para a realidade brasileira.
 
-Não é tradução nem cópia: textos, estrutura, formato e exemplos foram escritos do zero, pensando na realidade brasileira — nossa língua, nossas fontes, nossos formatos, nossas salas de reunião. As ideias de método são prática consolidada de consultoria estratégica, aqui contadas com palavras próprias.
+O sistema visual aplica ideias de dois projetos abertos de design para agentes: [Taste Skill](https://github.com/Leonxlnx/taste-skill), de Leonxlnx (MIT), e [Impeccable](https://github.com/pbakaus/impeccable), de Paul Bakaus (Apache 2.0). Os 15 padrões de composição foram estudados no [deck.gallery](https://www.deck.gallery/), com o link de cada referência no [catálogo](skills/contrate-um-consultor/references/composicoes.md). Nenhum texto, código, layout ou arte foi copiado.
 
-Sem afiliação com a McKinsey & Company nem com qualquer consultoria. O padrão é de consultoria; a marca é de quem apresenta — a sua.
+Sem afiliação com a McKinsey & Company nem com qualquer consultoria.
 
 ## Licença
 
-MIT — veja [LICENSE](LICENSE). Use, adapte e compartilhe. O trabalho original de Brian Lee também é MIT, e a nota de atribuição está no arquivo de licença.
-
----
-
-*Diego Isaac · [diegoisaac.com.br](https://diegoisaac.com.br) — Posicionamento. Narrativa. Cultura.*
+MIT. Veja [LICENSE](LICENSE), que inclui a nota de atribuição.

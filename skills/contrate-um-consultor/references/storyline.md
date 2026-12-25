@@ -39,7 +39,7 @@ Cada slide de conteúdo tem um título que é frase de julgamento:
 - até 2 linhas, ideal até 21 palavras, sem ponto final;
 - implicação, não leitura do gráfico (ver `principios.md`, regra 2);
 - número citado no título aparece no corpo do slide (barra destacada,
-  número grande ou lateral);
+  número grande ou leitura);
 - formas variadas: uma cláusula só, dois-pontos, contraste ("X sobe,
   enquanto Y cai" pede slide em dois painéis ou duas séries), pergunta
   retórica só quando o slide responde na hora.

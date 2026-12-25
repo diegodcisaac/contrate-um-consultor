@@ -37,7 +37,7 @@ cacoete e enfraquece todos. Teste: tire os números do título; o que sobra
 Aprofundar um ponto com várias evidências, sim. Misturar pontos, não.
 Tudo no slide prova o mesmo título. Número que precisa de explicação
 própria (como foi calculado, o que pressupõe) ganha o slide seguinte ou
-vai para a lateral com a base explícita.
+vai para a leitura com a base explícita.
 
 ## 4 · O sumário executivo conta a história inteira
 
@@ -76,7 +76,7 @@ paralela.
 ## 9 · Estimativa mostra a base, no slide e na planilha
 
 Número de fonte nomeia a fonte no rodapé. Número estimado mostra a conta:
-na lateral, no contexto do número grande ou em slide próprio de cálculo —
+na leitura, no contexto do número grande ou em slide próprio de cálculo —
 e na aba Cálculos, como fórmula viva com as premissas ao lado. Estimativa
 sem premissa escrita é chute com roupa de análise.
 
@@ -87,12 +87,15 @@ prepara o próximo ("porém", "como resultado", sem virar fórmula repetida).
 Vertical: cada elemento do slide prova o título dele. O que não prova,
 sai.
 
-## 11 · O gráfico serve à mensagem, não o contrário
+## 11 · O desenho mostra o verbo do título
 
-A mensagem escolhe o tipo: comparação entre categorias pede barras;
-evolução pede linha; um número que carrega o argumento pede número grande;
-muitos itens × várias medidas pede tabela. Destaque só o que o título
-nomeia; o resto fica neutro.
+O título diz uma relação: passa, empata, encolhe, concentra, falta. O
+desenho é essa relação à vista. Se a frase diz "um terço da média", a pessoa
+precisa ver um terço, sem fazer conta. Escolha em `composicoes.md`.
+
+Teste nos dois sentidos: o título afirma algo que o desenho não mostra? O
+desenho mostra algo maior que o título ignora? Em qualquer um dos casos,
+reescreva a frase ou troque a composição. Acenda só o que o título nomeia.
 
 ## 12 · Deck completo não deixa "?" sem tentar
 
@@ -100,3 +103,24 @@ nomeia; o resto fica neutro.
 (benchmark, par comparável, cálculo), peça o dado, pesquise mais fundo.
 No deck fantasma é o contrário: "?" é o produto — a história aprovada
 antes do gasto com dados.
+
+## 13 · O título não passa da evidência
+
+Leia o título com o cético ao lado. Cinco excessos aparecem sempre:
+
+- **Pesquisa vira cliente.** "87% dos entrevistados" não é "seus clientes".
+- **Anos diferentes viram causa.** Recusa de 2025 com motivo de 2022 pede as
+  duas datas na frase.
+- **Mistura entra calada.** Se o faturamento inclui o online, o "por loja"
+  precisa dizer isso.
+- **Empate vira vencedor.** Dentro da margem de erro ninguém lidera.
+- **Peso vira bolso.** Fatia estável do orçamento não diz se a renda subiu.
+
+Se a frase calibrada ficou menos forte, o achado era menor do que parecia.
+Mostre o que falta para ele crescer: essa é a página de lacunas.
+
+## 14 · Cada frase diz o que ela é
+
+Toda leitura leva o grau: fato, inferência, aposta ou falta saber. Quem
+decide precisa saber em qual está apoiando dinheiro. Meta e plano não são
+fato, mesmo quando citam um número.

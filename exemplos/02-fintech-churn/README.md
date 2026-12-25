@@ -1,10 +1,31 @@
-# Caso 2 — Fintech: onde investir para o cliente ficar?
+# Caso 2: onde a fintech deve investir para o cliente ficar?
 
-**Empresa:** fintech de conta digital (empresa genérica — o que é real aqui é o mercado). **Público:** diretoria. **Decisão:** aprovar plano de retenção de 90 dias focado em principalidade. **Tema:** `grafite`. **Resultado:** deck de 16 slides (capa, sumário, 4 divisores, 8 de conteúdo, próximos passos, apêndice de fontes) + caderno de fontes com aba por slide e fórmulas vivas.
+![Todos os slides do caso](../../assets/slides/02-fintech-churn-completo.png)
 
-> **Os números de mercado são reais**, pesquisados em fontes públicas brasileiras em 19/12/2026, cada um com fonte, período, URL e trecho no caderno de fontes. O que continua genérico é a empresa — por isso os dados internos dela aparecem como "?", dizendo exatamente o que falta, em vez de valor inventado. São 24 números com fonte, 1 calculado(s) por fórmula viva e 2 faltante(s) marcado(s).
+**Empresa:** fintech de conta digital, genérica. **Público:** diretoria. **Decisão:** aprovar um plano de retenção de 90 dias. **Tema:** `grafite`. **Resultado:** 15 slides e uma planilha com 52 números com fonte, 6 calculados por fórmula viva e 4 marcados como "?".
 
-O diagnóstico muda a pergunta: com 596 milhões de contas ativas (FEBRABAN) e 87% dos clientes com mais de uma conta, o problema é principalidade, não aquisição. Motivos de saída empatam perto de 20% (benefício, tarifa, atendimento); negativa de crédito rompe a relação para 79%; salário ancora a conta principal, mas mais da metade dos pedidos de portabilidade é recusada (Zetta).
+Com 87% dos entrevistados em mais de uma instituição (Stefanini/Ecglobal), o deck aposta em ser a conta principal. A aposta está declarada: benefício, tarifa e atendimento empatam como motivo de saída, e a conta entre reter e repor depende de quatro números internos da empresa.
+
+Os números de mercado foram pesquisados em 19/12/2026 e reconferidos na página de origem em 25/12/2026.
+
+## Pensamento governante
+
+> Antes de gastar mais em aquisição, devemos virar a conta principal de quem já é cliente
+
+## Títulos dos slides
+
+Leia só eles: a história fecha.
+
+1. Abrir conta no digital virou o comum: em 2025, ele passou a agência
+2. 87% têm conta em mais de uma instituição: a disputa é por ser a principal
+3. Oito em cada dez já deixaram alguma instituição: sair é comum
+4. Três motivos empatam na saída: não existe uma causa única para consertar
+5. Falta de crédito é o motivo de 11% das saídas; depois de uma negativa, 79% dizem romper ou esfriar
+6. Quatro razões quase empatam na conta principal, e o salário é a que se ataca por processo
+7. Mais da metade dos pedidos foi recusada em 2025; em 2022, 87% das recusas eram cadastro
+8. O índice da pior do ranking é 8,6 vezes o da melhor, e ainda não sabemos onde estamos
+9. Cliente ativo vale a briga: no Nu, a receita mensal é 16 vezes o custo de servir
+10. Três frentes em 90 dias, cada uma com a medida que diz se funcionou
 
 ## Prompt que reproduz o caso
 
@@ -15,48 +36,47 @@ Use dados públicos brasileiros reais (Banco Central, FEBRABAN, releases)
 com fonte para cada número; onde faltar dado, deixe "?".
 ```
 
-## Pensamento governante
+Depois da primeira versão, textos e gráficos foram revisados contra as fontes e o desenho foi refeito.
 
-> O problema não é abrir conta, é virar a conta principal: investir em portabilidade de salário que funciona, recuperação após negativa de crédito e atendimento — não em mais aquisição
+## Números calculados
 
-## Títulos de ação (leia só eles: a história fecha)
+- Receita por cliente ativo dividida pelo custo de servir (Nu, operação global, 3T26): US$ 17,7 ÷ US$ 1,1 = **cerca de 16 vezes**
+- Parcela que já deixou uma instituição: 1.112 ÷ 1.320 pessoas = **84,2%**
+- Maior índice de reclamações do ranking sobre o menor: 55,52 ÷ 6,43 = **8,6 vezes**
 
-1. O Brasil tem 596 milhões de contas ativas: abrir conta deixou de ser o problema
-2. 87% dos clientes têm mais de uma conta e 28% pretendem trocar a principal em seis meses
-3. Benefício, tarifa e atendimento empatam como motivo de saída — nenhum é preço sozinho
-4. Negativa de crédito rompe ou enfraquece a relação para 79% dos clientes
-5. Salário é o motivo número um da conta principal — confiança e facilidade vêm logo atrás
-6. Mais da metade dos pedidos de portabilidade salarial é recusada — a âncora vaza na operação
-7. Reclamação procedente separa quem retém de quem expulsa: de 12,04 a 55,52 por milhão de clientes
-8. Cliente ativo gera US$ 17,7 por mês e custa US$ 1,1 para servir — perder o maduro é o prejuízo
+## O que ficou como "?"
 
-## Fontes reais utilizadas
+- Nossa portabilidade concluída, por etapa: sem ela, o ganho da primeira frente não tem tamanho.
+- Nosso índice de reclamações procedentes, no formato do Banco Central: é a linha de base da frente de atendimento.
+- Nossa taxa interna de cancelamento mensal: sem série pública brasileira comparável.
+- Nosso custo de aquisição por cliente: dado interno.
 
-| Fonte | Período do dado | URL | Acesso |
-|---|---|---|---|
-| FEBRABAN/Deloitte, Pesquisa de Tecnologia Bancária 2026 | 2025 | https://portal.febraban.org.br/noticia/4469/pt-br | 19/12/2026 |
-| Banco Central do Brasil, balanço dos 6 anos do Pix (via Agência Gov) | out/2026 | https://gazetadeparnaiba.com.br/2026/11/16/pix-completa-6-anos-como-motor-de-inclusao-e-supera-1-bilhao-de-chaves-cadastradas/ | 19/12/2026 |
-| Grupo Stefanini/Ecglobal, pesquisa Principalidade Bancária (via Money Report) | 2026 | https://www.moneyreport.com.br/dinheiro-2/em-busca-de-credito-consumidor-diversifica-contas-e-acirra-disputa-entre-bancos-e-fintechs/ | 19/12/2026 |
-| binds.co, O Novo Comportamento Financeiro do Brasileiro 2026 (n=1.609) | jul–ago/2026 | https://binds.co/conteudos/o-novo-comportamento-financeiro/ | 19/12/2026 |
-| Banco Central, Estatísticas Monetárias e de Crédito (via ZMoney) | out/2026 | https://zmoney.com.br/blog/inadimplencia-familias-recorde-rotativo-outubro-2026/ | 19/12/2026 |
-| Mobile Time/Opinion Box, Super Panorama (via Let's Money; n=4.037) | set/2026 | https://www.letsmoney.com.br/fintech/nubank-lidera-conta-principal-pesquisa/ | 19/12/2026 |
-| Zetta, estudo de portabilidade salarial (via Finsiders Brasil) | 2025 | https://finsidersbrasil.com.br/economia-open/open-finance-entra-no-radar-para-reduzir-recusas-na-portabilidade-salarial/ | 19/12/2026 |
-| Banco Central, Ranking de Reclamações (via Finsiders Brasil) | 4T25 | https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/ | 19/12/2026 |
-| Nu Holdings, release oficial de resultados | 3T26 | https://filemanager-cdn.mziq.com/published/59a081d2-0d63-4bb5-b786-4c07ae26bc74/a9e74bbf-2187-4c98-a99b-e4819109576e | 19/12/2026 |
-| Inter&Co, Release de Resultados 4T25 | 4T25 | https://api.mziq.com/mzfilemanager/v2/d/b4dc0b14-a83a-40a9-9545-d9e4f18ed7af/346264e3-6f9e-2860-2cc3-e073a15767bd?origin=2 | 19/12/2026 |
+## Limites dos dados
 
-## Números calculados (fórmulas vivas no caderno)
+- A amostra da binds.co tem 60,1% de pessoas com ensino superior e 59,2% com 45 anos ou mais. Ela indica direção e não representa a população.
+- Cada pergunta da binds.co teve a sua base: 1.436 respostas sobre número de instituições, 1.320 sobre já ter deixado alguma e 1.092 sobre o motivo.
+- As 87% de recusas por cadastro são de 2022. Para 2025, o estudo da Zetta não abre a causa.
+- As instituições do ranking do Banco Central aparecem sem o nome. A lista completa é pública e está na fonte.
+- A pesquisa Stefanini/Ecglobal foi lida na imprensa, sem relatório público com datas de campo e margem de erro.
+- A Zetta é uma entidade do setor e tem interesse no tema da portabilidade.
+- O release da Nu não detalha o que entra no custo de servir. A diferença para a receita não é margem.
 
-- Receita por cliente ativo ÷ custo de servir (Nubank, 3T26): US$ 17,7 ÷ US$ 1,1 = **cerca de 16 vezes** (fórmula viva no caderno)
+## Fontes
 
-## O que ficou como "?" — e por quê
-
-- **Nossa taxa interna de sucesso de portabilidade salarial, por etapa** — dado interno; sem ele não dimensionamos o ganho.
-- **Nossa taxa de cancelamento mensal e custo de aquisição** — não há série pública brasileira comparável de churn formal de conta digital; medimos dentro de casa.
+| Fonte | Período do dado | Acesso |
+|---|---|---|
+| [FEBRABAN/Deloitte, Pesquisa de Tecnologia Bancária 2026](https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Pesquisa%20Febraban%202026.pdf) | 2025 | 25/12/2026 |
+| [Banco Central do Brasil, balanço dos 6 anos do Pix (via Agência Gov)](https://agenciagov.ebc.com.br/noticias/202611/pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia-financeira-em-todo-o-brasil) | out/2026 | 25/12/2026 |
+| [Grupo Stefanini/Ecglobal, pesquisa Principalidade Bancária (via Money Report)](https://www.moneyreport.com.br/dinheiro-2/em-busca-de-credito-consumidor-diversifica-contas-e-acirra-disputa-entre-bancos-e-fintechs/) | 2026 | 25/12/2026 |
+| [binds.co, O Novo Comportamento Financeiro do Brasileiro 2026 (n=1.609)](https://binds.co/conteudos/o-novo-comportamento-financeiro/) | jul–ago/2026 | 25/12/2026 |
+| [Banco Central, Estatísticas Monetárias e de Crédito (via ZMoney)](https://zmoney.com.br/blog/inadimplencia-familias-recorde-rotativo-outubro-2026/) | out/2026 | 25/12/2026 |
+| [Mobile Time/Opinion Box, Super Panorama (via Let's Money; n=4.037)](https://www.letsmoney.com.br/fintech/nubank-lidera-conta-principal-pesquisa/) | set/2026 | 25/12/2026 |
+| [Zetta, estudo de portabilidade salarial (via Finsiders Brasil)](https://finsidersbrasil.com.br/economia-open/open-finance-entra-no-radar-para-reduzir-recusas-na-portabilidade-salarial/) | 2022 a 2025 | 25/12/2026 |
+| [Banco Central, Ranking de Reclamações (via Finsiders Brasil)](https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/) | 4T25 | 25/12/2026 |
+| [Nu Holdings, release oficial de resultados](https://filemanager-cdn.mziq.com/published/59a081d2-0d63-4bb5-b786-4c07ae26bc74/a9e74bbf-2187-4c98-a99b-e4819109576e) | 3T26 | 25/12/2026 |
+| [Inter&Co, Release de Resultados 4T25](https://api.mziq.com/mzfilemanager/v2/d/b4dc0b14-a83a-40a9-9545-d9e4f18ed7af/346264e3-6f9e-2860-2cc3-e073a15767bd?origin=2) | 4T25 | 25/12/2026 |
 
 ## Como regenerar
-
-Os binários (`.pptx`, `.xlsx`) ficam fora do repositório; gere a partir da storyline:
 
 ```bash
 pip install python-pptx openpyxl

@@ -1,296 +1,528 @@
 {
   "meta": {
     "titulo": "Expandir para cidades médias do interior?",
-    "subtitulo": "Decisão de investimento — apresentação à diretoria",
+    "subtitulo": "Decisão de investimento para a diretoria",
     "cliente": "Rede regional de farmácias (empresa genérica; dados de mercado reais)",
-    "data": "19/12/2026",
+    "data": "25/12/2026",
     "autor": "Diego Isaac",
     "tema": "azul_noturno",
     "modo": "criar",
     "audiencia": "diretoria",
-    "decisao": "aprovar piloto de expansão condicionado a gatilhos"
+    "decisao": "aprovar piloto de expansão condicionado a gatilhos",
+    "capa_dado": {
+      "acesos": 675,
+      "valor": "67,5%",
+      "legenda": "do aumento da população de 2010 a 2022 ficou na faixa de 100 mil a 499.999 habitantes. Cada quadrado: 0,1%.",
+      "fonte": "IBGE, Censos 2010 e 2022, via Agência Cidades"
+    },
+    "titulo_lacunas": "Quatro números separam o piloto da expansão"
   },
-  "pensamento_governante": "Devemos aprovar um piloto em cidades médias do interior — o mercado cresce dois dígitos, a população migrou para lá e metade das lojas ainda é independente; a escala só sai depois que o piloto provar payback com números internos",
+  "pensamento_governante": "Devemos aprovar um piloto em cidades médias do interior, e escalar só se ele provar que se paga",
   "sumario_executivo": [
     {
-      "texto": "O varejo farmacêutico movimenta R$ 247,75 bilhões e cresce 10,66% ao ano — ficar parado é perder participação",
-      "secao": "s1"
+      "secao": "s1",
+      "numero": {
+        "valor": "+10,66%",
+        "rotulo": "em valor, 12 meses até jan/2026"
+      },
+      "texto": "O varejo farmacêutico chegou a R$ 247,75 bilhões. Crescer menos que isso é perder participação. Em volume, no IBGE até out/2026, a farmácia avança 5,0% e o varejo, 1,7%"
     },
     {
-      "texto": "As cidades médias concentraram 67,5% do crescimento populacional e o envelhecimento sustenta a demanda por medicamentos",
-      "secao": "s2"
+      "secao": "s2",
+      "numero": {
+        "valor": "67,5%",
+        "rotulo": "do aumento da população, 2010 a 2022"
+      },
+      "texto": "Ficou na faixa de cidades de 100 mil a 499.999 habitantes. Há mais gente para atender, e os remédios seguem em 2,7% da despesa das famílias"
     },
     {
-      "texto": "Metade das farmácias ainda é independente, mas as grandes redes já têm 49,2% do mercado — a janela do interior está fechando",
-      "secao": "s3"
+      "secao": "s3",
+      "numero": {
+        "valor": "51,6%",
+        "rotulo": "dos pontos de venda são independentes"
+      },
+      "texto": "Esse grupo fecha mais lojas do que abre, e o espaço já tem candidato: as redes da Abrafarma foram de 47,0% para 49,2% do mercado em um ano e já vendem 23,6% pela internet"
     },
     {
-      "texto": "A recomendação é piloto com gatilhos: aprovar praças e orçamento de teste hoje, escala só com payback interno provado",
-      "secao": "s4"
+      "secao": "s4",
+      "numero": {
+        "valor": "3 etapas",
+        "rotulo": "com regra para passar e para parar"
+      },
+      "texto": "Aprovar hoje o piloto e os critérios de praça. A escala se decide em dezembro de 2027, com o retorno do piloto na mesa"
     }
   ],
   "secoes": [
     {
       "id": "s1",
-      "titulo": "Um mercado grande, crescendo dois dígitos"
+      "titulo": "O mercado cresce, e metade é volume",
+      "curto": "Mercado"
     },
     {
       "id": "s2",
-      "titulo": "A população foi para as cidades médias"
+      "titulo": "A faixa das cidades médias ganhou peso, e o remédio manteve o seu no orçamento",
+      "curto": "Praça e demanda"
     },
     {
       "id": "s3",
-      "titulo": "A concorrência ainda é fragmentada — por enquanto"
+      "titulo": "As grandes redes avançam sobre um mercado de independentes",
+      "curto": "Concorrência"
     },
     {
       "id": "s4",
-      "titulo": "Piloto com gatilhos, não expansão no escuro"
+      "titulo": "Piloto com gatilhos, escala só com prova",
+      "curto": "Decisão"
     }
   ],
   "slides": [
     {
       "id": "mercado",
       "secao": "s1",
-      "tipo": "grafico_barras",
-      "titulo_acao": "O mercado chegou a R$ 247,75 bilhões crescendo 10,66% — quem não expande encolhe em participação",
-      "unidade": "Faturamento do varejo farmacêutico brasileiro, R$ bilhões, 12 meses móveis até jan/2026",
+      "tipo": "cascata",
+      "titulo_acao": "O mercado cresceu R$ 23,86 bilhões em um ano: avançar menos de 10,66% é perder participação",
+      "unidade": "**Faturamento do varejo farmacêutico**, R$ bilhões, 12 meses móveis (IQVIA via Febrafar)",
       "fontes": [
         "febrafar-iqvia"
       ],
       "dados": {
         "categorias": [
           "12 meses até jan/2025",
+          "Aumento em um ano",
           "12 meses até jan/2026"
         ],
-        "series": [
-          {
-            "nome": "Varejo farmacêutico",
-            "valores": [
-              223.89,
-              247.75
-            ],
-            "destaque": true
-          }
+        "valores": [
+          223.89,
+          23.86,
+          247.75
+        ],
+        "tipos": [
+          "total",
+          "variacao",
+          "total"
         ],
         "casas_decimais": 2
       },
-      "lateral": {
-        "titulo": "O que isso muda",
-        "bullets": [
-          "Crescimento de dois dígitos em valor, medido pela IQVIA, não é inflação de preço sozinha: o volume também sobe (próximo slide)",
-          "Num mercado que cresce 10,66%, manter o mesmo número de lojas significa perder participação todos os anos"
-        ]
-      }
+      "leitura": [
+        {
+          "grau": "fato",
+          "texto": "**A régua do setor é 10,66% ao ano**, em valor. É com ela que a rede compara o próprio crescimento"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "Valor mistura preço e quantidade. Sem separar os dois, crescimento de caixa pode esconder loja perdendo cliente"
+        }
+      ]
     },
     {
       "id": "volume",
       "secao": "s1",
-      "tipo": "grafico_barras",
-      "titulo_acao": "O volume vendido cresce 5,0% em 12 meses e quase metade das embalagens já é de genéricos",
-      "unidade": "Artigos farmacêuticos e perfumaria (IBGE PMC) e genéricos nas embalagens (CMED), %",
+      "tipo": "ranking",
+      "titulo_acao": "Farmácia vende 5,0% mais em quantidade, quase três vezes o ritmo do varejo",
+      "unidade": "**Volume de vendas por atividade**, variação em 12 meses até out/2026, % (IBGE, PMC, varejo restrito)",
       "fontes": [
         "ibge-pmc",
         "progenericos-cmed"
       ],
       "dados": {
         "categorias": [
-          "Volume de vendas, 12 meses até out/2026",
-          "Genéricos nas embalagens vendidas, 2025"
+          "Informática e escritório",
+          "Farmácia e perfumaria",
+          "Livros e papelaria",
+          "Combustíveis",
+          "Outros artigos",
+          "Supermercados e alimentos",
+          "Móveis e eletro",
+          "Vestuário e calçados"
         ],
         "series": [
           {
-            "nome": "%",
+            "nome": "Volume, variação em 12 meses, %",
             "valores": [
+              9.3,
               5.0,
-              46.1
-            ],
-            "destaque": true
+              2.8,
+              1.7,
+              1.6,
+              1.5,
+              0.0,
+              -1.4
+            ]
           }
         ],
-        "casas_decimais": 1
+        "destaques": [
+          "Farmácia e perfumaria"
+        ],
+        "casas_decimais": 1,
+        "sufixo": "%",
+        "referencia": {
+          "rotulo": "Varejo total",
+          "valor": 1.7
+        }
       },
-      "lateral": {
-        "titulo": "Leitura para a decisão",
-        "bullets": [
-          "O IBGE mede volume, sem efeito de preço: a demanda real por artigos farmacêuticos cresce 5,0% em 12 meses",
-          "Com 46,1% das embalagens em genéricos, preço e sortimento pesam mais que marca — rede regional compete se comprar bem"
-        ]
-      }
+      "leitura": [
+        {
+          "grau": "fato",
+          "texto": "A receita nominal da mesma atividade cresceu 10,0%"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "**Cerca de metade do avanço em reais é preço.** Meta de venda sem meta de volume esconde isso"
+        },
+        {
+          "grau": "fato",
+          "texto": "O recorte do IBGE inclui perfumaria, artigos médicos e ortopédicos. Genéricos são 46,1% das embalagens de medicamento (2025)"
+        }
+      ]
     },
     {
-      "id": "cidades-medias",
+      "id": "cidades",
       "secao": "s2",
-      "tipo": "numero_grande",
-      "titulo_acao": "As cidades médias absorveram 67,5% do crescimento populacional do país entre os censos",
-      "unidade": "Municípios de 100 mil a 499.999 habitantes, Censo 2010–2022 (IBGE)",
+      "tipo": "composicao",
+      "titulo_acao": "A faixa das cidades médias tinha um quarto da população e concentrou dois terços do aumento",
+      "unidade": "**Peso das cidades de 100 mil a 499.999 habitantes**, % (IBGE, Censos 2010 e 2022, via Agência Cidades)",
       "fontes": [
         "ibge-censo-cidades"
       ],
-      "numero": {
-        "valor": "67,5%",
-        "rotulo": "do aumento populacional brasileiro de 2010 a 2022 foi para municípios de 100 mil a 499.999 habitantes",
-        "contexto": "Foram cerca de 8,3 milhões de moradores a mais nessas cidades, que passaram de 25,4% para 27,96% da população nacional. É lá que a próxima loja encontra cliente novo sem disputar o aluguel da capital."
-      },
-      "lateral": {
-        "titulo": "Por que importa",
-        "bullets": [
-          "Expansão segue população: a praça média ganhou gente em ritmo muito acima das capitais no período entre censos",
-          "O recorte de 100 mil a 499.999 habitantes é o alvo do piloto — grande para sustentar loja completa, pequeno para a grande rede priorizar"
+      "dados": {
+        "casas_decimais": 1,
+        "sufixo": "%",
+        "ligacao": "compara",
+        "linhas": [
+          {
+            "rotulo": "População do país em **2010**",
+            "partes": [
+              {
+                "rotulo": "Cidades médias",
+                "valor": 25.4,
+                "destaque": true
+              },
+              {
+                "rotulo": "Todas as outras faixas de município",
+                "valor": 74.6
+              }
+            ]
+          },
+          {
+            "rotulo": "Aumento da população entre **2010 e 2022**",
+            "partes": [
+              {
+                "rotulo": "Cidades médias, cerca de 8,3 milhões de moradores a mais",
+                "valor": 67.5,
+                "destaque": true
+              },
+              {
+                "rotulo": "Todas as outras",
+                "valor": 32.5
+              }
+            ]
+          }
         ]
-      }
+      },
+      "leitura": [
+        {
+          "grau": "fato",
+          "texto": "A faixa passou de 25,4% para 27,96% da população do país"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "O ganho é da faixa, e pode incluir municípios que cruzaram 100 mil habitantes entre os censos"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "O recorte é por porte e inclui região metropolitana. Escolher praça do interior pede dado de cada município"
+        }
+      ]
     },
     {
-      "id": "demanda",
+      "id": "bolso",
       "secao": "s2",
-      "tipo": "grafico_barras",
-      "titulo_acao": "Envelhecimento e orçamento apertado empurram a demanda: saúde já é 9,6% da despesa das famílias",
-      "unidade": "População idosa (Censo 2022) e despesa familiar com saúde (POF 2024–2025), %",
+      "tipo": "halteres",
+      "titulo_acao": "O país envelhece, e o remédio segue em 2,7% do orçamento das famílias",
+      "unidade": "**Peso na despesa das famílias**, % da despesa total (IBGE, POF 2017-2018 e 2024-2025)",
       "fontes": [
-        "ibge-censo-idosos",
-        "ibge-pof"
+        "ibge-pof",
+        "ibge-censo-idosos"
       ],
       "dados": {
-        "categorias": [
-          "Idosos (60+) na população, 2022",
-          "Saúde na despesa das famílias, 2024–2025",
-          "Medicamentos no orçamento de famílias até 2 salários mínimos"
+        "nomes": [
+          "2017-2018",
+          "2024-2025"
         ],
-        "series": [
+        "cabecalho_variacao": "Mudança",
+        "sufixo": " p.p.",
+        "casas_decimais": 1,
+        "destaques": [
+          "Remédios"
+        ],
+        "linhas": [
           {
-            "nome": "%",
-            "valores": [
-              15.6,
-              9.6,
-              3.6
-            ],
-            "destaque": true
+            "rotulo": "Planos de saúde",
+            "de": 2.3,
+            "para": 4.0
+          },
+          {
+            "rotulo": "Saúde, total",
+            "de": 8.0,
+            "para": 9.6
+          },
+          {
+            "rotulo": "Alimentação",
+            "de": 13.1,
+            "para": 14.0
+          },
+          {
+            "rotulo": "Remédios",
+            "de": 2.7,
+            "para": 2.7
+          },
+          {
+            "rotulo": "Educação",
+            "de": 7.4,
+            "para": 7.0
+          },
+          {
+            "rotulo": "Transporte",
+            "de": 14.0,
+            "para": 13.2
+          },
+          {
+            "rotulo": "Habitação",
+            "de": 27.9,
+            "para": 24.9
           }
-        ],
-        "casas_decimais": 1
-      },
-      "lateral": {
-        "titulo": "Motor estrutural, não ciclo",
-        "bullets": [
-          "São 32,1 milhões de pessoas com 60 anos ou mais, 56,0% a mais que em 2010 — uso contínuo de medicamento é demanda recorrente",
-          "Entre famílias de até dois salários mínimos, medicamentos são 3,6% do orçamento: preço percebido decide a farmácia do bairro"
         ]
-      }
+      },
+      "leitura": [
+        {
+          "grau": "fato",
+          "texto": "**Pessoas de 60 anos ou mais são 15,6% da população**, contra 10,8% em 2010: 32,1 milhões, alta de 56,0%"
+        },
+        {
+          "grau": "fato",
+          "texto": "O ganho da saúde no orçamento veio dos planos, de 2,3% para 4,0%"
+        },
+        {
+          "grau": "aposta",
+          "texto": "Até dois salários mínimos, remédio pesa 3,6% da despesa. Nessa faixa, preço deve pesar na escolha da loja"
+        }
+      ]
     },
     {
-      "id": "composicao",
+      "id": "independentes",
       "secao": "s3",
-      "tipo": "grafico_barras",
-      "titulo_acao": "Metade das 94.238 farmácias do país ainda é independente — o interior não foi consolidado",
-      "unidade": "Pontos de venda de medicamentos por modelo, % da base IQVIA até abr/2026",
+      "tipo": "composicao",
+      "titulo_acao": "Metade dos 94.238 pontos de venda é independente, e esse grupo fecha mais lojas do que abre",
+      "unidade": "**Pontos de venda de medicamentos por modelo**, % (IQVIA via Panorama Farmacêutico, até abr/2026)",
       "fontes": [
-        "iqvia-panorama"
+        "iqvia-panorama",
+        "febrafar-fechamentos"
       ],
+      "leitura_posicao": "abaixo",
       "dados": {
-        "categorias": [
-          "Independentes",
-          "Redes",
-          "Associativismo"
-        ],
-        "series": [
+        "casas_decimais": 1,
+        "sufixo": "%",
+        "linhas": [
           {
-            "nome": "% dos pontos de venda",
-            "valores": [
-              51.6,
-              30.4,
-              18.0
-            ],
-            "destaque": true
+            "partes": [
+              {
+                "rotulo": "Independentes",
+                "valor": 51.6,
+                "destaque": true,
+                "detalhe": "48.631 lojas"
+              },
+              {
+                "rotulo": "Redes",
+                "valor": 30.4,
+                "detalhe": "28.603 lojas"
+              },
+              {
+                "rotulo": "Associativismo",
+                "valor": 18.0,
+                "detalhe": "17.004 lojas"
+              }
+            ]
           }
-        ],
-        "casas_decimais": 1
-      },
-      "lateral": {
-        "titulo": "A janela",
-        "bullets": [
-          "Independentes são 48.631 lojas; redes, 28.603; associativismo, 17.004 — há praça para rede regional bem operada",
-          "Mas independente sozinho está perdendo: saldo de 1.096 fechamentos líquidos no dado mais recente da IQVIA (slide seguinte)"
         ]
-      }
+      },
+      "leitura": [
+        {
+          "grau": "fato",
+          "texto": "**6.555 independentes fecharam e 5.459 abriram** em 12 meses até out/2025: 1.096 lojas a menos"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "Quem fecha deixa cliente e ponto. É a janela do piloto, e também das grandes redes"
+        },
+        {
+          "grau": "falta",
+          "texto": "A base abre por estado. A fatia de independentes em cada praça candidata precisa de levantamento"
+        }
+      ]
     },
     {
-      "id": "grandes-redes",
+      "id": "regua-loja",
       "secao": "s3",
-      "tipo": "grafico_barras",
-      "titulo_acao": "As grandes redes já detêm 49,2% do mercado com só 12.008 lojas — escala virou vantagem decisiva",
-      "unidade": "Participação das redes Abrafarma no mercado (IQVIA) e lojas, set/2026",
+      "tipo": "equacao",
+      "titulo_acao": "As grandes redes faturam R$ 10,8 milhões por loja ao ano: é a régua que o piloto encara",
+      "unidade": "**Faturamento médio por loja**, redes Abrafarma, 12 meses até set/2026 (via Panorama Farmacêutico)",
       "fontes": [
         "abrafarma-panorama"
       ],
-      "dados": {
-        "categorias": [
-          "Participação no mercado, set/2025",
-          "Participação no mercado, set/2026"
-        ],
-        "series": [
-          {
-            "nome": "% do mercado",
-            "valores": [
-              47.0,
-              49.2
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 1
-      },
-      "lateral": {
-        "titulo": "O relógio corre",
-        "bullets": [
-          "As associadas à Abrafarma faturaram R$ 130,22 bilhões em 12 meses até set/2026, alta de 15,09% — acima do mercado",
-          "Isso dá cerca de R$ 10,8 milhões por loja ao ano: é a régua de produtividade que o piloto precisa mirar, não o faturamento da loja atual"
-        ]
-      }
+      "termos": [
+        {
+          "valor": "R$ 130,22 bi",
+          "rotulo": "faturamento das redes, com venda online"
+        },
+        {
+          "op": "÷",
+          "valor": "12.008 lojas",
+          "rotulo": "das redes associadas"
+        },
+        {
+          "op": "=",
+          "valor": "R$ 10,8 mi",
+          "rotulo": "por loja ao ano. Sem a venda online, são R$ 8,3 milhões",
+          "resultado": true
+        }
+      ],
+      "leitura": [
+        {
+          "grau": "fato",
+          "texto": "**As redes foram de 47,0% para 49,2% do mercado** em um ano. A publicação não informa se a base é valor ou unidades"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "A média mistura capital e interior, loja nova e loja madura. A meta do piloto precisa de ajuste por praça"
+        },
+        {
+          "grau": "falta",
+          "texto": "Investimento, margem e maturação da nossa loja-modelo. Sem eles, faturamento não vira retorno"
+        }
+      ]
     },
     {
       "id": "online",
       "secao": "s3",
       "tipo": "numero_grande",
-      "titulo_acao": "O online já é 23,6% da receita das grandes redes e cresce 56,98% ao ano",
-      "unidade": "Vendas online das redes Abrafarma, 12 meses até set/2026 (FIA/USP e IQVIA)",
+      "titulo_acao": "Quase um quarto da venda das grandes redes já é pela internet",
+      "unidade": "**Vendas online das redes Abrafarma**, 12 meses até set/2026 (via Panorama Farmacêutico)",
       "fontes": [
         "abrafarma-panorama"
       ],
+      "tom": "escuro",
       "numero": {
-        "valor": "R$ 30,71 bi",
-        "rotulo": "em vendas online das grandes redes em 12 meses, expansão de 56,98% em um ano",
-        "contexto": "Loja nova sem operação digital nasce atrás: o piloto precisa nascer com venda online e entrega local, não como promessa de fase dois. O dado é das grandes redes — não há medida pública comparável do online no mercado total."
+        "valor": "23,6%",
+        "rotulo": "da receita das redes Abrafarma veio do online: R$ 30,71 bilhões, 56,98% a mais que um ano antes",
+        "contexto": "O dado é das grandes redes. Não localizamos medida pública comparável para o mercado inteiro.",
+        "regua": {
+          "total": 100,
+          "partes": [
+            {
+              "rotulo": "Online, 23,6%",
+              "valor": 23.6,
+              "destaque": true
+            },
+            {
+              "rotulo": "Demais vendas, 76,4%",
+              "valor": 76.4
+            }
+          ]
+        }
       },
-      "lateral": {
-        "titulo": "Implicação no desenho do piloto",
-        "bullets": [
-          "Delivery e recompra programada de uso contínuo entram no desenho da loja-modelo desde o dia um",
-          "Sem isso, comparamos nossa loja nova com a loja física da concorrente — quando o cliente já compra dela pelo celular"
-        ]
-      }
+      "leitura": [
+        {
+          "grau": "aposta",
+          "texto": "Loja nova de interior deve concorrer com o aplicativo da rede grande antes de ela abrir na cidade"
+        },
+        {
+          "grau": "inferencia",
+          "texto": "Venda online e entrega local entram no desenho do piloto desde a abertura, como parte da conta de cada loja"
+        },
+        {
+          "grau": "falta",
+          "texto": "A parcela online da nossa rede. O piloto mede desde a primeira semana e compara com os 23,6%"
+        }
+      ]
     },
     {
-      "id": "piloto",
+      "id": "rotas",
       "secao": "s4",
-      "tipo": "bullets",
-      "titulo_acao": "Aprovamos o piloto hoje e a escala só depois: payback interno é o dado que falta para decidir grande",
-      "unidade": "Gatilhos de decisão e dados necessários antes da primeira onda",
+      "tipo": "opcoes",
+      "titulo_acao": "Loja própria só vence se render mais por ponto do que as outras duas rotas",
+      "unidade": "**Três formas de entrar na mesma praça**, julgamento da equipe com os dados deste deck",
       "fontes": [
+        "iqvia-panorama",
         "febrafar-fechamentos"
       ],
-      "bullets": [
-        "Piloto em praças de 100 mil a 499.999 habitantes, onde independentes ainda dominam e a grande rede não chegou com força",
-        "Gatilho de escala: faturamento por loja do piloto em trajetória para a régua das grandes redes (cerca de R$ 10,8 milhões/ano) em até 24 meses",
-        "Gatilho de parada: se o saldo local de fechamentos de independentes acelerar na praça, revisamos antes de assinar novos aluguéis",
-        "Dado necessário (?): investimento e margem da nossa loja-modelo — sem isso, payback é chute; a diretoria aprova o piloto, não a expansão inteira",
-        "Dado necessário (?): ticket médio por compra em cidades médias — não há fonte pública confiável; medimos no piloto desde a primeira semana"
+      "criterios": [
+        "O que entrega",
+        "O que cobra",
+        "Quando vence"
       ],
-      "lateral": {
-        "titulo": "Auditoria da recomendação",
-        "bullets": [
-          "Alternativa forte: crescer via associativismo ou aquisição de independentes locais, em vez de loja própria do zero",
-          "O piloto testa as duas rotas na mesma praça; a escala escolhe a que pagar mais rápido com número nosso, não com benchmark alheio"
-        ]
-      }
+      "opcoes": [
+        {
+          "nome": "Piloto de loja própria",
+          "veredito": "Recomendada, com teto",
+          "escolhida": true,
+          "celulas": [
+            "Dado próprio de custo, venda e recompra em cidade média",
+            "Investimento da loja-modelo, ainda sem valor (?), e tempo de maturação",
+            "Quando a praça tem maioria de independentes e o retorno fecha com margem nossa"
+          ]
+        },
+        {
+          "nome": "Compra de independentes",
+          "veredito": "Alternativa forte",
+          "celulas": [
+            "Ponto e clientela já formados, num grupo que perdeu 1.096 lojas em 12 meses",
+            "Preço de compra e adequação de cada loja, negociados um a um",
+            "Quando comprar rende mais por ponto do que abrir"
+          ]
+        },
+        {
+          "nome": "Associativismo",
+          "veredito": "Entrada mais leve",
+          "celulas": [
+            "Presença sem abrir loja, num modelo que já soma 17.004 pontos",
+            "Menos controle sobre sortimento, preço e dado do cliente",
+            "Quando a prioridade é cobertura e o caixa está curto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gatilhos",
+      "secao": "s4",
+      "tipo": "gatilhos",
+      "titulo_acao": "Aprovar o piloto hoje não aprova a expansão: cada etapa tem regra para passar e parar",
+      "unidade": "**Etapas do piloto**, com a condição que libera a seguinte",
+      "fontes": [
+        "abrafarma-panorama"
+      ],
+      "etapas": [
+        {
+          "quando": "Jan/2027",
+          "nome": "Custo e praça no papel",
+          "texto": "Financeiro fecha investimento e margem da loja-modelo. Expansão mede independentes em cada cidade candidata.",
+          "passa": "Retorno estimado cabe no prazo que a diretoria definir (?)",
+          "para": "Compra ou associativismo saem mais baratos por ponto"
+        },
+        {
+          "quando": "Ao longo de 2027",
+          "nome": "Lojas-piloto abertas",
+          "texto": "Poucas praças, de 100 mil a 499.999 habitantes, com venda online desde o primeiro dia e ticket médio medido (?).",
+          "passa": "Venda por loja no rumo da régua de R$ 8,3 a 10,8 milhões, ajustada à praça",
+          "para": "Fechamentos aceleram na praça antes de um novo aluguel"
+        },
+        {
+          "quando": "Dez/2027",
+          "nome": "Escala, ou não",
+          "texto": "Diretoria decide a primeira onda com o resultado das próprias lojas.",
+          "destaque": true,
+          "passa": "Retorno da loja-modelo confirmado com dado do piloto",
+          "para": "Retorno não fecha: a verba vai para a rota alternativa"
+        }
+      ]
     }
   ],
   "fontes": [
@@ -300,15 +532,15 @@
       "periodo": "12 meses até jan/2026",
       "url": "https://febrafar.com.br/febrafar-cresce-1231-supera-mercado-alcanca-18-mil-lojas-e-amplia-participacao-para-169-no-varejo-farmaceutico/",
       "trecho": "No período móvel de 12 meses encerrado em janeiro de 2026, a entidade registrou expansão de 12,31%, enquanto o varejo farmacêutico nacional avançou 10,66%, segundo dados da IQVIA. No mesmo intervalo, o mercado total movimentou R$ 247,75 bilhões, ante R$ 223,89 bilhões no período anterior.",
-      "acesso": "19/12/2026"
+      "acesso": "25/12/2026"
     },
     {
       "id": "ibge-pmc",
       "nome": "IBGE, Pesquisa Mensal de Comércio (PMC)",
       "periodo": "12 meses até out/2026",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1",
-      "trecho": "Artigos farmacêuticos, médicos, ortopédicos e de perfumaria recuou 0,7% entre setembro e outubro... Frente a outubro de 2025, cresceu 3,0%... O acumulado do ano ficou em 4,5%; nos últimos 12 meses, 5,0%.",
-      "acesso": "19/12/2026"
+      "trecho": "Artigos farmacêuticos, médicos, ortopédicos e de perfumaria: o acumulado do ano ficou em 4,5%; nos últimos 12 meses, 5,0% (volume, Tabela 1). Receita nominal em 12 meses: 10,0 (Tabela 2). Tabela 1, 12 meses, volume: varejo 1,7; combustíveis 1,7; hiper, supermercados, alimentos, bebidas e fumo 1,5; tecidos, vestuário e calçados -1,4; móveis e eletrodomésticos 0,0; livros e papelaria 2,8; escritório e informática 9,3; outros artigos 1,6.",
+      "acesso": "25/12/2026"
     },
     {
       "id": "progenericos-cmed",
@@ -316,7 +548,7 @@
       "periodo": "2025",
       "url": "https://progenericos.org.br/2026/10/19/progenericos-celebra-25-anos-de-atuacao-com-economia-bilionaria-para-os-brasileiros-recorde-de-vendas-de-medicamentos-genericos-e-aposta-nos-biossimilares-para-ampliar-o-acesso-a-saude/",
       "trecho": "Em 2025, quase metade das embalagens de medicamentos comercializadas no país era de genéricos. Foram 2,9 bilhões de unidades, o equivalente a 46,1% das 6,3 bilhões de embalagens vendidas no mercado farmacêutico, segundo a 9ª edição do Anuário Estatístico do Mercado Farmacêutico, divulgado pela Câmara de Regulação do Mercado de Medicamentos (CMED).",
-      "acesso": "19/12/2026"
+      "acesso": "25/12/2026"
     },
     {
       "id": "ibge-censo-cidades",
@@ -324,23 +556,23 @@
       "periodo": "2010–2022",
       "url": "https://www.agenciacidades.com.br/reportagens/2026/11/04/cidades-medias-concentram-675-do-crescimento-populacional.html",
       "trecho": "Nesse período, os municípios de médio porte, com população entre 100 mil e 499.999 habitantes, concentraram 67,5% do aumento populacional do país, incorporando aproximadamente 8,3 milhões de moradores. A participação dos municípios médios na população brasileira passou de 25,4%, em 2010, para 27,96%, em 2022.",
-      "acesso": "19/12/2026"
+      "acesso": "25/12/2026"
     },
     {
       "id": "ibge-censo-idosos",
       "nome": "IBGE, Censo 2022",
-      "periodo": "2022",
+      "periodo": "2010 e 2022",
       "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38186-censo-2022-numero-de-pessoas-com-65-anos-ou-mais-de-idade-cresceu-57-4-em-12-anos",
       "trecho": "Já a população idosa de 60 anos ou mais é de 32.113.490 (15,6%), um aumento de 56,0% em relação a 2010, quando era de 20.590.597 (10,8%).",
-      "acesso": "19/12/2026"
+      "acesso": "25/12/2026"
     },
     {
       "id": "ibge-pof",
       "nome": "IBGE, Pesquisa de Orçamentos Familiares (POF)",
-      "periodo": "2024–2025",
+      "periodo": "2017-2018 e 2024-2025",
       "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48781-despesas-com-alimentacao-e-saude-ganham-espaco-no-orcamento-das-familias",
-      "trecho": "Assistência à saúde também ampliou sua fatia no orçamento no mesmo período, de 8,0% para 9,6%. Entre famílias que ganham até dois salários mínimos, medicamentos responderam por 3,6% do orçamento total em 2024-2025.",
-      "acesso": "19/12/2026"
+      "trecho": "Assistência à saúde também ampliou sua fatia no orçamento no mesmo período, de 8,0% para 9,6%. Tabela: Remédios, 2,7 (2017-2018) e 2,7 (2024-2025); Plano/seguro-saúde, 2,3 e 4,0. Entre famílias que ganham até dois salários mínimos, medicamentos responderam por 3,6% do orçamento total em 2024-2025. Tabela, % da despesa total, 2017-2018 e 2024-2025: Alimentação 13,1 e 14,0; Habitação 27,9 e 24,9; Transporte 14,0 e 13,2; Educação 7,4 e 7,0.",
+      "acesso": "25/12/2026"
     },
     {
       "id": "iqvia-panorama",
@@ -348,7 +580,7 @@
       "periodo": "até abr/2026",
       "url": "https://panoramafarmaceutico.com.br/mapa-revela-perfil-das-farmacias-por-estado/",
       "trecho": "O varejo farmacêutico brasileiro reúne 94.238 pontos de venda na base analisada... Do total identificado, 48.631 PDVs são independentes, equivalentes a 51,6% da base. As redes somam 28.603 estabelecimentos, ou 30,4%, enquanto o associativismo reúne 17.004 unidades, correspondentes a 18%.",
-      "acesso": "19/12/2026"
+      "acesso": "25/12/2026"
     },
     {
       "id": "abrafarma-panorama",
@@ -356,15 +588,15 @@
       "periodo": "12 meses até set/2026",
       "url": "https://panoramafarmaceutico.com.br/abrafarma-completa-35-anos-e-mira-novos-desafios/",
       "trecho": "As redes associadas alcançaram faturamento de R$ 130,22 bilhões entre outubro de 2025 e setembro de 2026, alta de 15,09%... A estrutura chegou a 12.008 lojas... De acordo com a IQVIA, o grupo passou de 47% para 49,2% do mercado entre setembro de 2025 e setembro de 2026... As vendas online atingiram R$ 30,71 bilhões, expansão de 56,98% em um ano. O canal já representa aproximadamente 23,6% da receita das associadas.",
-      "acesso": "19/12/2026"
+      "acesso": "25/12/2026"
     },
     {
       "id": "febrafar-fechamentos",
       "nome": "Febrafar, citando IQVIA",
-      "periodo": "out/2025",
-      "url": "https://febrafar.com.br/o-varejo-farmaceutico-ja-nao-tolera-improviso-alerta-edison-tamascia/",
-      "trecho": "Dados da IQVIA mostram que, pelo terceiro ano seguido, mais farmácias independentes fecharam do que abriram. Em outubro de 2025, foram abertas 5.459 unidades, enquanto 6.555 encerraram suas atividades, resultando em saldo negativo de 1.096 lojas.",
-      "acesso": "19/12/2026"
+      "periodo": "12 meses até out/2025",
+      "url": "https://febrafar.com.br/r-243-bilhoes-em-faturamento-o-varejo-farmaceutico-cresce-mas-nao-admite-mais-improviso/",
+      "trecho": "Dados da IQVIA indicam que, pelo terceiro ano consecutivo, mais farmácias independentes fecharam do que abriram no Brasil. No período de 12 meses até outubro de 2025, foram 5.459 novas farmácias abertas, enquanto 6.555 encerraram suas atividades.",
+      "acesso": "25/12/2026"
     }
   ],
   "numeros": [
@@ -394,14 +626,34 @@
     },
     {
       "id": "n4",
+      "slide": "mercado",
+      "rotulo": "Aumento do faturamento do varejo farmacêutico em 12 meses",
+      "valor": 23.86,
+      "unidade": "R$ bilhões",
+      "formula": "{n1}-{n2}",
+      "entradas": [
+        "n1",
+        "n2"
+      ]
+    },
+    {
+      "id": "n5",
       "slide": "volume",
-      "rotulo": "Volume de vendas de artigos farmacêuticos e perfumaria, 12 meses até out/2026 (IBGE PMC)",
+      "rotulo": "Volume de vendas de artigos farmacêuticos, médicos, ortopédicos e de perfumaria, 12 meses até out/2026",
       "valor": 5.0,
       "unidade": "%",
       "fonte_id": "ibge-pmc"
     },
     {
-      "id": "n5",
+      "id": "n6",
+      "slide": "volume",
+      "rotulo": "Receita nominal da mesma atividade, 12 meses até out/2026",
+      "valor": 10.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n7",
       "slide": "volume",
       "rotulo": "Genéricos nas embalagens de medicamentos vendidas, 2025 (CMED)",
       "valor": 46.1,
@@ -409,123 +661,447 @@
       "fonte_id": "progenericos-cmed"
     },
     {
-      "id": "n6",
-      "slide": "cidades-medias",
-      "rotulo": "Parcela do crescimento populacional 2010–2022 em municípios de 100 mil a 499.999 habitantes",
+      "id": "n8",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, equipamentos de informática e escritório, 12 meses até out/2026",
+      "valor": 9.3,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n9",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, livros, jornais e papelaria, 12 meses até out/2026",
+      "valor": 2.8,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n10",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, combustíveis e lubrificantes, 12 meses até out/2026",
+      "valor": 1.7,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n11",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, outros artigos de uso pessoal e doméstico, 12 meses até out/2026",
+      "valor": 1.6,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n12",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, hiper e supermercados, alimentos, bebidas e fumo, 12 meses até out/2026",
+      "valor": 1.5,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n13",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, móveis e eletrodomésticos, 12 meses até out/2026",
+      "valor": 0.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n14",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, tecidos, vestuário e calçados, 12 meses até out/2026",
+      "valor": -1.4,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n15",
+      "slide": "volume",
+      "rotulo": "Volume de vendas, varejo restrito total, 12 meses até out/2026",
+      "valor": 1.7,
+      "unidade": "%",
+      "fonte_id": "ibge-pmc"
+    },
+    {
+      "id": "n16",
+      "slide": "volume",
+      "rotulo": "Volume da farmácia dividido pelo volume do varejo total",
+      "valor": 2.9,
+      "unidade": "vezes",
+      "formula": "{n5}/{n15}",
+      "entradas": [
+        "n5",
+        "n15"
+      ]
+    },
+    {
+      "id": "n17",
+      "slide": "cidades",
+      "rotulo": "Parcela do crescimento populacional 2010 a 2022 em municípios de 100 mil a 499.999 habitantes",
       "valor": 67.5,
       "unidade": "%",
       "fonte_id": "ibge-censo-cidades"
     },
     {
-      "id": "n7",
-      "slide": "cidades-medias",
-      "rotulo": "Moradores incorporados pelas cidades médias, 2010–2022",
+      "id": "n18",
+      "slide": "cidades",
+      "rotulo": "Moradores a mais na faixa de 100 mil a 499.999 habitantes, 2010 a 2022",
       "valor": 8.3,
       "unidade": "milhões de pessoas",
       "fonte_id": "ibge-censo-cidades"
     },
     {
-      "id": "n8",
-      "slide": "demanda",
-      "rotulo": "População com 60 anos ou mais na população total, Censo 2022",
+      "id": "n19",
+      "slide": "cidades",
+      "rotulo": "Participação da faixa na população do país, 2010",
+      "valor": 25.4,
+      "unidade": "%",
+      "fonte_id": "ibge-censo-cidades"
+    },
+    {
+      "id": "n20",
+      "slide": "cidades",
+      "rotulo": "Participação da faixa na população do país, 2022",
+      "valor": 27.96,
+      "unidade": "%",
+      "fonte_id": "ibge-censo-cidades"
+    },
+    {
+      "id": "n21",
+      "slide": "cidades",
+      "rotulo": "Outras faixas de município na população do país, 2010",
+      "valor": 74.6,
+      "unidade": "%",
+      "formula": "100-{n19}",
+      "entradas": [
+        "n19"
+      ]
+    },
+    {
+      "id": "n22",
+      "slide": "cidades",
+      "rotulo": "Outras faixas de município no crescimento da população, 2010 a 2022",
+      "valor": 32.5,
+      "unidade": "%",
+      "formula": "100-{n17}",
+      "entradas": [
+        "n17"
+      ]
+    },
+    {
+      "id": "n23",
+      "slide": "bolso",
+      "rotulo": "População de 60 anos ou mais no total, Censo 2010",
+      "valor": 10.8,
+      "unidade": "%",
+      "fonte_id": "ibge-censo-idosos"
+    },
+    {
+      "id": "n24",
+      "slide": "bolso",
+      "rotulo": "População de 60 anos ou mais no total, Censo 2022",
       "valor": 15.6,
       "unidade": "%",
       "fonte_id": "ibge-censo-idosos"
     },
     {
-      "id": "n9",
-      "slide": "demanda",
-      "rotulo": "Assistência à saúde na despesa das famílias, POF 2024–2025",
+      "id": "n25",
+      "slide": "bolso",
+      "rotulo": "Pessoas de 60 anos ou mais, Censo 2022",
+      "valor": 32.11349,
+      "unidade": "milhões de pessoas",
+      "fonte_id": "ibge-censo-idosos"
+    },
+    {
+      "id": "n26",
+      "slide": "bolso",
+      "rotulo": "Crescimento da população de 60 anos ou mais, 2010 a 2022",
+      "valor": 56.0,
+      "unidade": "%",
+      "fonte_id": "ibge-censo-idosos"
+    },
+    {
+      "id": "n27",
+      "slide": "bolso",
+      "rotulo": "Remédios na despesa total das famílias, POF 2017-2018 e 2024-2025 (mesmo valor nas duas edições)",
+      "valor": 2.7,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n28",
+      "slide": "bolso",
+      "rotulo": "Assistência à saúde na despesa total das famílias, POF 2017-2018",
+      "valor": 8.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n29",
+      "slide": "bolso",
+      "rotulo": "Assistência à saúde na despesa total das famílias, POF 2024-2025",
       "valor": 9.6,
       "unidade": "%",
       "fonte_id": "ibge-pof"
     },
     {
-      "id": "n10",
-      "slide": "demanda",
-      "rotulo": "Medicamentos no orçamento de famílias até 2 salários mínimos, POF 2024–2025",
+      "id": "n30",
+      "slide": "bolso",
+      "rotulo": "Planos e seguros de saúde na despesa total das famílias, POF 2017-2018",
+      "valor": 2.3,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n31",
+      "slide": "bolso",
+      "rotulo": "Planos e seguros de saúde na despesa total das famílias, POF 2024-2025",
+      "valor": 4.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n32",
+      "slide": "bolso",
+      "rotulo": "Remédios na despesa das famílias com até 2 salários mínimos, POF 2024-2025",
       "valor": 3.6,
       "unidade": "%",
       "fonte_id": "ibge-pof"
     },
     {
-      "id": "n11",
-      "slide": "composicao",
+      "id": "n33",
+      "slide": "bolso",
+      "rotulo": "Alimentação na despesa total das famílias, POF 2017-2018",
+      "valor": 13.1,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n34",
+      "slide": "bolso",
+      "rotulo": "Alimentação na despesa total das famílias, POF 2024-2025",
+      "valor": 14.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n35",
+      "slide": "bolso",
+      "rotulo": "Educação na despesa total das famílias, POF 2017-2018",
+      "valor": 7.4,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n36",
+      "slide": "bolso",
+      "rotulo": "Educação na despesa total das famílias, POF 2024-2025",
+      "valor": 7.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n37",
+      "slide": "bolso",
+      "rotulo": "Transporte na despesa total das famílias, POF 2017-2018",
+      "valor": 14.0,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n38",
+      "slide": "bolso",
+      "rotulo": "Transporte na despesa total das famílias, POF 2024-2025",
+      "valor": 13.2,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n39",
+      "slide": "bolso",
+      "rotulo": "Habitação na despesa total das famílias, POF 2017-2018",
+      "valor": 27.9,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n40",
+      "slide": "bolso",
+      "rotulo": "Habitação na despesa total das famílias, POF 2024-2025",
+      "valor": 24.9,
+      "unidade": "%",
+      "fonte_id": "ibge-pof"
+    },
+    {
+      "id": "n41",
+      "slide": "independentes",
       "rotulo": "Pontos de venda de medicamentos no Brasil, base IQVIA até abr/2026",
       "valor": 94238,
       "unidade": "lojas",
       "fonte_id": "iqvia-panorama"
     },
     {
-      "id": "n12",
-      "slide": "composicao",
+      "id": "n42",
+      "slide": "independentes",
       "rotulo": "Independentes nos pontos de venda",
       "valor": 51.6,
       "unidade": "%",
       "fonte_id": "iqvia-panorama"
     },
     {
-      "id": "n13",
-      "slide": "composicao",
+      "id": "n43",
+      "slide": "independentes",
       "rotulo": "Redes nos pontos de venda",
       "valor": 30.4,
       "unidade": "%",
       "fonte_id": "iqvia-panorama"
     },
     {
-      "id": "n14",
-      "slide": "composicao",
+      "id": "n44",
+      "slide": "independentes",
       "rotulo": "Associativismo nos pontos de venda",
       "valor": 18.0,
       "unidade": "%",
       "fonte_id": "iqvia-panorama"
     },
     {
-      "id": "n15",
-      "slide": "grandes-redes",
-      "rotulo": "Participação das redes Abrafarma no mercado, set/2026 (IQVIA)",
-      "valor": 49.2,
-      "unidade": "%",
-      "fonte_id": "abrafarma-panorama"
+      "id": "n45",
+      "slide": "independentes",
+      "rotulo": "Lojas independentes",
+      "valor": 48631,
+      "unidade": "lojas",
+      "fonte_id": "iqvia-panorama"
     },
     {
-      "id": "n16",
-      "slide": "grandes-redes",
+      "id": "n46",
+      "slide": "independentes",
+      "rotulo": "Lojas de rede",
+      "valor": 28603,
+      "unidade": "lojas",
+      "fonte_id": "iqvia-panorama"
+    },
+    {
+      "id": "n47",
+      "slide": "independentes",
+      "rotulo": "Lojas de associativismo",
+      "valor": 17004,
+      "unidade": "lojas",
+      "fonte_id": "iqvia-panorama"
+    },
+    {
+      "id": "n48",
+      "slide": "independentes",
+      "rotulo": "Aberturas de farmácias independentes, 12 meses até out/2025",
+      "valor": 5459,
+      "unidade": "lojas",
+      "fonte_id": "febrafar-fechamentos"
+    },
+    {
+      "id": "n49",
+      "slide": "independentes",
+      "rotulo": "Fechamentos de farmácias independentes, 12 meses até out/2025",
+      "valor": 6555,
+      "unidade": "lojas",
+      "fonte_id": "febrafar-fechamentos"
+    },
+    {
+      "id": "n50",
+      "slide": "independentes",
+      "rotulo": "Saldo de farmácias independentes, 12 meses até out/2025 (aberturas menos fechamentos)",
+      "valor": -1096,
+      "unidade": "lojas",
+      "formula": "{n48}-{n49}",
+      "entradas": [
+        "n48",
+        "n49"
+      ]
+    },
+    {
+      "id": "n51",
+      "slide": "independentes",
+      "rotulo": "? Fatia de independentes em cada praça candidata: a base pública abre por estado, não por porte de cidade",
+      "valor": null,
+      "unidade": "%",
+      "faltante": true,
+      "quem": "Expansão, em jan/2027"
+    },
+    {
+      "id": "n52",
+      "slide": "regua-loja",
       "rotulo": "Participação das redes Abrafarma no mercado, set/2025 (IQVIA)",
       "valor": 47.0,
       "unidade": "%",
       "fonte_id": "abrafarma-panorama"
     },
     {
-      "id": "n17",
-      "slide": "grandes-redes",
+      "id": "n53",
+      "slide": "regua-loja",
+      "rotulo": "Participação das redes Abrafarma no mercado, set/2026 (IQVIA)",
+      "valor": 49.2,
+      "unidade": "%",
+      "fonte_id": "abrafarma-panorama"
+    },
+    {
+      "id": "n54",
+      "slide": "regua-loja",
       "rotulo": "Faturamento das redes Abrafarma, 12 meses até set/2026",
       "valor": 130.22,
       "unidade": "R$ bilhões",
       "fonte_id": "abrafarma-panorama"
     },
     {
-      "id": "n18",
-      "slide": "grandes-redes",
+      "id": "n55",
+      "slide": "regua-loja",
+      "rotulo": "Crescimento do faturamento das redes Abrafarma, 12 meses até set/2026",
+      "valor": 15.09,
+      "unidade": "%",
+      "fonte_id": "abrafarma-panorama"
+    },
+    {
+      "id": "n56",
+      "slide": "regua-loja",
       "rotulo": "Lojas das redes Abrafarma",
       "valor": 12008,
       "unidade": "lojas",
       "fonte_id": "abrafarma-panorama"
     },
     {
-      "id": "n19",
-      "slide": "grandes-redes",
-      "rotulo": "Faturamento médio por loja das grandes redes (130,22 bi ÷ 12.008 lojas)",
+      "id": "n57",
+      "slide": "regua-loja",
+      "rotulo": "Faturamento médio por loja das redes Abrafarma",
       "valor": 10.84,
       "unidade": "R$ milhões/loja/ano",
-      "formula": "{n17}*1000/{n18}",
+      "formula": "{n54}*1000/{n56}",
       "entradas": [
-        "n17",
-        "n18"
+        "n54",
+        "n56"
       ]
     },
     {
-      "id": "n20",
+      "id": "n58",
+      "slide": "regua-loja",
+      "rotulo": "Vendas online das redes Abrafarma, 12 meses até set/2026",
+      "valor": 30.71,
+      "unidade": "R$ bilhões",
+      "fonte_id": "abrafarma-panorama"
+    },
+    {
+      "id": "n59",
+      "slide": "regua-loja",
+      "rotulo": "Faturamento por loja sem a venda online, redes Abrafarma",
+      "valor": 8.3,
+      "unidade": "R$ milhões por loja",
+      "formula": "({n54}-{n58})*1000/{n56}",
+      "entradas": [
+        "n54",
+        "n58",
+        "n56"
+      ]
+    },
+    {
+      "id": "n60",
       "slide": "online",
       "rotulo": "Vendas online das redes Abrafarma, 12 meses até set/2026",
       "valor": 30.71,
@@ -533,15 +1109,15 @@
       "fonte_id": "abrafarma-panorama"
     },
     {
-      "id": "n21",
+      "id": "n61",
       "slide": "online",
-      "rotulo": "Crescimento das vendas online das grandes redes em um ano",
+      "rotulo": "Crescimento das vendas online das redes Abrafarma em um ano",
       "valor": 56.98,
       "unidade": "%",
       "fonte_id": "abrafarma-panorama"
     },
     {
-      "id": "n22",
+      "id": "n62",
       "slide": "online",
       "rotulo": "Online na receita das redes Abrafarma",
       "valor": 23.6,
@@ -549,48 +1125,107 @@
       "fonte_id": "abrafarma-panorama"
     },
     {
-      "id": "n23",
-      "slide": "piloto",
-      "rotulo": "Saldo líquido de farmácias independentes (aberturas menos fechamentos, IQVIA via Febrafar)",
+      "id": "n63",
+      "slide": "online",
+      "rotulo": "? Parcela online da nossa rede: comparar com os 23,6% das grandes redes",
+      "valor": null,
+      "unidade": "%",
+      "faltante": true,
+      "quem": "Comercial, em jan/2027"
+    },
+    {
+      "id": "n64",
+      "slide": "online",
+      "rotulo": "Demais vendas na receita das redes Abrafarma",
+      "valor": 76.4,
+      "unidade": "%",
+      "formula": "100-{n62}",
+      "entradas": [
+        "n62"
+      ]
+    },
+    {
+      "id": "n65",
+      "slide": "rotas",
+      "rotulo": "Saldo de farmácias independentes, 12 meses até out/2025 (aberturas menos fechamentos)",
       "valor": -1096,
       "unidade": "lojas",
-      "fonte_id": "febrafar-fechamentos"
+      "formula": "{n48}-{n49}",
+      "entradas": [
+        "n48",
+        "n49"
+      ]
     },
     {
-      "id": "n24",
-      "slide": "piloto",
-      "rotulo": "? Payback da loja-modelo — necessário: investimento, margem e curva de maturação internos da rede",
-      "valor": null,
-      "unidade": "meses",
-      "faltante": true
+      "id": "n66",
+      "slide": "rotas",
+      "rotulo": "Lojas de associativismo",
+      "valor": 17004,
+      "unidade": "lojas",
+      "fonte_id": "iqvia-panorama"
     },
     {
-      "id": "n25",
-      "slide": "piloto",
-      "rotulo": "? Ticket médio por compra em cidades médias do interior — sem fonte pública confiável; medir no piloto",
+      "id": "n67",
+      "slide": "gatilhos",
+      "rotulo": "Faturamento médio por loja das redes Abrafarma",
+      "valor": 10.84,
+      "unidade": "R$ milhões/loja/ano",
+      "formula": "{n54}*1000/{n56}",
+      "entradas": [
+        "n54",
+        "n56"
+      ]
+    },
+    {
+      "id": "n68",
+      "slide": "gatilhos",
+      "rotulo": "Faturamento por loja sem a venda online, redes Abrafarma",
+      "valor": 8.3,
+      "unidade": "R$ milhões por loja",
+      "formula": "({n54}-{n58})*1000/{n56}",
+      "entradas": [
+        "n54",
+        "n58",
+        "n56"
+      ]
+    },
+    {
+      "id": "n69",
+      "slide": "regua-loja",
+      "rotulo": "? Investimento, margem e curva de maturação da loja-modelo: sem eles não há retorno nem orçamento do piloto",
       "valor": null,
       "unidade": "R$",
-      "faltante": true
+      "faltante": true,
+      "quem": "Financeiro, em jan/2027"
+    },
+    {
+      "id": "n70",
+      "slide": "gatilhos",
+      "rotulo": "? Ticket médio em cidades médias do interior: sem fonte pública localizada, medir desde a primeira semana",
+      "valor": null,
+      "unidade": "R$",
+      "faltante": true,
+      "quem": "Piloto, desde a abertura"
     }
   ],
   "proximos_passos": [
     {
-      "acao": "Aprovar o piloto e o orçamento de teste (não a expansão inteira)",
+      "acao": "Aprovar o piloto e os critérios de praça",
       "responsavel": "Diretoria",
       "prazo": "dez/2026"
     },
     {
-      "acao": "Levantar investimento e margem da loja-modelo para fechar o payback (?)",
+      "acao": "Levantar investimento e margem da loja-modelo, para fechar retorno e orçamento (?)",
       "responsavel": "Financeiro",
       "prazo": "jan/2027"
     },
     {
-      "acao": "Selecionar praças de 100 mil a 499.999 habitantes com independentes dominantes",
+      "acao": "Medir a fatia de independentes em cada cidade candidata (?)",
       "responsavel": "Expansão",
       "prazo": "jan/2027"
     },
     {
-      "acao": "Revisar gatilhos do piloto e decidir a primeira onda",
+      "acao": "Revisar os gatilhos do piloto e decidir a primeira onda",
       "responsavel": "Diretoria",
       "prazo": "dez/2027"
     }
