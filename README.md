@@ -1,3 +1,5 @@
+![contrate-um-consultor](assets/banner.png)
+
 # Contrate um consultor
 
 Você já saiu de uma reunião com a sensação de que todo mundo viu os slides, mas ninguém decidiu nada? Este projeto existe para resolver isso.
