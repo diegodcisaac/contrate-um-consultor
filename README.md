@@ -44,8 +44,6 @@ Para gerar os arquivos, o computador precisa de duas bibliotecas de Python: `pip
 
 As empresas são genéricas. Os números de mercado são públicos, pesquisados em 19/12/2026 e reconferidos na página de origem em 25/12/2026. Dado interno da empresa, ou que não tem fonte pública, aparece como "?" com a descrição do que falta.
 
-Os três decks em PowerPoint e as planilhas de fontes estão em [Releases](https://github.com/diegodcisaac/contrate-um-consultor/releases/latest).
-
 ### A rede de farmácias que queria crescer
 
 Expandir para cidades médias do interior? O varejo farmacêutico movimentou R$ 247,75 bilhões nos 12 meses até janeiro de 2026, alta de 10,66% (IQVIA). No IBGE, o volume vendido pelo setor cresce 5,0% e a receita nominal, 10,0%. A recomendação é um piloto com gatilhos. O retorno fica como "?", porque só a rede tem esse número.

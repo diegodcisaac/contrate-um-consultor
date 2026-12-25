@@ -10,7 +10,7 @@ Três casos brasileiros de ponta a ponta: história, pesquisa em fontes pública
 
 Cada pasta tem o `storyline.json`, com a história e todas as fontes, e um README com todos os slides, os títulos, os limites dos dados e o prompt que reproduz o caso.
 
-Os arquivos prontos (`.pptx` e `-fontes.xlsx`) estão em [Releases](https://github.com/diegodcisaac/contrate-um-consultor/releases/latest). Para gerar na sua máquina:
+Para gerar os decks e as planilhas na sua máquina:
 
 ```bash
 pip install python-pptx openpyxl
