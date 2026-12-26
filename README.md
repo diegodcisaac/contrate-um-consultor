@@ -75,7 +75,7 @@ Fora do aplicativo, criar os arquivos também precisa de [Python](https://www.py
 
 ## Créditos
 
-A ideia vem da [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de Brian Lee. Os detalhes estão em [CREDITOS.md](CREDITOS.md). Este projeto não tem ligação com a McKinsey nem com outra consultoria.
+Adaptada da [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de Brian Lee (MIT). Os detalhes estão em [CREDITOS.md](CREDITOS.md). Este projeto não tem ligação com a McKinsey nem com outra consultoria.
 
 ## Autor
 

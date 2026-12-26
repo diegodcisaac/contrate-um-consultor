@@ -35,4 +35,4 @@ In the Claude app, compress the `skills/contrate-um-consultor` folder and upload
 
 ## Credits and license
 
-Inspired by [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), by Brian Lee (MIT). Not affiliated with McKinsey & Company or any other consultancy. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+Adapted from [hire-your-mck](https://github.com/brianlee0113/hire-your-mck) by Brian Lee (MIT). Not affiliated with McKinsey & Company or any other consultancy. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).

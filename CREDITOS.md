@@ -1,8 +1,8 @@
 # Créditos
 
-## De onde vem a ideia
+## De onde vem
 
-[hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de Brian Lee, licença MIT, © 2026 Brian Lee. É dela a ideia de uma skill que transforma decisão e pesquisa em apresentação de consultoria, com título que conclui e fonte em cada número. Os textos, o formato do arquivo, o código e os exemplos daqui foram escritos para este projeto.
+Esta skill é uma adaptação da [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de Brian Lee (licença MIT, © 2026 Brian Lee). Vêm dela a ideia, os modos, o fluxo de trabalho, a auditoria da decisão, o método do deck profundo e a maior parte dos princípios de slide, traduzidos e adaptados. São deste projeto o guia de fontes brasileiras, o catálogo de composições, o sistema visual e os três exemplos. O código foi escrito aqui e aplica regras dela. Obrigado, Brian.
 
 ## Método
 
