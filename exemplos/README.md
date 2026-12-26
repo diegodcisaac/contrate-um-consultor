@@ -1,21 +1,23 @@
-# Exemplos
+# Três exemplos
 
-Três casos brasileiros de ponta a ponta: história, pesquisa em fontes públicas, checagem pelo `check.py` e arquivos gerados pelo `render.py`. As empresas são genéricas. Os números de mercado são públicos, pesquisados em 19/12/2026 e reconferidos na página de origem em 25/12/2026. O que é dado interno, ou não tem fonte pública, aparece como "?" com a descrição do que falta.
+As empresas são inventadas. Os números de mercado são reais, com fonte, período, link e trecho. Onde faltou dado, a apresentação mostra "?".
 
-| Caso | Decisão | Público | Tema | Números com fonte | Calculados | "?" |
-|---|---|---|---|---|---|---|
-| [Farmácias: expandir para o interior?](01-farmacias-expansao/README.md) | Aprovar um piloto de expansão para cidades médias do interior, com gatilhos | Diretoria | `azul_noturno` | 55 | 11 | 4 |
-| [Fintech: onde investir para reter?](02-fintech-churn/README.md) | Aprovar um plano de retenção de 90 dias | Diretoria | `grafite` | 52 | 6 | 4 |
-| [Alimentos: canal direto sem brigar com o varejo?](03-alimentos-d2c/README.md) | Aprovar um piloto de canal direto com teto de investimento | Conselho | `verde_mata` | 42 | 7 | 5 |
+| A decisão | A resposta | A apresentação |
+| --- | --- | --- |
+| [Abrir farmácias em cidades médias?](01-farmacias-expansao/README.md) | Vale aprovar um piloto em poucas cidades médias. | [PDF](01-farmacias-expansao/apresentacao.pdf) |
+| [Onde investir para o cliente ficar?](02-fintech-churn/README.md) | Vale investir 90 dias em três pontos: portabilidade do salário, resposta a quem teve crédito negado e atendimento. | [PDF](02-fintech-churn/apresentacao.pdf) |
+| [Vender direto ao consumidor?](03-alimentos-d2c/README.md) | Vale testar a venda direta com limite de gasto, para aprender. | [PDF](03-alimentos-d2c/apresentacao.pdf) |
 
-Cada pasta tem o `storyline.json`, com a história e todas as fontes, e um README com todos os slides, os títulos, os limites dos dados e o prompt que reproduz o caso.
+Repare que nenhuma das três diz um "sim" direto. Os dados públicos mostram o mercado. O que decide costuma estar dentro da empresa, e a apresentação diz o que falta medir.
 
-Para gerar os decks e as planilhas na sua máquina:
+## Gerar os arquivos do PowerPoint
+
+O repositório guarda o PDF e o arquivo que gera a apresentação. Para ter o PowerPoint e a planilha de fontes, com [Python](https://www.python.org) instalado, rode na pasta principal:
 
 ```bash
 pip install python-pptx openpyxl
-python ../skills/contrate-um-consultor/scripts/check.py 01-farmacias-expansao/storyline.json
-python ../skills/contrate-um-consultor/scripts/render.py 01-farmacias-expansao/storyline.json
+python skills/contrate-um-consultor/scripts/check.py exemplos/02-fintech-churn/storyline.json
+python skills/contrate-um-consultor/scripts/render.py exemplos/02-fintech-churn/storyline.json
 ```
 
-Para criar o seu caso sem dados, comece pelo modo `fantasma`: a história primeiro, os números depois. Com material pronto, use o modo `criar`.
+[Voltar à página principal](../README.md)

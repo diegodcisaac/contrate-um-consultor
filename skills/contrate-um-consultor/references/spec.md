@@ -1,6 +1,6 @@
-# Spec do storyline.json
+# O arquivo storyline.json
 
-Um arquivo JSON descreve o deck inteiro. `check.py` valida; `render.py`
+Um arquivo JSON descreve a apresentação inteira. Os nomes dos campos não mudam. `check.py` valida; `render.py`
 gera o `.pptx` e o `-fontes.xlsx` com o mesmo nome-base do arquivo
 (`expansao.json` → `expansao.pptx` + `expansao-fontes.xlsx`).
 
@@ -9,106 +9,60 @@ gera o `.pptx` e o `-fontes.xlsx` com o mesmo nome-base do arquivo
 ```json
 {
   "meta": {
-    "titulo": "Expansão para cidades médias do interior",
-    "subtitulo": "Decisão de investimento para a diretoria",
-    "cliente": "Rede FarmaVida (fictícia)",
+    "titulo": "Abrir lojas em cidades médias?",
+    "subtitulo": "Decisão sobre um piloto de expansão",
+    "cliente": "Rede regional de farmácias",
     "data": "19/12/2026",
-    "autor": "Diego Isaac",
+    "autor": "Nome de quem apresenta",
     "tema": "azul_noturno",
     "modo": "criar",
     "audiencia": "diretoria",
-    "decisao": "aprovar ou vetar a expansão",
-    "capa_dado": {
-      "acesos": 675, "valor": "67,5%", "arranjo": "mare",
-      "legenda": "do aumento da população ficou nesta faixa de cidade. Cada quadrado: 0,1%.",
-      "fonte": "IBGE, Censos 2010 e 2022"
-    },
-    "titulo_lacunas": "Quatro números separam o piloto da expansão"
+    "decisao": "aprovar ou vetar a expansão"
   },
-  "pensamento_governante": "Devemos expandir...",
+  "pensamento_governante": "Vale aprovar um piloto...",
   "sumario_executivo": [
-    {"secao": "s1", "numero": {"valor": "67,5%", "rotulo": "do aumento da população"},
-     "texto": "Frase completa com o e-daí embutido"}
+    {"texto": "Frase completa, que já conclui", "secao": "s1"}
   ],
   "secoes": [
-    {"id": "s1", "titulo": "O interior cresce mais rápido que a capital",
-     "curto": "Mercado"}
+    {"id": "s1", "titulo": "O tamanho do crescimento"}
   ],
   "slides": [ ... ],
   "fontes": [ ... ],
   "numeros": [ ... ],
   "proximos_passos": [
-    {"acao": "Aprovar o piloto em 3 praças", "responsavel": "Diretoria",
+    {"acao": "Aprovar o piloto e o limite de gasto", "responsavel": "Diretoria",
      "prazo": "jan/2027"}
   ]
 }
 ```
 
 `modo`: `criar` · `compilar` · `profundo` · `fantasma` · `slide_unico`.
+Em `slide_unico`, só `meta` e `slides` são obrigatórios, e o arquivo sai sem
+capa, resumo nem lista de fontes. A fonte fica no rodapé e na planilha.
 `tema`: `azul_noturno` · `grafite` · `verde_mata`.
-
-**Capa.** `acesos` vai de 1 a 1.000 e precisa bater com `valor` quando ele é
-porcentagem. `arranjo` conta como a parte se espalha: `mare` (uma massa que
-avança), `espalhado` (poucos no meio de muitos), `miolo` (um bloco pequeno
-cercado do resto).
-
-**Opcionais de `meta`:** `fonte` (família tipográfica), `titulo_lacunas`,
-`divisores` (liga ou desliga; por padrão, a partir de 14 slides de conteúdo).
-
-**Páginas que o gerador monta sozinho:** capa, resposta com o sumário,
-lacunas (todo número `faltante`, com `quem` vai fechar), decisão pedida
-(o primeiro item de `proximos_passos`, em corpo de capa) e fontes.
+`meta.divisores` (opcional): `true` ou `false`. Sem ele, os divisores de seção
+aparecem só com 10 ou mais slides de conteúdo.
 
 ## Slides
 
-Campos comuns: `id`, `secao`, `tipo`, `titulo_acao`, `unidade` (linha sob o
-título: métrica, unidade e período), `fontes` e `leitura`.
+Campos comuns: `id`, `secao`, `tipo`, `titulo_acao`, `unidade` (linha sob
+o título), `fontes` (ids das fontes do rodapé), `lateral` opcional
+(`{"titulo": "...", "bullets": ["...", "..."]}`, que explica o que o gráfico quer dizer,
+sem repetir). Opcionais visuais: `eyebrow` (sobrescreve o nome da seção
+acima do título) e `subtitulo` (sobrescreve a linha de unidade).
 
-```json
-"leitura": [
-  {"grau": "fato", "texto": "A receita nominal cresceu **10,0%**"},
-  {"grau": "inferencia", "texto": "Metade do avanço é preço"},
-  {"grau": "aposta", "texto": "Preço deve pesar na escolha da loja"},
-  {"grau": "falta", "texto": "A fatia online da nossa categoria"}
-],
-"leitura_posicao": "abaixo"
-```
-
-Até três frases. `**texto**` vira negrito. Sem `leitura_posicao`, fica à
-direita. Frase com grau `falta` exige um número `faltante` no mesmo slide.
-
-O catálogo que liga a frase ao tipo está em `composicoes.md`. Os campos:
-
-| `tipo` | Campos do corpo |
+| `tipo` | Corpo |
 |---|---|
-| `ranking` | `dados: {categorias, series: [{nome, valores}], destaques, casas_decimais, prefixo, sufixo, referencia: {rotulo, valor}, chave: {de, ate, texto}}` |
-| `colunas` | `dados: {categorias, series: [{nome, valores, destaque}], destaques}` (até duas séries) |
-| `linha`, `inclinacao` | `dados: {categorias, series: [{nome, valores, destaque}], minimo, maximo}`. `inclinacao` tem dois momentos |
-| `cascata` | `dados: {categorias, valores, tipos: ["total", "passo", "total"]}` |
-| `halteres` | `dados: {nomes: ["antes", "depois"], linhas: [{rotulo, de, para}], destaques, cabecalho_variacao, sufixo}` |
-| `composicao` | `dados: {linhas: [{rotulo, partes: [{rotulo, valor, mostra, detalhe, destaque}]}], ligacao: "compara" ou "lupa", sufixo}` |
-| `intervalo` | `dados: {linhas: [{rotulo, valor}], margem, empate, destaques, minimo, maximo}` |
-| `pontos` | `dados: {linhas: [{rotulo, valor}], destaques, maximo, faltante: {rotulo, entre: [a, b]}}` |
-| `base` | `dados: {niveis: [{valor, rotulo, mostra}]}`, do total ao grupo |
-| `unidades` | `dados: {por, legenda, linhas: [{rotulo, valor, mostra, destaque}]}` |
-| `cem` | `dados: {legenda, partes: [{rotulo, valor, mostra, destaque, apoio}]}`, somando 100 |
-| `numero_grande` | `numero: {valor, rotulo, contexto, regua: {total, partes: [{rotulo, valor, destaque}], marca: {valor, rotulo}}}`, `tom: "escuro"` |
-| `contraste` | `lados: [{valor, rotulo, texto}, {valor, rotulo, texto}]` |
-| `equacao` | `termos: [{valor, rotulo}, {op, valor, rotulo}, {op: "=", valor, rotulo, resultado: true}]` |
-| `placar` | `itens: [{valor, rotulo, texto, faixa: [a, b], aberta, destaque}]` |
-| `frentes` | `cabecalhos`, `itens: [{evidencia: {valor, rotulo}, acao, texto, medida, destaque}]` |
-| `opcoes` | `criterios`, `opcoes: [{nome, veredito, celulas, escolhida}]` |
-| `gatilhos` | `etapas: [{quando, nome, texto, passa, para, destaque}]` |
-| `declaracao` | `apoio` (a frase é o próprio título) |
-| `tabela` | `tabela: {cabecalhos, linhas, larguras, destaque_linha}` |
-| `bullets` | `bullets: ["frase completa", "..."]` |
+| `grafico_barras` | `dados: {categorias: [...], series: [{nome, valores: [...], destaque: true}], casas_decimais: 1, maximo: 100}` |
+| `grafico_linha` | idem |
+| `numero_grande` | `numero: {valor: "R$ 48 mi", rotulo: "...", contexto: "...", delta: "+12% no ano"}` (`delta` opcional, vira pílula) |
+| `tabela` | `tabela: {cabecalhos: [...], linhas: [[...]], larguras: [3,1,1]}` |
+| `bullets` | `bullets: ["frase completa...", "..."]` |
 
-`ranking`, `colunas`, `linha` e `cascata` são gráficos nativos: clicou,
-editou o dado, o gráfico redesenha. As outras composições são formas do
-PowerPoint, editáveis uma a uma; se o número mudar, gere o deck de novo.
+Valor `null` numa série é dado que falta: o gráfico deixa o espaço vazio, e o
+slide precisa do registro "?" correspondente em `numeros`.
 
-Specs antigas continuam abrindo: `grafico_barras`, `grafico_linha` e
-`lateral` ainda funcionam.
+Cada gráfico compara respostas da mesma pergunta, na mesma unidade.
 
 ## Fontes
 
@@ -118,10 +72,17 @@ Specs antigas continuam abrindo: `grafico_barras`, `grafico_linha` e
   "nome": "IBGE, Pesquisa Mensal de Comércio",
   "periodo": "out/2026",
   "url": "https://...",
-  "trecho": "trecho literal de onde o valor saiu",
+  "trecho": "trecho copiado da página, com o valor dentro",
   "acesso": "19/12/2026"
 }
 ```
+
+`via` (opcional): quem publicou, quando você não leu no original. Com
+`"nome": "IQVIA"` e `"via": "Panorama Farmacêutico"`, o rodapé mostra "IQVIA,
+via Panorama Farmacêutico". Não escreva "via" dentro de `nome`.
+
+Pulou um pedaço do texto? Marque com "[...]". Dado lido em gráfico ou tabela:
+diga qual é o gráfico e os valores lidos.
 
 Material do usuário também é fonte: `nome` é o arquivo, `trecho` é a
 página/aba/célula, `url` pode ficar vazio.
@@ -133,11 +94,11 @@ Cada número que aparece em slide tem um registro:
 ```json
 {
   "id": "n1",
-  "slide": "s1-mercado",
-  "rotulo": "Crescimento do varejo farmacêutico no interior, 12 meses",
-  "valor": 11.4,
+  "slide": "composicao",
+  "rotulo": "Farmácias independentes, parte dos pontos de venda",
+  "valor": 51.6,
   "unidade": "%",
-  "fonte_id": "abrafarma-2026"
+  "fonte_id": "iqvia-panorama"
 }
 ```
 
@@ -148,28 +109,29 @@ Variantes:
   na planilha, apontando para as células dos números de entrada.
 - **Estimativa:** `"estimativa": true` + `premissas: ["...", "..."]`
   (obrigatório) e, quando possível, `formula`.
-- **Ilustrativo:** `"ilustrativo": true` — caso fictício ou exemplo; o
+- **Ilustrativo:** `"ilustrativo": true`, para caso inventado; o
   rodapé do slide avisa.
-- **Faltante ("?"):** `"valor": null`, `"faltante": true`, `rotulo` no
-  formato "? O dado: por que falta" e `quem` com responsável e prazo. Sai
-  sozinho na página de lacunas. No modo `fantasma` é o esperado.
+- **Faltante ("?"):** `"valor": null` + `"faltante": true` + `rotulo`
+  dizendo qual dado é necessário. No modo `fantasma` é o esperado; nos
+  outros, o rodapé do slide ganha o aviso "DADO NECESSÁRIO (?)".
 
-## O que o check.py cobra
+## O que o check.py confere
 
-- pensamento governante, sumário e slides presentes;
-- item do sumário aponta para seção existente; slide idem;
-- título de ação: até 25 palavras (falha acima; aviso acima de 21),
-  sem ponto final, não é rótulo;
-- série de gráfico com valores = categorias; gráfico com linha de unidade;
-- todo número: slide existente; fonte existente ou fórmula com entradas
-  existentes; estimativa com premissas; valor sem fonte/fórmula/marca é
-  falha (número inventado não entra);
-- fonte com nome, período e data de acesso quando há URL;
-- número citado no título tem registro no slide;
-- **todo valor desenhado (barra, ponto, área, quadrado) está no registro do
-  slide**; número em corpo grande fora do registro vira aviso;
-- capa: o número existe no registro e os quadrados batem com ele;
-- parte de um todo soma 100;
-- frase com grau `falta` tem número `faltante` no mesmo slide, com `quem`;
-- ritmo: três composições iguais seguidas, uma delas em mais de 30% do deck,
-  deck sem pico, cor em mais da metade das categorias.
+**Falha, precisa corrigir:**
+
+- falta resposta em uma frase, resumo ou slides;
+- item do resumo, slide, fonte ou entrada de conta aponta para algo que não
+  existe;
+- slide sem título, título que é só um rótulo ou com mais de 25 palavras;
+- gráfico com número de valores diferente do número de categorias;
+- número sem fonte, sem fórmula e sem marca; estimativa sem premissas.
+
+**Aviso, quase sempre é erro:**
+
+- título com mais de 21 palavras, curto demais ou com ponto final;
+- gráfico sem linha de unidade;
+- número no título sem registro no slide;
+- valor que não aparece no trecho da fonte;
+- fonte incompleta, sem data de acesso ou com "via" escrito dentro do nome.
+
+O script não sabe se o trecho quer dizer o que o slide diz. Essa leitura é sua.

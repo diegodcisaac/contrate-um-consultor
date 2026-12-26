@@ -1,83 +1,45 @@
-# Storyline: do pensamento governante aos títulos
+# Como montar a história
 
-A storyline é aprovada **antes** de qualquer trabalho de dados. É o
-momento mais barato de mudar a história — e é a ordem em que uma equipe
-de consultoria trabalha.
+A história é aprovada antes do trabalho com os dados. Os nomes entre parênteses são os campos do `storyline.json`.
 
-## Pensamento governante
+## A resposta em uma frase (`pensamento_governante`)
 
-Uma frase que responde à decisão. Não é o tema do deck ("expansão para o
-interior"), é a resposta ("devemos expandir para cidades médias do
-interior, começando por 12 praças onde a concorrência regional é fraca e
-o retorno paga em menos de três anos").
+Responde à decisão. "Expansão para cidades médias" é um tema. Uma resposta é: "vale aprovar um piloto em poucas cidades médias; a expansão inteira espera, porque ainda não sabemos o retorno por loja".
 
-Teste rápido: se a frase continua verdadeira trocando o nome da empresa
-pelo do concorrente, ela ainda é genérica demais. Pensamento governante
-bom carrega escolha, recorte e consequência.
+Respostas possíveis: sim, não, vale um teste, ainda não dá para decidir. As duas últimas precisam dizer o que falta saber e como descobrir.
 
-## Sumário executivo
+Teste: a frase serviria para qualquer concorrente? Então falta o que é próprio deste caso.
 
-3–5 itens numerados. Cada item:
+## O resumo (`sumario_executivo`)
 
-- é uma frase completa, com o "e daí?" embutido — não um tópico;
-- vira uma seção do deck, na mesma ordem;
-- lido em sequência com os outros, conta a história inteira sem precisar
-  dos slides.
+De três a cinco frases completas. Lidas em sequência, contam a história sem os slides. Uma ordem que costuma funcionar:
 
-Estrutura que costuma funcionar para decisão: **(1)** o que está
-acontecendo e por que importa agora; **(2)** onde está a oportunidade ou
-o problema, dimensionado; **(3)** o que recomendamos e o que isso entrega;
-**(4)** o que pode dar errado e como saberemos cedo; **(5)** próximos
-passos e o que precisamos decidir hoje. Nem todo deck precisa dos cinco —
-precisa dos que a decisão pede, sem buraco lógico.
+1. o que está acontecendo;
+2. onde está o problema ou a oportunidade, e de que tamanho;
+3. o que fazer e por quê;
+4. o que pode dar errado e como perceber cedo.
 
-## Títulos de ação
+Use só o que a decisão pede.
 
-Cada slide de conteúdo tem um título que é frase de julgamento:
+## Os títulos (`titulo_acao`)
 
-- completo: sujeito + verbo + consequência;
-- até 2 linhas, ideal até 21 palavras, sem ponto final;
-- implicação, não leitura do gráfico (ver `principios.md`, regra 2);
-- número citado no título aparece no corpo do slide (barra destacada,
-  número grande ou leitura);
-- formas variadas: uma cláusula só, dois-pontos, contraste ("X sobe,
-  enquanto Y cai" pede slide em dois painéis ou duas séries), pergunta
-  retórica só quando o slide responde na hora.
+- Frase com sujeito, verbo e conclusão, sem ponto final.
+- Até duas linhas. O ideal é até 21 palavras.
+- Número citado no título aparece no corpo.
+- Lidos em ordem, contam a história sem buraco.
 
-Conectores entre títulos vizinhos ajudam a história a fluir ("porém",
-"como resultado", "o problema é que"), mas nenhum molde pode dominar:
-se três títulos seguidos têm a mesma forma, reescreva dois.
+## Só a história, sem dados (`fantasma`)
 
-## Deck fantasma
+Entregue a resposta, o resumo, os títulos e o esqueleto de cada slide, com "?" e o nome do dado que provaria cada título. A pessoa combina a história com quem decide antes de gastar horas pesquisando. Se um título não tem como ser provado, isso aparece aqui.
 
-No modo `fantasma`, a storyline é o produto: pensamento governante,
-sumário, títulos e o esqueleto de cada exhibit com valores "?" e a nota
-do dado que prova cada título. Serve para alinhar a história com quem
-decide antes de gastar horas coletando dado — e para descobrir, ainda no
-papel, qual título não tem como ser provado.
+Sem dados, os títulos são hipóteses. Diga isso ao entregar.
 
-## Deck profundo
+## Decisão grande (`profundo`)
 
-Decisão grande pede trabalho de problema antes da storyline:
+1. **Defina o problema em uma frase:** o resultado esperado, a medida e o prazo. Diga quem decide e o que fica de fora.
+2. **Escreva uma primeira resposta,** antes de qualquer análise. É a hipótese que a apresentação vai testar.
+3. **Divida em três a cinco perguntas** que podem ser respondidas com dados. Escreva cada uma como hipótese: "a demanda nas cidades médias cresce mais que a média do país", e não "mercado". Cada uma vira uma parte.
+4. **Corte com critério.** O que não muda a decisão sai, com o motivo anotado no apêndice.
+5. **Reescreva pelos dados.** Hipótese derrubada não continua como título. A resposta e o resumo mudam junto.
 
-1. **Defina o problema** numa frase: resultado, mensurável, com prazo, no
-   nível mais alto que o decisor controla. Nomeie decisor, critério de
-   sucesso, prazo e o que está fora do escopo.
-2. **Resposta de um dia:** situação, complicação, resolução — três partes,
-   antes de qualquer análise. É a hipótese que o deck vai testar.
-3. **Árvore de questões:** 3–5 ramos, cada um uma hipótese testável (não
-   um rótulo: "a demanda do interior cresce acima da média" em vez de
-   "mercado"). Cada ramo vira uma seção e um item do sumário.
-4. **Pode com critério:** ramo grande mas impossível de mover sai da
-   análise e aparece no apêndice como "o que não perseguimos", com o
-   motivo. Cada folha que fica ganha código (1a, 2b...) e pelo menos um
-   slide de evidência.
-5. **O dado reescreve o título:** hipótese refutada ou revisada não
-   sobrevive como título. Pensamento governante e sumário são reescritos
-   a partir dos vereditos, não o contrário.
-
-Deck profundo brasileiro típico: 25–40 slides de corpo, apêndice com
-metodologia, premissas e o que ficou de fora. Para diretoria, o corpo
-raramente passa de 15 slides apresentados — o resto é backup para
-pergunta difícil. Combine no checkpoint 1 quanto é apresentação e quanto
-é backup.
+São 25 a 40 slides no total. Em reunião, apresente de 10 a 15 e deixe o resto para perguntas. Combine isso com a pessoa no começo. Esses tamanhos são uma referência de trabalho, e não uma regra.

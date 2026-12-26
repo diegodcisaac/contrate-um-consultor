@@ -1,1193 +1,511 @@
 {
   "meta": {
     "titulo": "Onde investir para o cliente ficar?",
-    "subtitulo": "Diagnóstico de cancelamento e plano de retenção para a diretoria",
-    "cliente": "Fintech de conta digital (empresa genérica; dados de mercado reais)",
+    "subtitulo": "Decisão sobre um plano de 90 dias",
+    "cliente": "Fintech de conta digital (empresa inventada, mercado real)",
     "data": "25/12/2026",
     "autor": "Diego Isaac",
     "tema": "grafite",
     "modo": "criar",
     "audiencia": "diretoria",
-    "decisao": "aprovar plano de retenção de 90 dias",
-    "capa_dado": {
-      "acesos": 86,
-      "arranjo": "espalhado",
-      "valor": "8,6%",
-      "legenda": "dos entrevistados usam uma única instituição financeira. Os outros dividem a relação. Cada quadrado é 0,1% das respostas.",
-      "fonte": "binds.co, 1.436 respostas, jul–ago/2026"
-    },
-    "titulo_lacunas": "Quatro números nossos dizem quanto vale reter"
+    "decisao": "aprovar ou não um plano de retenção de 90 dias"
   },
-  "pensamento_governante": "Antes de gastar mais em aquisição, devemos virar a conta principal de quem já é cliente",
+  "pensamento_governante": "Vale investir 90 dias em três pontos: portabilidade do salário, resposta a quem teve crédito negado e atendimento. Antes de gastar mais para atrair clientes, é preciso medir por que os atuais saem",
   "sumario_executivo": [
     {
-      "secao": "s1",
-      "numero": {
-        "valor": "87%",
-        "rotulo": "dos entrevistados têm mais de uma conta"
-      },
-      "texto": "O digital já abre mais contas do que a agência. A disputa passou a ser pela conta principal, e 28% pretendem trocar a deles em seis meses"
+      "texto": "O cliente novo quase sempre já tem outra conta, então abrir a conta é só o começo",
+      "secao": "s1"
     },
     {
-      "secao": "s2",
-      "numero": {
-        "valor": "3 motivos",
-        "rotulo": "empatados, perto de 20% cada"
-      },
-      "texto": "84,2% já deixaram alguma instituição e citam benefício, tarifa e atendimento quase na mesma medida. Falta de crédito vem em quarto, com 11,0%"
+      "texto": "Benefício, tarifa e atendimento empatam como motivo de saída, e o crédito negado também afasta",
+      "secao": "s2"
     },
     {
-      "secao": "s3",
-      "numero": {
-        "valor": "+ de 50%",
-        "rotulo": "dos pedidos de portabilidade recusados em 2025"
-      },
-      "texto": "O salário está entre as razões que mais fixam a conta principal, e é a que se ataca por processo. Em 2022, cadastro explicava 87% das recusas"
+      "texto": "O salário ajuda a definir a conta principal, mas pedir a portabilidade muitas vezes não basta",
+      "secao": "s3"
     },
     {
-      "secao": "s4",
-      "numero": {
-        "valor": "90 dias",
-        "rotulo": "com três frentes e uma régua para cada"
-      },
-      "texto": "Aprovar as três frentes e a medição. O retorno depende de quatro números internos que ainda faltam"
+      "texto": "Um plano curto testa os três pontos e mede o que a empresa ainda não sabe",
+      "secao": "s4"
     }
   ],
   "secoes": [
     {
       "id": "s1",
-      "titulo": "Conta sobra, falta ser a principal",
-      "curto": "Disputa"
+      "titulo": "O ponto de partida"
     },
     {
       "id": "s2",
-      "titulo": "Por que o cliente sai",
-      "curto": "Saída"
+      "titulo": "Por que o cliente sai"
     },
     {
       "id": "s3",
-      "titulo": "A âncora do salário e onde ela se perde",
-      "curto": "Permanência"
+      "titulo": "O que faz ele ficar"
     },
     {
       "id": "s4",
-      "titulo": "Plano de 90 dias com gatilhos",
-      "curto": "Decisão"
+      "titulo": "O que aprovar agora"
     }
   ],
   "slides": [
     {
-      "id": "aberturas",
-      "secao": "s1",
-      "tipo": "inclinacao",
-      "titulo_acao": "Abrir conta no digital virou o comum: em 2025, ele passou a agência",
-      "unidade": "**Abertura de contas por canal**, milhões por ano, amostra equalizada de 12 bancos (FEBRABAN/Deloitte)",
-      "fontes": [
-        "febraban-2026",
-        "bcb-pix"
-      ],
-      "dados": {
-        "categorias": [
-          "2024",
-          "2025"
-        ],
-        "series": [
-          {
-            "nome": "Canais digitais",
-            "valores": [
-              17.2,
-              19.4
-            ],
-            "destaque": true
-          },
-          {
-            "nome": "Canais físicos",
-            "valores": [
-              17.5,
-              16.3
-            ]
-          }
-        ],
-        "casas_decimais": 1
-      },
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "**São 596 milhões de contas ativas** no país, entre corrente e poupança, de pessoas e empresas: muito mais conta do que gente"
-        },
-        {
-          "grau": "fato",
-          "texto": "O Pix chega a 154 milhões de pessoas, 89% dos adultos"
-        },
-        {
-          "grau": "inferencia",
-          "texto": "Abrir rápido e pagar pelo celular viraram o mínimo. O que diferencia é o que acontece depois da abertura"
-        }
-      ]
-    },
-    {
-      "id": "multibanco",
+      "id": "contas",
       "secao": "s1",
       "tipo": "numero_grande",
-      "titulo_acao": "87% têm conta em mais de uma instituição: a disputa é por ser a principal",
-      "unidade": "**Relação com instituições financeiras**, % dos entrevistados, 2026 (Stefanini/Ecglobal, cerca de 1,5 mil pessoas)",
+      "titulo_acao": "A maioria dos clientes já tem mais de uma conta, então abrir a conta é só o começo",
+      "unidade": "Entrevistados com mais de uma conta bancária, pesquisa com cerca de 1,5 mil pessoas, 2026",
       "fontes": [
-        "stefanini-principalidade"
+        "stefanini",
+        "febraban"
       ],
-      "tom": "escuro",
       "numero": {
         "valor": "87%",
-        "rotulo": "dos entrevistados dividem a relação, com 4,77 instituições em média",
-        "contexto": "A pesquisa foi lida na imprensa, que não informa a margem de erro. Outro levantamento aponta na mesma direção (capa deste deck).",
-        "regua": {
-          "total": 100,
-          "partes": [
-            {
-              "rotulo": "Mais de uma conta, 87%",
-              "valor": 87,
-              "destaque": true
-            },
-            {
-              "rotulo": "Os demais, 13%",
-              "valor": 13
-            }
-          ]
-        }
+        "rotulo": "dos entrevistados têm mais de uma conta bancária",
+        "contexto": "A FEBRABAN registra 596 milhões de contas ativas em 2025, somando conta corrente, poupança e poupança social digital, de pessoas e de empresas."
       },
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "**28% pretendem trocar a instituição principal** nos próximos seis meses"
-        },
-        {
-          "grau": "inferencia",
-          "texto": "O cliente não precisa encerrar a conta para ir embora: basta levar o salário e o Pix"
-        },
-        {
-          "grau": "aposta",
-          "texto": "A métrica que importa é ser a conta principal. Conta aberta e parada não conta"
-        }
-      ]
-    },
-    {
-      "id": "quem-saiu",
-      "secao": "s2",
-      "tipo": "base",
-      "titulo_acao": "Oito em cada dez já deixaram alguma instituição: sair é comum",
-      "unidade": "**Quem respondeu à pergunta sobre saída**, pessoas, áreas proporcionais (binds.co, jul–ago/2026)",
-      "fontes": [
-        "binds-2026"
-      ],
-      "dados": {
-        "niveis": [
-          {
-            "valor": 1609,
-            "rotulo": "responderam à pesquisa"
-          },
-          {
-            "valor": 1320,
-            "rotulo": "responderam se já deixaram de usar uma instituição"
-          },
-          {
-            "valor": 1112,
-            "mostra": "84,2%",
-            "rotulo": "já deixaram pelo menos uma: 1.112 de 1.320 pessoas"
-          }
+      "lateral": {
+        "titulo": "O que isso muda",
+        "bullets": [
+          "Contar contas abertas diz pouco: importa saber quantas são usadas no dia a dia",
+          "28% dizem que pretendem trocar de instituição principal em seis meses. É intenção, e nem toda intenção vira troca"
         ]
-      },
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "Destas pessoas, **1.092 disseram o motivo principal**. São elas a base do próximo gráfico"
-        },
-        {
-          "grau": "inferencia",
-          "texto": "Com a troca tão comum, a pergunta útil é o que faz o cliente ficar. É o que as páginas seguintes respondem"
-        },
-        {
-          "grau": "fato",
-          "texto": "A pesquisa cobre qualquer instituição financeira, e a margem é maior nas perguntas com menos respostas"
-        }
-      ]
+      }
     },
     {
       "id": "motivos",
       "secao": "s2",
-      "tipo": "ranking",
-      "titulo_acao": "Três motivos empatam na saída: não existe uma causa única para consertar",
-      "unidade": "**Principal motivo para deixar de usar uma instituição**, resposta única, % de 1.092 pessoas que já saíram de uma (binds.co, 2026)",
+      "tipo": "grafico_barras",
+      "titulo_acao": "Benefício, tarifa e atendimento empatam: cortar só a tarifa responde a cerca de um quinto de quem saiu",
+      "unidade": "Motivo para deixar uma instituição, % de 1.092 pessoas que já saíram de alguma, jul-ago/2026",
       "fontes": [
-        "binds-2026"
+        "binds"
       ],
       "dados": {
         "categorias": [
-          "Benefícios melhores em outro",
-          "Tarifas altas",
-          "Atendimento ruim",
-          "Falta de crédito",
-          "Falta de confiança",
-          "Problemas no aplicativo",
-          "Outros",
-          "Fraude",
-          "Demora no atendimento"
-        ],
-        "series": [
-          {
-            "nome": "% de quem saiu",
-            "valores": [
-              20.9,
-              20.5,
-              20.1,
-              11.0,
-              8.4,
-              7.3,
-              5.9,
-              3.3,
-              2.6
-            ]
-          }
-        ],
-        "destaques": [
-          "Benefícios melhores em outro",
+          "Benefícios melhores em outro banco",
           "Tarifas altas",
           "Atendimento ruim"
         ],
-        "casas_decimais": 1,
-        "sufixo": "%",
-        "chave": {
-          "de": "Benefícios melhores em outro",
-          "ate": "Atendimento ruim",
-          "texto": "**61,5% somados**, com menos de 1 ponto entre eles"
-        }
+        "series": [
+          {
+            "nome": "% de quem já saiu",
+            "valores": [
+              20.9,
+              20.5,
+              20.1
+            ],
+            "destaque": true
+          }
+        ],
+        "casas_decimais": 1
       },
-      "leitura": [
-        {
-          "grau": "aposta",
-          "texto": "Começar por atendimento: muda sem mexer na receita. Tarifa e benefício entram depois do custo de aquisição medido"
-        },
-        {
-          "grau": "fato",
-          "texto": "A amostra é mais escolarizada (60,1% com ensino superior) e madura (59,2% com 45 anos ou mais) que o país. Vale como direção"
-        }
-      ]
+      "lateral": {
+        "titulo": "Leitura para a decisão",
+        "bullets": [
+          "A diferença entre os três é pequena demais para escolher um vencedor",
+          "A pesquisa ouviu clientes de vários bancos. Falta perguntar a quem saiu do nosso"
+        ]
+      }
     },
     {
       "id": "negativa",
       "secao": "s2",
-      "tipo": "contraste",
-      "titulo_acao": "Falta de crédito é o motivo de 11% das saídas; depois de uma negativa, 79% dizem romper ou esfriar",
-      "unidade": "**Duas pesquisas, duas perguntas**, 2026. Os números não se somam nem se comparam diretamente",
+      "tipo": "numero_grande",
+      "titulo_acao": "Crédito negado pode custar o cliente: 79% dizem que se afastam do banco",
+      "unidade": "Reação declarada a uma negativa de crédito, pesquisa com cerca de 1,5 mil pessoas, 2026",
       "fontes": [
-        "binds-2026",
-        "stefanini-principalidade",
-        "bcb-inadimplencia"
+        "stefanini",
+        "bcb-credito"
       ],
-      "lados": [
-        {
-          "valor": "11,0%",
-          "rotulo": "de quem já saiu aponta falta de crédito como motivo principal",
-          "texto": "binds.co, resposta única, 1.092 pessoas que deixaram uma instituição."
-        },
-        {
-          "valor": "79%",
-          "rotulo": "dizem romper ou enfraquecer a relação depois de uma negativa",
-          "texto": "Stefanini/Ecglobal, cerca de 1,5 mil consumidores. A pesquisa mede declaração. Com a inadimplência das famílias no crédito livre em 8,2% (out/2026, Banco Central), é provável que a negativa continue comum."
-        }
-      ]
+      "numero": {
+        "valor": "79%",
+        "rotulo": "dizem que rompem ou enfraquecem a relação com o banco depois de um crédito negado",
+        "contexto": "É o que as pessoas dizem que fazem, e não o que fizeram. A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, então aprovar mais crédito não é a saída simples."
+      },
+      "lateral": {
+        "titulo": "O que testar",
+        "bullets": [
+          "Explicar o motivo, oferecer um limite menor e dizer quando a pessoa pode pedir de novo",
+          "Comparar quem recebe essa resposta com quem recebe a atual, e ver quantos seguem usando a conta"
+        ]
+      }
     },
     {
-      "id": "principal",
+      "id": "salario",
       "secao": "s3",
-      "tipo": "intervalo",
-      "titulo_acao": "Quatro razões quase empatam na conta principal, e o salário é a que se ataca por processo",
-      "unidade": "**Razão para ter a conta principal**, % (Mobile Time/Opinion Box, set/2026, n=4.037, margem de 1,5 ponto)",
+      "tipo": "grafico_barras",
+      "titulo_acao": "O salário ajuda a definir a conta principal, mas empata com tempo de casa e confiança",
+      "unidade": "Razões para a escolha da conta principal, % de 4.037 donos de smartphone, set/2026",
       "fontes": [
-        "opinionbox-principalidade"
+        "opinionbox"
       ],
       "dados": {
-        "margem": 1.5,
-        "casas_decimais": 1,
-        "sufixo": "%",
-        "minimo": 15.5,
-        "maximo": 23,
-        "destaques": [
-          "Onde cai o salário"
-        ],
-        "empate": [
+        "categorias": [
           "Onde cai o salário",
-          "É a conta mais antiga",
+          "Conta mais antiga",
           "Confiança na instituição",
           "Facilidade de uso"
         ],
-        "linhas": [
+        "series": [
           {
-            "rotulo": "Onde cai o salário",
-            "valor": 20.5
-          },
-          {
-            "rotulo": "É a conta mais antiga",
-            "valor": 19.9
-          },
-          {
-            "rotulo": "Confiança na instituição",
-            "valor": 19.8
-          },
-          {
-            "rotulo": "Facilidade de uso",
-            "valor": 18.4
+            "nome": "% dos entrevistados",
+            "valores": [
+              20.5,
+              19.9,
+              19.8,
+              18.4
+            ],
+            "destaque": true
           }
-        ]
+        ],
+        "casas_decimais": 1
       },
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "**Na faixa clara, as quatro margens se cruzam:** ali a pesquisa não separa a primeira da última"
-        },
-        {
-          "grau": "inferencia",
-          "texto": "Antiguidade e confiança levam tempo, e uso depende de produto. Portabilidade de salário é um processo com etapas que se medem"
-        },
-        {
-          "grau": "fato",
-          "texto": "O Nubank é a conta principal de 16,1% dos entrevistados, o mais citado"
-        }
-      ]
+      "lateral": {
+        "titulo": "Leitura para a decisão",
+        "bullets": [
+          "Trazer o salário é um caminho, e não o único: as quatro razões ficam muito próximas",
+          "Confiança e facilidade de uso também contam, e dependem de atendimento e produto"
+        ]
+      }
     },
     {
       "id": "portabilidade",
       "secao": "s3",
-      "tipo": "placar",
-      "titulo_acao": "Mais da metade dos pedidos foi recusada em 2025; em 2022, 87% das recusas eram cadastro",
-      "unidade": "**Portabilidade de salário**, % (estudo da Zetta, via Finsiders)",
+      "tipo": "numero_grande",
+      "titulo_acao": "Pedir a portabilidade não garante o salário: a maioria continuou recebendo no banco de origem",
+      "unidade": "Clientes que pediram portabilidade de salário, estudo da Zetta com dados do Open Finance",
       "fontes": [
-        "zetta-portabilidade"
+        "zetta"
       ],
-      "leitura_posicao": "abaixo",
-      "itens": [
-        {
-          "valor": "87%",
-          "faixa": [
-            0,
-            87
-          ],
-          "destaque": true,
-          "rotulo": "das recusas de 2022 vieram de inconsistência cadastral",
-          "texto": "Dado da Núclea citado no estudo. Cadastro se confere antes do envio."
-        },
-        {
-          "valor": "+ de 50%",
-          "faixa": [
-            0,
-            50
-          ],
-          "aberta": true,
-          "rotulo": "dos pedidos foram recusados em 2025",
-          "texto": "De 2022 a 2024, mais de 10 milhões já tinham sido rejeitados."
-        },
-        {
-          "valor": "69 a 79%",
-          "faixa": [
-            69,
-            79
-          ],
-          "rotulo": "de quem pediu seguiu recebendo na origem",
-          "texto": "Só clientes de associadas da Zetta, via Open Finance."
-        }
-      ],
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "A Zetta representa empresas do setor e tem interesse no tema. O plano usa o estudo como direção"
-        },
-        {
-          "grau": "falta",
-          "texto": "Nossa taxa de portabilidade concluída, por etapa. Sem ela o ganho não tem tamanho"
-        }
-      ]
+      "numero": {
+        "valor": "69% a 79%",
+        "rotulo": "de quem pediu a portabilidade seguiu recebendo o salário na instituição de origem",
+        "contexto": "O mesmo estudo diz que mais da metade dos pedidos foi recusada em 2025."
+      },
+      "lateral": {
+        "titulo": "De onde vem o dado",
+        "bullets": [
+          "A Zetta representa empresas de tecnologia financeira e tem interesse no tema. Vale conferir com os nossos pedidos",
+          "Acompanhar cada pedido até o salário cair mostra em que etapa ele se perde"
+        ]
+      }
     },
     {
       "id": "reclamacoes",
       "secao": "s3",
-      "tipo": "pontos",
-      "titulo_acao": "O índice da pior do ranking é 8,6 vezes o da melhor, e ainda não sabemos onde estamos",
-      "unidade": "**Reclamações procedentes por milhão de clientes**, 4T25, seis das 15 instituições, aqui sem o nome (Banco Central via Finsiders)",
+      "tipo": "grafico_barras",
+      "titulo_acao": "O atendimento varia muito entre concorrentes: de 12,04 a 55,52 reclamações por milhão de clientes",
+      "unidade": "Reclamações procedentes por milhão de clientes, Banco Central, 4T25, cinco instituições",
       "fontes": [
         "bcb-reclamacoes"
       ],
-      "leitura_posicao": "abaixo",
       "dados": {
-        "casas_decimais": 1,
-        "maximo": 60,
-        "destaques": [
-          "Menor do ranking"
+        "categorias": [
+          "Nu Pagamentos",
+          "Inter",
+          "Bradesco",
+          "C6",
+          "PicPay"
         ],
-        "faltante": {
-          "rotulo": "Nosso índice: a medir",
-          "entre": [
-            6.43,
-            55.52
-          ]
-        },
-        "linhas": [
+        "series": [
           {
-            "rotulo": "Menor do\nranking",
-            "valor": 6.43
-          },
-          {
-            "rotulo": "B",
-            "valor": 12.04
-          },
-          {
-            "rotulo": "C",
-            "valor": 39.23
-          },
-          {
-            "rotulo": "D",
-            "valor": 43.89
-          },
-          {
-            "rotulo": "E",
-            "valor": 51.92
-          },
-          {
-            "rotulo": "Maior",
-            "valor": 55.52
-          }
-        ]
-      },
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "O Banco Central publica o ranking a cada trimestre, com o nome de cada instituição"
-        },
-        {
-          "grau": "aposta",
-          "texto": "Atendimento melhor segura cliente. O índice mede reclamação, e a ligação com cancelamento se testa na nossa base"
-        },
-        {
-          "grau": "falta",
-          "texto": "O nosso índice no mesmo formato. Ele é a linha de base do plano"
-        }
-      ]
-    },
-    {
-      "id": "valor",
-      "secao": "s4",
-      "tipo": "unidades",
-      "titulo_acao": "Cliente ativo vale a briga: no Nu, a receita mensal é 16 vezes o custo de servir",
-      "unidade": "**US$ por mês por cliente ativo**, operação global da Nu, 3T26 (release de resultados)",
-      "fontes": [
-        "nu-3t26",
-        "inter-4t25"
-      ],
-      "dados": {
-        "por": 0.1,
-        "legenda": "Cada quadrado é US$ 0,10",
-        "linhas": [
-          {
-            "rotulo": "Receita média por mês",
-            "valor": 17.7,
-            "mostra": "US$ 17,7",
+            "nome": "Reclamações por milhão",
+            "valores": [
+              12.04,
+              39.23,
+              43.89,
+              51.92,
+              55.52
+            ],
             "destaque": true
-          },
-          {
-            "rotulo": "Custo de servir",
-            "valor": 1.1,
-            "mostra": "US$ 1,1"
           }
-        ]
+        ],
+        "casas_decimais": 2
       },
-      "leitura_posicao": "abaixo",
-      "leitura": [
-        {
-          "grau": "fato",
-          "texto": "O release não detalha o que entra no custo de servir. A diferença **não é margem**"
-        },
-        {
-          "grau": "fato",
-          "texto": "No Inter, as safras maduras passam de R$ 133 de receita bruta por mês (4T25)"
-        },
-        {
-          "grau": "falta",
-          "texto": "Nossa taxa de cancelamento e nosso custo de aquisição. Sem os dois, reter contra repor não tem conta"
-        }
-      ]
+      "lateral": {
+        "titulo": "O que ele mostra, e o que não mostra",
+        "bullets": [
+          "A distância entre as cinco sugere que há espaço para melhorar",
+          "O índice não mede cancelamento. Quem reclama menos pode perder clientes por outros motivos"
+        ]
+      }
     },
     {
-      "id": "frentes",
+      "id": "plano",
       "secao": "s4",
-      "tipo": "frentes",
-      "titulo_acao": "Três frentes em 90 dias, cada uma com a medida que diz se funcionou",
-      "unidade": "**Plano de retenção**, da evidência à métrica",
-      "fontes": [
-        "zetta-portabilidade",
-        "stefanini-principalidade",
-        "binds-2026"
+      "tipo": "bullets",
+      "titulo_acao": "Noventa dias servem para testar os três pontos e ouvir quem saiu",
+      "unidade": "O que aprovar, o que medir e quando parar",
+      "fontes": [],
+      "bullets": [
+        "Portabilidade: acompanhar cada pedido até o salário cair e registrar onde ele se perde",
+        "Crédito negado: testar uma resposta com motivo, alternativa e data para pedir de novo",
+        "Atendimento: resolver primeiro os três assuntos que mais geram reclamação",
+        "Dado necessário (?): cancelamento por mês e motivo de saída dos nossos clientes",
+        "Dado necessário (?): parte dos nossos pedidos de portabilidade que termina com o salário na conta"
       ],
-      "cabecalhos": [
-        "A evidência",
-        "O que fazer",
-        "Como se mede"
-      ],
-      "itens": [
-        {
-          "evidencia": {
-            "valor": "87%",
-            "rotulo": "das recusas de portabilidade eram cadastro (2022)"
-          },
-          "acao": "Levar o salário até a conta",
-          "texto": "Conferir o cadastro antes do envio, avisar o cliente e refazer o pedido recusado.",
-          "medida": "Portabilidade concluída, toda semana, na mesa da diretoria"
-        },
-        {
-          "evidencia": {
-            "valor": "79%",
-            "rotulo": "dizem que a negativa abala a relação"
-          },
-          "acao": "Dar saída a quem ouviu não",
-          "texto": "Motivo claro, limite alternativo e data para pedir de novo.",
-          "medida": "Quem volta a transacionar em 90 dias, com e sem o novo fluxo"
-        },
-        {
-          "evidencia": {
-            "valor": "20,1%",
-            "rotulo": "de quem já saiu cita atendimento ruim"
-          },
-          "acao": "Resolver no primeiro contato",
-          "texto": "Atacar os assuntos que mais viram reclamação no Banco Central.",
-          "medida": "Nosso índice trimestral de reclamações procedentes"
-        }
-      ]
+      "lateral": {
+        "titulo": "A opção mais forte contra",
+        "bullets": [
+          "Melhorar os benefícios também aparece entre os motivos de saída, e pode pesar mais para o nosso cliente",
+          "As conversas com quem saiu, já no primeiro mês, mostram se o plano precisa mudar"
+        ]
+      }
     }
   ],
   "fontes": [
     {
-      "id": "febraban-2026",
-      "nome": "FEBRABAN/Deloitte, Pesquisa de Tecnologia Bancária 2026",
-      "periodo": "2025",
-      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Pesquisa%20Febraban%202026.pdf",
-      "trecho": "Página 31, Volumetria dos processos bancários, Contas: 596M de contas ativas (contas correntes, contas de poupança e contas poupanças social digital para PF e PJ); 54% das aberturas de contas correntes são realizadas via canais digitais; Abertura de contas (em milhões), canais digitais 17,2 (2024) e 19,4 (2025), canais físicos 17,5 e 16,3. Amostra equalizada: 12 bancos.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "bcb-pix",
-      "nome": "Banco Central do Brasil, balanço dos 6 anos do Pix (via Agência Gov)",
-      "periodo": "out/2026",
-      "url": "https://agenciagov.ebc.com.br/noticias/202611/pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia-financeira-em-todo-o-brasil",
-      "trecho": "Em outubro de 2026, o ecossistema registrava 154 milhões de usuários pessoas físicas – o equivalente a 89% da população adulta do país – e 14 milhões de pessoas jurídicas ativas.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "stefanini-principalidade",
-      "nome": "Grupo Stefanini/Ecglobal, pesquisa Principalidade Bancária (via Money Report)",
+      "id": "stefanini",
+      "nome": "Grupo Stefanini e Ecglobal, Principalidade Bancária",
       "periodo": "2026",
       "url": "https://www.moneyreport.com.br/dinheiro-2/em-busca-de-credito-consumidor-diversifica-contas-e-acirra-disputa-entre-bancos-e-fintechs/",
-      "trecho": "Segundo o levantamento, 87% dos entrevistados possuem mais de uma conta bancária... 28% afirmam que pretendem trocar de instituição principal nos próximos seis meses... 79% dos consumidores rompem ou enfraquecem o relacionamento com o banco após uma negativa de crédito. Média de 4,77 instituições por pessoa; cerca de 1,5 mil consumidores ouvidos.",
+      "trecho": "87% dos entrevistados possuem mais de uma conta bancária. [...] 28% afirmam que pretendem trocar de instituição principal nos próximos seis meses. [...] 79% dos consumidores rompem ou enfraquecem o relacionamento com o banco após uma negativa de crédito.",
+      "acesso": "25/12/2026",
+      "via": "Money Report"
+    },
+    {
+      "id": "febraban",
+      "nome": "FEBRABAN e Deloitte, Pesquisa de Tecnologia Bancária 2026, vol. 1",
+      "periodo": "2025",
+      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Pesquisa%20Febraban%202026.pdf",
+      "trecho": "596M de contas ativas. [...] Contas ativas considera contas correntes, contas de poupança e contas poupanças social digital para PF e PJ.",
       "acesso": "25/12/2026"
     },
     {
-      "id": "binds-2026",
-      "nome": "binds.co, O Novo Comportamento Financeiro do Brasileiro 2026 (n=1.609)",
-      "periodo": "jul–ago/2026",
+      "id": "binds",
+      "nome": "binds.co, O Novo Comportamento Financeiro do Brasileiro",
+      "periodo": "jul-ago/2026",
       "url": "https://binds.co/conteudos/o-novo-comportamento-financeiro/",
-      "trecho": "Apenas 8,6% dos entrevistados usam uma única instituição financeira, e 84,2% já deixaram de usar pelo menos uma. Entre eles, benefícios melhores em outro banco (20,9%), tarifas altas (20,5%) e atendimento ruim (20,1%) aparecem em empate técnico. Pergunta de resposta única, base de 1.092 pessoas; falta de crédito 11,0%, falta de confiança 8,4%. Perfil: 60,1% com ensino superior ou pós, 59,2% com 45 anos ou mais. Bases informadas: 1.609 respondentes na pesquisa; número de instituições, 1.436; já deixou de usar uma instituição, 1.320 (1.112 responderam sim); motivo principal, 1.092.",
+      "trecho": "benefícios melhores em outro banco (20,9%), tarifas altas (20,5%) e atendimento ruim (20,1%) aparecem em empate técnico [...] base de 1.092 respondentes que já deixaram uma instituição.",
       "acesso": "25/12/2026"
     },
     {
-      "id": "bcb-inadimplencia",
-      "nome": "Banco Central, Estatísticas Monetárias e de Crédito (via ZMoney)",
+      "id": "bcb-credito",
+      "nome": "Banco Central, Estatísticas Monetárias e de Crédito",
       "periodo": "out/2026",
       "url": "https://zmoney.com.br/blog/inadimplencia-familias-recorde-rotativo-outubro-2026/",
-      "trecho": "A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, o maior nível da série histórica, iniciada em março de 2011, segundo a nota de estatísticas monetárias e de crédito divulgada pelo Banco Central.",
-      "acesso": "25/12/2026"
+      "trecho": "A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, o maior nível da série histórica",
+      "acesso": "25/12/2026",
+      "via": "ZMoney"
     },
     {
-      "id": "opinionbox-principalidade",
-      "nome": "Mobile Time/Opinion Box, Super Panorama (via Let's Money; n=4.037)",
+      "id": "opinionbox",
+      "nome": "Mobile Time e Opinion Box",
       "periodo": "set/2026",
       "url": "https://www.letsmoney.com.br/fintech/nubank-lidera-conta-principal-pesquisa/",
-      "trecho": "Quatro razões dividem o topo quase em empate. A primeira é ser a conta onde cai o salário, citada por 20,5%. Depois vêm o fato de a conta ser a mais antiga da pessoa (19,9%), a confiança na instituição (19,8%) e a facilidade de uso (18,4%). Nubank é a conta principal de 16,1%. Base de 4.037 brasileiros com smartphone, setembro de 2026, margem de erro de 1,5 ponto.",
-      "acesso": "25/12/2026"
+      "trecho": "A primeira é ser a conta onde cai o salário, citada por 20,5%. Depois vêm o fato de a conta ser a mais antiga da pessoa (19,9%), a confiança na instituição (19,8%) e a facilidade de uso (18,4%). [...] A amostra soma 4.037 entrevistados donos de smartphone, ouvidos em setembro de 2026",
+      "acesso": "25/12/2026",
+      "via": "Let's Money"
     },
     {
-      "id": "zetta-portabilidade",
-      "nome": "Zetta, estudo de portabilidade salarial (via Finsiders Brasil)",
-      "periodo": "2022 a 2025",
+      "id": "zetta",
+      "nome": "Zetta, estudo de portabilidade salarial",
+      "periodo": "2025",
       "url": "https://finsidersbrasil.com.br/economia-open/open-finance-entra-no-radar-para-reduzir-recusas-na-portabilidade-salarial/",
-      "trecho": "Mais da metade dos pedidos de portabilidade salarial foi recusada em 2025... Entre 2022 e 2024, mais de 10 milhões de solicitações também foram rejeitadas... Dados da Núclea de 2022 citados no documento mostram que 87% das recusas ocorreram por inconsistências cadastrais... Entre os clientes que solicitaram a portabilidade, de 69% a 79% continuaram recebendo na instituição de origem.",
-      "acesso": "25/12/2026"
+      "trecho": "Mais da metade dos pedidos de portabilidade salarial foi recusada em 2025 [...] Entre os clientes que solicitaram a portabilidade, de 69% a 79% continuaram recebendo o salário na instituição de origem.",
+      "acesso": "25/12/2026",
+      "via": "Finsiders Brasil"
     },
     {
       "id": "bcb-reclamacoes",
-      "nome": "Banco Central, Ranking de Reclamações (via Finsiders Brasil)",
+      "nome": "Banco Central, Ranking de Reclamações",
       "periodo": "4T25",
       "url": "https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/",
-      "trecho": "O PicPay soma 3.718 reclamações procedentes na extrapolação estatística do BC... índice de 55,52 reclamações a cada milhão de clientes... Na sequência, aparece o C6, com índice de 51,92. Tabela: Nu Pagamentos 12,04; Inter 39,23; Bradesco 43,89. Menor índice entre as 15 instituições: CloudWalk, 6,43.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "nu-3t26",
-      "nome": "Nu Holdings, release oficial de resultados",
-      "periodo": "3T26",
-      "url": "https://filemanager-cdn.mziq.com/published/59a081d2-0d63-4bb5-b786-4c07ae26bc74/a9e74bbf-2187-4c98-a99b-e4819109576e",
-      "trecho": "O Nu adicionou 3,7 milhões de clientes no trimestre, alcançando 143 milhões globalmente: quase 120 milhões no Brasil... Receita Média Mensal por Cliente Ativo (em US$) 17.7... Custo de Servir Médio Mensal por Cliente Ativo (em US$) -1.1.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "inter-4t25",
-      "nome": "Inter&Co, Release de Resultados 4T25",
-      "periodo": "4T25",
-      "url": "https://api.mziq.com/mzfilemanager/v2/d/b4dc0b14-a83a-40a9-9545-d9e4f18ed7af/346264e3-6f9e-2860-2cc3-e073a15767bd?origin=2",
-      "trecho": "Atingimos um total de 25 milhões de usuários ativos ao final do ano e a taxa de ativação avançou para 58%... As safras maduras superaram R$133 em ARPAC bruto.",
-      "acesso": "25/12/2026"
+      "trecho": "Tabela, índice por milhão de clientes: PicPay 55,52; Banco C6 51,92; Bradesco 43,89; Inter 39,23; Nu Pagamentos 12,04",
+      "acesso": "25/12/2026",
+      "via": "Finsiders Brasil"
     }
   ],
   "numeros": [
     {
       "id": "n1",
-      "slide": "aberturas",
-      "rotulo": "Contas ativas no Brasil, 2025: corrente, poupança e poupança social digital, pessoas e empresas",
-      "valor": 596,
-      "unidade": "milhões de contas",
-      "fonte_id": "febraban-2026"
-    },
-    {
-      "id": "n2",
-      "slide": "aberturas",
-      "rotulo": "Abertura de contas em canais digitais, 2024 (12 bancos)",
-      "valor": 17.2,
-      "unidade": "milhões",
-      "fonte_id": "febraban-2026"
-    },
-    {
-      "id": "n3",
-      "slide": "aberturas",
-      "rotulo": "Abertura de contas em canais digitais, 2025 (12 bancos)",
-      "valor": 19.4,
-      "unidade": "milhões",
-      "fonte_id": "febraban-2026"
-    },
-    {
-      "id": "n4",
-      "slide": "aberturas",
-      "rotulo": "Abertura de contas em canais físicos, 2024 (12 bancos)",
-      "valor": 17.5,
-      "unidade": "milhões",
-      "fonte_id": "febraban-2026"
-    },
-    {
-      "id": "n5",
-      "slide": "aberturas",
-      "rotulo": "Abertura de contas em canais físicos, 2025 (12 bancos)",
-      "valor": 16.3,
-      "unidade": "milhões",
-      "fonte_id": "febraban-2026"
-    },
-    {
-      "id": "n6",
-      "slide": "aberturas",
-      "rotulo": "Usuários pessoas físicas do Pix, out/2026",
-      "valor": 154,
-      "unidade": "milhões",
-      "fonte_id": "bcb-pix"
-    },
-    {
-      "id": "n7",
-      "slide": "aberturas",
-      "rotulo": "Usuários do Pix na população adulta, out/2026",
-      "valor": 89,
-      "unidade": "%",
-      "fonte_id": "bcb-pix"
-    },
-    {
-      "id": "n8",
-      "slide": "multibanco",
+      "slide": "contas",
       "rotulo": "Entrevistados com mais de uma conta",
       "valor": 87,
       "unidade": "%",
-      "fonte_id": "stefanini-principalidade"
+      "fonte_id": "stefanini"
     },
     {
-      "id": "n9",
-      "slide": "multibanco",
-      "rotulo": "Pretendem trocar a instituição principal em 6 meses",
+      "id": "n2",
+      "slide": "contas",
+      "rotulo": "Pretendem trocar de instituição principal em seis meses",
       "valor": 28,
       "unidade": "%",
-      "fonte_id": "stefanini-principalidade"
+      "fonte_id": "stefanini"
     },
     {
-      "id": "n10",
-      "slide": "multibanco",
-      "rotulo": "Média de instituições por entrevistado",
-      "valor": 4.77,
-      "unidade": "instituições",
-      "fonte_id": "stefanini-principalidade"
+      "id": "n3",
+      "slide": "contas",
+      "rotulo": "Contas ativas, pessoas e empresas",
+      "valor": 596,
+      "unidade": "milhões",
+      "fonte_id": "febraban"
     },
     {
-      "id": "n11",
-      "slide": "multibanco",
-      "rotulo": "Usam uma única instituição financeira",
-      "valor": 8.6,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n12",
-      "slide": "multibanco",
-      "rotulo": "Demais entrevistados",
-      "valor": 13,
-      "unidade": "%",
-      "formula": "100-{n8}",
-      "entradas": [
-        "n8"
-      ]
-    },
-    {
-      "id": "n13",
-      "slide": "quem-saiu",
-      "rotulo": "Respondentes da pesquisa",
-      "valor": 1609,
-      "unidade": "pessoas",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n14",
-      "slide": "quem-saiu",
-      "rotulo": "Responderam se já deixaram de usar uma instituição",
-      "valor": 1320,
-      "unidade": "pessoas",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n15",
-      "slide": "quem-saiu",
-      "rotulo": "Já deixaram de usar pelo menos uma",
-      "valor": 1112,
-      "unidade": "pessoas",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n16",
-      "slide": "quem-saiu",
-      "rotulo": "Parcela que já deixou pelo menos uma instituição",
-      "valor": 84.2,
-      "unidade": "%",
-      "formula": "{n15}/{n14}*100",
-      "entradas": [
-        "n15",
-        "n14"
-      ]
-    },
-    {
-      "id": "n17",
-      "slide": "quem-saiu",
-      "rotulo": "Disseram o motivo principal da saída",
-      "valor": 1092,
-      "unidade": "pessoas",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n18",
+      "id": "n4",
       "slide": "motivos",
-      "rotulo": "Saíram por benefícios melhores em outro banco",
+      "rotulo": "Saíram por benefícios melhores",
       "valor": 20.9,
       "unidade": "%",
-      "fonte_id": "binds-2026"
+      "fonte_id": "binds"
     },
     {
-      "id": "n19",
+      "id": "n5",
       "slide": "motivos",
       "rotulo": "Saíram por tarifas altas",
       "valor": 20.5,
       "unidade": "%",
-      "fonte_id": "binds-2026"
+      "fonte_id": "binds"
+    },
+    {
+      "id": "n6",
+      "slide": "motivos",
+      "rotulo": "Saíram por atendimento ruim",
+      "valor": 20.1,
+      "unidade": "%",
+      "fonte_id": "binds"
+    },
+    {
+      "id": "n7",
+      "slide": "negativa",
+      "rotulo": "Rompem ou enfraquecem a relação após crédito negado",
+      "valor": 79,
+      "unidade": "%",
+      "fonte_id": "stefanini"
+    },
+    {
+      "id": "n8",
+      "slide": "negativa",
+      "rotulo": "Inadimplência das famílias no crédito livre",
+      "valor": 8.2,
+      "unidade": "%",
+      "fonte_id": "bcb-credito"
+    },
+    {
+      "id": "n9",
+      "slide": "salario",
+      "rotulo": "Conta onde cai o salário",
+      "valor": 20.5,
+      "unidade": "%",
+      "fonte_id": "opinionbox"
+    },
+    {
+      "id": "n10",
+      "slide": "salario",
+      "rotulo": "Conta mais antiga",
+      "valor": 19.9,
+      "unidade": "%",
+      "fonte_id": "opinionbox"
+    },
+    {
+      "id": "n11",
+      "slide": "salario",
+      "rotulo": "Confiança na instituição",
+      "valor": 19.8,
+      "unidade": "%",
+      "fonte_id": "opinionbox"
+    },
+    {
+      "id": "n12",
+      "slide": "salario",
+      "rotulo": "Facilidade de uso",
+      "valor": 18.4,
+      "unidade": "%",
+      "fonte_id": "opinionbox"
+    },
+    {
+      "id": "n13",
+      "slide": "portabilidade",
+      "rotulo": "Seguiram recebendo na origem, menor valor",
+      "valor": 69,
+      "unidade": "%",
+      "fonte_id": "zetta"
+    },
+    {
+      "id": "n14",
+      "slide": "portabilidade",
+      "rotulo": "Seguiram recebendo na origem, maior valor",
+      "valor": 79,
+      "unidade": "%",
+      "fonte_id": "zetta"
+    },
+    {
+      "id": "n15",
+      "slide": "reclamacoes",
+      "rotulo": "Nu Pagamentos",
+      "valor": 12.04,
+      "unidade": "por milhão",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n16",
+      "slide": "reclamacoes",
+      "rotulo": "Inter",
+      "valor": 39.23,
+      "unidade": "por milhão",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n17",
+      "slide": "reclamacoes",
+      "rotulo": "Bradesco",
+      "valor": 43.89,
+      "unidade": "por milhão",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n18",
+      "slide": "reclamacoes",
+      "rotulo": "C6",
+      "valor": 51.92,
+      "unidade": "por milhão",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n19",
+      "slide": "reclamacoes",
+      "rotulo": "PicPay",
+      "valor": 55.52,
+      "unidade": "por milhão",
+      "fonte_id": "bcb-reclamacoes"
     },
     {
       "id": "n20",
-      "slide": "motivos",
-      "rotulo": "Saíram por atendimento ruim",
-      "valor": 20.1,
+      "slide": "plano",
+      "rotulo": "Cancelamento por mês e motivo de saída dos nossos clientes (dado interno)",
+      "valor": null,
       "unidade": "%",
-      "fonte_id": "binds-2026"
+      "faltante": true
     },
     {
       "id": "n21",
-      "slide": "motivos",
-      "rotulo": "Saíram por falta de crédito",
-      "valor": 11.0,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n22",
-      "slide": "motivos",
-      "rotulo": "Saíram por falta de confiança",
-      "valor": 8.4,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n23",
-      "slide": "motivos",
-      "rotulo": "Entrevistados com ensino superior ou pós",
-      "valor": 60.1,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n24",
-      "slide": "motivos",
-      "rotulo": "Entrevistados com 45 anos ou mais",
-      "valor": 59.2,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n25",
-      "slide": "motivos",
-      "rotulo": "Saíram por problemas no aplicativo",
-      "valor": 7.3,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n26",
-      "slide": "motivos",
-      "rotulo": "Saíram por outros motivos",
-      "valor": 5.9,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n27",
-      "slide": "motivos",
-      "rotulo": "Saíram por fraude",
-      "valor": 3.3,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n28",
-      "slide": "motivos",
-      "rotulo": "Saíram por demora no atendimento",
-      "valor": 2.6,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n29",
-      "slide": "motivos",
-      "rotulo": "Soma dos três motivos mais citados",
-      "valor": 61.5,
-      "unidade": "%",
-      "formula": "{n18}+{n19}+{n20}",
-      "entradas": [
-        "n18",
-        "n19",
-        "n20"
-      ]
-    },
-    {
-      "id": "n30",
-      "slide": "negativa",
-      "rotulo": "Saíram por falta de crédito",
-      "valor": 11.0,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
-    },
-    {
-      "id": "n31",
-      "slide": "negativa",
-      "rotulo": "Dizem romper ou enfraquecer a relação após negativa de crédito",
-      "valor": 79,
-      "unidade": "%",
-      "fonte_id": "stefanini-principalidade"
-    },
-    {
-      "id": "n32",
-      "slide": "negativa",
-      "rotulo": "Inadimplência das famílias no crédito livre, out/2026",
-      "valor": 8.2,
-      "unidade": "%",
-      "fonte_id": "bcb-inadimplencia"
-    },
-    {
-      "id": "n33",
-      "slide": "principal",
-      "rotulo": "Conta principal é onde cai o salário",
-      "valor": 20.5,
-      "unidade": "%",
-      "fonte_id": "opinionbox-principalidade"
-    },
-    {
-      "id": "n34",
-      "slide": "principal",
-      "rotulo": "Conta principal por ser a mais antiga",
-      "valor": 19.9,
-      "unidade": "%",
-      "fonte_id": "opinionbox-principalidade"
-    },
-    {
-      "id": "n35",
-      "slide": "principal",
-      "rotulo": "Conta principal por confiança na instituição",
-      "valor": 19.8,
-      "unidade": "%",
-      "fonte_id": "opinionbox-principalidade"
-    },
-    {
-      "id": "n36",
-      "slide": "principal",
-      "rotulo": "Conta principal por facilidade de uso",
-      "valor": 18.4,
-      "unidade": "%",
-      "fonte_id": "opinionbox-principalidade"
-    },
-    {
-      "id": "n37",
-      "slide": "principal",
-      "rotulo": "Entrevistados que têm o Nubank como conta principal",
-      "valor": 16.1,
-      "unidade": "%",
-      "fonte_id": "opinionbox-principalidade"
-    },
-    {
-      "id": "n38",
-      "slide": "principal",
-      "rotulo": "Margem de erro da pesquisa",
-      "valor": 1.5,
-      "unidade": "pontos percentuais",
-      "fonte_id": "opinionbox-principalidade"
-    },
-    {
-      "id": "n39",
-      "slide": "portabilidade",
-      "rotulo": "Pedidos de portabilidade salarial rejeitados, 2022 a 2024 (mais de)",
-      "valor": 10,
-      "unidade": "milhões",
-      "fonte_id": "zetta-portabilidade"
-    },
-    {
-      "id": "n40",
-      "slide": "portabilidade",
-      "rotulo": "Recusas por inconsistência cadastral, 2022 (Núclea)",
-      "valor": 87,
-      "unidade": "%",
-      "fonte_id": "zetta-portabilidade"
-    },
-    {
-      "id": "n41",
-      "slide": "portabilidade",
-      "rotulo": "Clientes que pediram portabilidade e seguiram recebendo na origem, mínimo da faixa",
-      "valor": 69,
-      "unidade": "%",
-      "fonte_id": "zetta-portabilidade"
-    },
-    {
-      "id": "n42",
-      "slide": "portabilidade",
-      "rotulo": "Clientes que pediram portabilidade e seguiram recebendo na origem, máximo da faixa",
-      "valor": 79,
-      "unidade": "%",
-      "fonte_id": "zetta-portabilidade"
-    },
-    {
-      "id": "n43",
-      "slide": "portabilidade",
-      "rotulo": "? Nossa portabilidade concluída, por etapa: sem ela, o ganho da primeira frente não tem tamanho",
+      "slide": "plano",
+      "rotulo": "Pedidos de portabilidade que terminam com o salário na conta (dado interno)",
       "valor": null,
       "unidade": "%",
-      "faltante": true,
-      "quem": "Dados, em jan/2027"
-    },
-    {
-      "id": "n44",
-      "slide": "portabilidade",
-      "rotulo": "Pedidos de portabilidade salarial recusados, 2025 (mais de)",
-      "valor": 50,
-      "unidade": "%",
-      "fonte_id": "zetta-portabilidade"
-    },
-    {
-      "id": "n45",
-      "slide": "reclamacoes",
-      "rotulo": "Reclamações por milhão, instituição B",
-      "valor": 12.04,
-      "unidade": "por milhão de clientes",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n46",
-      "slide": "reclamacoes",
-      "rotulo": "Reclamações por milhão, instituição C",
-      "valor": 39.23,
-      "unidade": "por milhão de clientes",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n47",
-      "slide": "reclamacoes",
-      "rotulo": "Reclamações por milhão, instituição D",
-      "valor": 43.89,
-      "unidade": "por milhão de clientes",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n48",
-      "slide": "reclamacoes",
-      "rotulo": "Reclamações por milhão, instituição E",
-      "valor": 51.92,
-      "unidade": "por milhão de clientes",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n49",
-      "slide": "reclamacoes",
-      "rotulo": "Reclamações por milhão, maior do ranking",
-      "valor": 55.52,
-      "unidade": "por milhão de clientes",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n50",
-      "slide": "reclamacoes",
-      "rotulo": "Reclamações por milhão, menor do ranking",
-      "valor": 6.43,
-      "unidade": "por milhão de clientes",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n51",
-      "slide": "reclamacoes",
-      "rotulo": "Maior índice do ranking dividido pelo menor",
-      "valor": 8.6,
-      "unidade": "vezes",
-      "formula": "{n49}/{n50}",
-      "entradas": [
-        "n49",
-        "n50"
-      ]
-    },
-    {
-      "id": "n52",
-      "slide": "reclamacoes",
-      "rotulo": "? Nosso índice de reclamações procedentes, no formato do Banco Central: é a linha de base da frente de atendimento",
-      "valor": null,
-      "unidade": "por milhão",
-      "faltante": true,
-      "quem": "Atendimento, em jan/2027"
-    },
-    {
-      "id": "n53",
-      "slide": "reclamacoes",
-      "rotulo": "Maior índice do gráfico dividido pelo menor",
-      "valor": 4.6,
-      "unidade": "vezes",
-      "formula": "{n49}/{n45}",
-      "entradas": [
-        "n49",
-        "n45"
-      ]
-    },
-    {
-      "id": "n54",
-      "slide": "valor",
-      "rotulo": "Receita média mensal por cliente ativo, Nu, operação global, 3T26",
-      "valor": 17.7,
-      "unidade": "US$/mês",
-      "fonte_id": "nu-3t26"
-    },
-    {
-      "id": "n55",
-      "slide": "valor",
-      "rotulo": "Custo mensal de servir por cliente ativo, Nu, operação global, 3T26",
-      "valor": 1.1,
-      "unidade": "US$/mês",
-      "fonte_id": "nu-3t26"
-    },
-    {
-      "id": "n56",
-      "slide": "valor",
-      "rotulo": "Receita por cliente ativo dividida pelo custo de servir",
-      "valor": 16.1,
-      "unidade": "vezes",
-      "formula": "{n54}/{n55}",
-      "entradas": [
-        "n54",
-        "n55"
-      ]
-    },
-    {
-      "id": "n57",
-      "slide": "valor",
-      "rotulo": "Receita bruta mensal por cliente ativo das safras maduras, Inter, 4T25 (acima de)",
-      "valor": 133,
-      "unidade": "R$/mês",
-      "fonte_id": "inter-4t25"
-    },
-    {
-      "id": "n58",
-      "slide": "valor",
-      "rotulo": "? Nossa taxa interna de cancelamento mensal: sem série pública brasileira comparável",
-      "valor": null,
-      "unidade": "%",
-      "faltante": true,
-      "quem": "Dados, em jan/2027"
-    },
-    {
-      "id": "n59",
-      "slide": "valor",
-      "rotulo": "? Nosso custo de aquisição por cliente: dado interno",
-      "valor": null,
-      "unidade": "R$/cliente",
-      "faltante": true,
-      "quem": "Marketing, em jan/2027"
-    },
-    {
-      "id": "n60",
-      "slide": "frentes",
-      "rotulo": "Recusas por inconsistência cadastral, 2022 (Núclea)",
-      "valor": 87,
-      "unidade": "%",
-      "fonte_id": "zetta-portabilidade"
-    },
-    {
-      "id": "n61",
-      "slide": "frentes",
-      "rotulo": "Dizem romper ou enfraquecer a relação após negativa de crédito",
-      "valor": 79,
-      "unidade": "%",
-      "fonte_id": "stefanini-principalidade"
-    },
-    {
-      "id": "n62",
-      "slide": "frentes",
-      "rotulo": "Saíram por atendimento ruim",
-      "valor": 20.1,
-      "unidade": "%",
-      "fonte_id": "binds-2026"
+      "faltante": true
     }
   ],
   "proximos_passos": [
     {
-      "acao": "Aprovar as três frentes de retenção e a medição de 90 dias",
+      "acao": "Aprovar o plano de 90 dias",
       "responsavel": "Diretoria",
-      "prazo": "dez/2026"
-    },
-    {
-      "acao": "Medir portabilidade concluída, cancelamento mensal e custo de aquisição (?)",
-      "responsavel": "Dados",
       "prazo": "jan/2027"
     },
     {
-      "acao": "Acompanhar cada pedido de portabilidade até o salário cair",
+      "acao": "Conversar com quem saiu e medir o cancelamento por motivo",
+      "responsavel": "Dados e atendimento",
+      "prazo": "jan/2027"
+    },
+    {
+      "acao": "Colocar os três testes no ar",
       "responsavel": "Produto",
-      "prazo": "jan/2027"
+      "prazo": "fev/2027"
     },
     {
-      "acao": "Revisar conta principal, reclamações e retorno de quem teve crédito negado",
+      "acao": "Decidir o que ampliar, mudar ou parar",
       "responsavel": "Diretoria",
-      "prazo": "mar/2027"
+      "prazo": "abr/2027"
     }
   ]
 }
