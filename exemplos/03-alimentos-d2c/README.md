@@ -2,7 +2,7 @@
 
 Uma apresentação para o conselho de uma indústria de alimentos. A empresa é inventada. Os números de mercado são reais.
 
-**[Abrir a apresentação](apresentacao.pdf)** (10 slides, em PDF)
+**[Abrir a apresentação](apresentacao.pdf)** (13 slides, em PDF)
 
 ## O pedido
 
@@ -22,6 +22,7 @@ Vender direto parece óbvio, até lembrar que o varejo leva cerca de 72% das ven
 4. Mais lares compram itens de mercado pela internet: 29,6%, contra 19,6% cerca de dois anos antes
 5. Assinatura de produto físico ainda é minoria, então um clube entra como teste
 6. Um teste com limite de gasto mostra se a conta fecha sem comprar briga com o varejo
+7. A opção mais forte contra: vender por marketplaces e aplicativos de mercado pode exigir menos investimento e menos operação
 
 ## O que ficou de fora, e por quê
 

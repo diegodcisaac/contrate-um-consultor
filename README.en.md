@@ -12,7 +12,7 @@
 2. **It shows the story first.** The answer in one sentence and the title of each slide. You change what you want.
 3. **After your yes, it finds the data and builds the files.** It also looks for the weak point in its own recommendation.
 
-You get an editable PowerPoint deck and a spreadsheet with the period, link and excerpt behind each number. When there is no source, the slide shows "?" and names the missing data. Check the main numbers before you present.
+You get an editable PowerPoint deck, where the color fills the screen in proportion to the data, and a spreadsheet with the period, link and excerpt behind each number. When there is no source, the slide shows "?" and names the missing data. Check the main numbers before you present.
 
 See a [full deck](exemplos/02-fintech-churn/apresentacao.pdf) or the [three examples](exemplos/README.md) (in Portuguese, with invented companies and real market data).
 

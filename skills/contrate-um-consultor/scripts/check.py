@@ -11,6 +11,9 @@ import re
 import sys
 from pathlib import Path
 
+TIPOS = {"grafico_barras": "dados", "grafico_linha": "dados",
+         "numero_grande": "numero", "tabela": "tabela", "bullets": "bullets",
+         "declaracao": "titulo_acao"}
 ROTULOS_PROIBIDOS = [
     "análise", "visão geral", "contexto", "mercado", "resultados",
     "overview", "update", "status", "introdução", "conclusão",
@@ -54,8 +57,22 @@ def main():
     for campo in obrigatorios:
         if not spec.get(campo):
             falha(f"campo obrigatório ausente ou vazio: {campo}")
+    if not um_slide and not spec.get("meta", {}).get("titulo"):
+        falha("meta sem titulo")
+    if um_slide and len(spec.get("slides", [])) > 1:
+        falha("modo slide_unico com mais de um slide")
+    for sl in spec.get("slides", []):
+        tipo = sl.get("tipo")
+        if tipo not in TIPOS:
+            falha(f"slide {sl.get('id')}: tipo desconhecido: {tipo}")
+        elif not sl.get(TIPOS[tipo]):
+            falha(f"slide {sl.get('id')}: {tipo} sem '{TIPOS[tipo]}'")
     if falhas:
         return relatar(falhas, avisos)
+
+    if len(spec.get("proximos_passos", [])) > 5:
+        aviso("mais de cinco próximos passos: do sexto em diante, só nas "
+              "notas")
 
     secoes = {s["id"] for s in spec.get("secoes", [])}
     fontes = {f["id"]: f for f in spec.get("fontes", [])}
@@ -110,9 +127,44 @@ def main():
                           "com valores ≠ categorias")
             if not sl.get("unidade"):
                 aviso(f"slide {sl['id']}: gráfico sem linha de unidade")
-        for fid in sl.get("fontes", []):
+        for fid in sl.get("fontes", []) + sl.get("fontes_notas", []):
             if fid not in fontes:
                 falha(f"slide {sl['id']}: fonte inexistente {fid}")
+
+    # tudo que é desenhado tem registro: a forma do slide vem do dado
+    for sl in slides:
+        registrados = [n["valor"] for n in numeros
+                       if n.get("slide") == sl["id"]
+                       and isinstance(n.get("valor"), (int, float))]
+        desenhados = [v for serie in sl.get("dados", {}).get("series", [])
+                      for v in serie.get("valores", []) if v is not None]
+        if sl.get("numero", {}).get("parte") is not None:
+            desenhados.append(sl["numero"]["parte"])
+        else:
+            desenhados += [float(p.replace(".", "").replace(",", "."))
+                           for p in re.findall(r"(\d+(?:[.,]\d+)?)\s*%", str(
+                               sl.get("numero", {}).get("valor", "")))]
+        for v in desenhados:
+            if not any(abs(abs(v) - abs(r)) < 1e-9 for r in registrados):
+                falha(f"slide {sl['id']}: desenha {v} sem número registrado")
+        if sl["tipo"] == "grafico_barras" and sl["dados"].get("partes"):
+            valores = [v for v in sl["dados"]["series"][0]["valores"]]
+            if None in valores or min(valores) < 0:
+                falha(f"slide {sl['id']}: 'partes' pede todos os valores, "
+                      "sem falta e sem negativo")
+            elif (sl["dados"].get("sufixo") == "%"
+                  and abs(sum(valores) - 100) > 1):
+                falha(f"slide {sl['id']}: as partes somam {sum(valores):.1f}%"
+                      ", e não 100%")
+            elif min(valores) < 0.12 * sum(valores):
+                falha(f"slide {sl['id']}: há parte com menos de 12% do todo, "
+                      "e o nome não cabe. Junte em 'Outros' ou use colunas")
+        maximo = sl.get("dados", {}).get("maximo")
+        if maximo and any(v > maximo for v in desenhados):
+            falha(f"slide {sl['id']}: 'maximo' menor que um dos valores")
+        if sl["tipo"] == "bullets" and sl.get("lateral"):
+            aviso(f"slide {sl['id']}: a lateral vai para as notas. Se ela "
+                  "traz a dúvida mais forte, use um slide 'declaracao'")
 
     # números: todo número tem fonte, fórmula ou marca explícita
     modo = spec["meta"].get("modo", "criar")

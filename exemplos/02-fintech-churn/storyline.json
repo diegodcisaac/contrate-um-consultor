@@ -5,7 +5,7 @@
     "cliente": "Fintech de conta digital (empresa inventada, mercado real)",
     "data": "25/12/2026",
     "autor": "Diego Isaac",
-    "tema": "grafite",
+    "tema": "coral",
     "modo": "criar",
     "audiencia": "diretoria",
     "decisao": "aprovar ou não um plano de retenção de 90 dias"
@@ -55,8 +55,7 @@
       "titulo_acao": "A maioria dos clientes já tem mais de uma conta, então abrir a conta é só o começo",
       "unidade": "Entrevistados com mais de uma conta bancária, pesquisa com cerca de 1,5 mil pessoas, 2026",
       "fontes": [
-        "stefanini",
-        "febraban"
+        "stefanini"
       ],
       "numero": {
         "valor": "87%",
@@ -69,7 +68,10 @@
           "Contar contas abertas diz pouco: importa saber quantas são usadas no dia a dia",
           "28% dizem que pretendem trocar de instituição principal em seis meses. É intenção, e nem toda intenção vira troca"
         ]
-      }
+      },
+      "fontes_notas": [
+        "febraban"
+      ]
     },
     {
       "id": "motivos",
@@ -97,7 +99,8 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "Leitura para a decisão",
@@ -114,8 +117,7 @@
       "titulo_acao": "Crédito negado pode custar o cliente: 79% dizem que se afastam do banco",
       "unidade": "Reação declarada a uma negativa de crédito, pesquisa com cerca de 1,5 mil pessoas, 2026",
       "fontes": [
-        "stefanini",
-        "bcb-credito"
+        "stefanini"
       ],
       "numero": {
         "valor": "79%",
@@ -128,7 +130,11 @@
           "Explicar o motivo, oferecer um limite menor e dizer quando a pessoa pode pedir de novo",
           "Comparar quem recebe essa resposta com quem recebe a atual, e ver quantos seguem usando a conta"
         ]
-      }
+      },
+      "ressalva": "É o que as pessoas dizem que fazem, e não o que fizeram",
+      "fontes_notas": [
+        "bcb-credito"
+      ]
     },
     {
       "id": "salario",
@@ -158,7 +164,8 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "Leitura para a decisão",
@@ -188,7 +195,8 @@
           "A Zetta representa empresas de tecnologia financeira e tem interesse no tema. Vale conferir com os nossos pedidos",
           "Acompanhar cada pedido até o salário cair mostra em que etapa ele se perde"
         ]
-      }
+      },
+      "ressalva": "Mais da metade dos pedidos foi recusada em 2025, diz a Zetta, que representa empresas de tecnologia financeira"
     },
     {
       "id": "reclamacoes",
@@ -228,7 +236,8 @@
           "A distância entre as cinco sugere que há espaço para melhorar",
           "O índice não mede cancelamento. Quem reclama menos pode perder clientes por outros motivos"
         ]
-      }
+      },
+      "ressalva": "Cinco instituições escolhidas entre as 15 da lista. A menor de todas tem 6,43"
     },
     {
       "id": "plano",
@@ -240,17 +249,17 @@
       "bullets": [
         "Portabilidade: acompanhar cada pedido até o salário cair e registrar onde ele se perde",
         "Crédito negado: testar uma resposta com motivo, alternativa e data para pedir de novo",
-        "Atendimento: resolver primeiro os três assuntos que mais geram reclamação",
-        "Dado necessário (?): cancelamento por mês e motivo de saída dos nossos clientes",
-        "Dado necessário (?): parte dos nossos pedidos de portabilidade que termina com o salário na conta"
-      ],
-      "lateral": {
-        "titulo": "A opção mais forte contra",
-        "bullets": [
-          "Melhorar os benefícios também aparece entre os motivos de saída, e pode pesar mais para o nosso cliente",
-          "As conversas com quem saiu, já no primeiro mês, mostram se o plano precisa mudar"
-        ]
-      }
+        "Atendimento: resolver primeiro os três assuntos que mais geram reclamação"
+      ]
+    },
+    {
+      "id": "contra",
+      "secao": "s4",
+      "tipo": "declaracao",
+      "chamada": "A opção mais forte contra",
+      "titulo_acao": "Melhorar os benefícios também aparece entre os motivos de saída, e pode pesar mais para o nosso cliente",
+      "apoio": "As conversas com quem saiu, já no primeiro mês, mostram se o plano precisa mudar",
+      "fontes": []
     }
   ],
   "fontes": [
@@ -311,7 +320,7 @@
       "nome": "Banco Central, Ranking de Reclamações",
       "periodo": "4T25",
       "url": "https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/",
-      "trecho": "Tabela, índice por milhão de clientes: PicPay 55,52; Banco C6 51,92; Bradesco 43,89; Inter 39,23; Nu Pagamentos 12,04",
+      "trecho": "Tabela, índice por milhão de clientes: PicPay 55,52; Banco C6 51,92; Bradesco 43,89; Inter 39,23; Nu Pagamentos 12,04; CloudWalk 6,43, a menor das 15",
       "acesso": "25/12/2026",
       "via": "Finsiders Brasil"
     }
@@ -466,6 +475,14 @@
       "slide": "reclamacoes",
       "rotulo": "PicPay",
       "valor": 55.52,
+      "unidade": "por milhão",
+      "fonte_id": "bcb-reclamacoes"
+    },
+    {
+      "id": "n22",
+      "slide": "reclamacoes",
+      "rotulo": "Menor índice da lista de 15 instituições (CloudWalk)",
+      "valor": 6.43,
       "unidade": "por milhão",
       "fonte_id": "bcb-reclamacoes"
     },

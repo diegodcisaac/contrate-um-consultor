@@ -2,7 +2,7 @@
 
 Uma apresentação para a diretoria de uma rede regional de farmácias. A empresa é inventada. Os números de mercado são reais.
 
-**[Abrir a apresentação](apresentacao.pdf)** (10 slides, em PDF)
+**[Abrir a apresentação](apresentacao.pdf)** (13 slides, em PDF)
 
 ## O pedido
 
@@ -22,6 +22,7 @@ O setor cresce, e isso parece um sim. Mas cerca de metade do crescimento é pre�
 4. Metade das farmácias do país é independente, e falta saber como é em cada praça
 5. As grandes redes avançam: 49,2% do mercado, contra 47,0% um ano antes
 6. Um piloto com limite de gasto responde o que falta para decidir a expansão
+7. A opção mais forte contra: comprar farmácias independentes que já existem pode ser mais rápido do que abrir do zero
 
 ## O que ficou de fora, e por quê
 

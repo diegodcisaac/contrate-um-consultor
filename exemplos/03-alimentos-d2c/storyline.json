@@ -5,7 +5,7 @@
     "cliente": "Indústria de alimentos (empresa inventada, mercado real)",
     "data": "25/12/2026",
     "autor": "Diego Isaac",
-    "tema": "verde_mata",
+    "tema": "sol",
     "modo": "criar",
     "audiencia": "conselho",
     "decisao": "aprovar ou não um teste de venda direta"
@@ -64,7 +64,10 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "partes": true,
+        "prefixo": "R$ ",
+        "sufixo": " bi"
       },
       "lateral": {
         "titulo": "O que isso muda",
@@ -86,7 +89,8 @@
       "numero": {
         "valor": "26,0%",
         "rotulo": "do varejo alimentar está nas cinco maiores redes",
-        "contexto": "São R$ 298,2 bilhões de um total de R$ 1,145 trilhão, segundo o ranking da ABRAS."
+        "contexto": "São R$ 298,2 bilhões de um total de R$ 1,145 trilhão, segundo o ranking da ABRAS.",
+        "parte_rotulo": "do varejo alimentar está nas cinco maiores redes"
       },
       "lateral": {
         "titulo": "Antes de lançar",
@@ -120,7 +124,12 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "comparacao": [
+          0
+        ],
+        "sufixo": "%",
+        "maximo": 100
       },
       "lateral": {
         "titulo": "Leitura para a decisão",
@@ -128,7 +137,8 @@
           "O canal cresce de uma base muito pequena, então o teste serve para aprender, e não para bater meta de vendas",
           "O dado inclui a venda online dos supermercados. Ele não mostra quanto a indústria vende direto"
         ]
-      }
+      },
+      "ressalva": "Inclui a venda online dos supermercados"
     },
     {
       "id": "lares",
@@ -154,7 +164,11 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "comparacao": [
+          0
+        ],
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "Cuidado com a comparação",
@@ -162,7 +176,8 @@
           "Consumo massivo inclui higiene, limpeza e outros itens. O crescimento não é só de alimento",
           "As vendas online desse grupo somaram R$ 26 bilhões, alta de 25% em um ano"
         ]
-      }
+      },
+      "ressalva": "Inclui higiene, limpeza e outros itens, e não só alimento"
     },
     {
       "id": "assinatura",
@@ -188,7 +203,11 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 0
+        "casas_decimais": 0,
+        "comparacao": [
+          0
+        ],
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "Leitura para a decisão",
@@ -196,7 +215,8 @@
           "Vender uma cesta avulsa primeiro mostra se há interesse antes de pedir compromisso mensal",
           "A pesquisa foi feita com uma empresa de pagamentos recorrentes, que tem interesse no tema"
         ]
-      }
+      },
+      "ressalva": "Pesquisa feita com uma empresa de pagamentos recorrentes. As duas respostas não somam 100%"
     },
     {
       "id": "teste",
@@ -208,17 +228,17 @@
       "bullets": [
         "Começar em uma região, com poucos produtos que o consumidor repõe todo mês",
         "Manter o preço próximo ao do varejo e avisar os principais clientes antes do lançamento",
-        "Seguir se houver recompra e margem positiva por pedido; parar se o limite acabar antes",
-        "Dado necessário (?): custo de entrega por pedido na região escolhida",
-        "Dado necessário (?): tamanho da venda direta de alimentos no Brasil"
-      ],
-      "lateral": {
-        "titulo": "A opção mais forte contra",
-        "bullets": [
-          "Vender por marketplaces e aplicativos de mercado exige menos investimento e menos operação",
-          "O teste deve comparar os dois caminhos com o mesmo limite de gasto"
-        ]
-      }
+        "Seguir se houver recompra e margem positiva por pedido; parar se o limite acabar antes"
+      ]
+    },
+    {
+      "id": "contra",
+      "secao": "s3",
+      "tipo": "declaracao",
+      "chamada": "A opção mais forte contra",
+      "titulo_acao": "Vender por marketplaces e aplicativos de mercado pode exigir menos investimento e menos operação",
+      "apoio": "O teste deve comparar os dois caminhos com o mesmo limite de gasto",
+      "fontes": []
     }
   ],
   "fontes": [

@@ -10,7 +10,9 @@ Resposta primeiro, um assunto por slide, título que conclui e divisão do probl
 
 ## Visual
 
-A composição dos slides foi estudada em apresentações públicas reunidas no [Deck.Gallery](https://deck.gallery). A lista está em [estilo.md](skills/contrate-um-consultor/references/estilo.md). Nenhum layout, texto ou marca foi copiado.
+A composição dos slides foi estudada em apresentações públicas reunidas no [Deck.Gallery](https://www.deck.gallery). A lista, com o que cada uma ensinou, está em [composicoes.md](skills/contrate-um-consultor/references/composicoes.md). Nenhum layout, texto ou marca foi copiado.
+
+O desenho também seguiu orientações de duas skills de design: [Taste Skill](https://github.com/Leonxlnx/taste-skill), de Leonxlnx (MIT), e [Impeccable](https://github.com/pbakaus/impeccable), de Paul Bakaus (Apache 2.0). Elas serviram de orientação. Nenhum texto ou código delas está aqui.
 
 ## Dados dos exemplos
 

@@ -5,7 +5,7 @@
     "cliente": "Rede regional de farmácias (empresa inventada, mercado real)",
     "data": "25/12/2026",
     "autor": "Diego Isaac",
-    "tema": "azul_noturno",
+    "tema": "limao",
     "modo": "criar",
     "audiencia": "diretoria",
     "decisao": "aprovar ou não um piloto em cidades médias"
@@ -55,8 +55,7 @@
       "titulo_acao": "O setor vende mais, mas cerca de metade do crescimento vem de preço",
       "unidade": "Artigos farmacêuticos, médicos e de perfumaria, variação em 12 meses até out/2026, %",
       "fontes": [
-        "ibge-pmc",
-        "febrafar-iqvia"
+        "ibge-pmc"
       ],
       "dados": {
         "categorias": [
@@ -73,7 +72,11 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "comparacao": [
+          1
+        ],
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "O que isso muda",
@@ -81,7 +84,10 @@
           "Uma meta de vendas que só acompanha a alta de preço esconde loja parada: o plano precisa olhar volume também",
           "Em outra medida, a IQVIA calcula R$ 247,75 bilhões em 12 meses até jan/2026, alta de 10,66% em valor"
         ]
-      }
+      },
+      "fontes_notas": [
+        "febrafar-iqvia"
+      ]
     },
     {
       "id": "cidades-medias",
@@ -103,7 +109,8 @@
           "Nem toda cidade média fica no interior: o grupo inclui municípios de regiões metropolitanas",
           "Mais gente morando não prova falta de farmácia: é preciso contar as lojas de cada praça"
         ]
-      }
+      },
+      "ressalva": "Mais gente não prova falta de farmácia: é preciso contar as lojas de cada praça"
     },
     {
       "id": "idade",
@@ -112,13 +119,14 @@
       "titulo_acao": "A população com 60 anos ou mais cresceu 56,0% em 12 anos, o que tende a puxar remédio de uso contínuo",
       "unidade": "Pessoas com 60 anos ou mais, Censo 2022 comparado ao de 2010",
       "fontes": [
-        "ibge-idosos",
-        "ibge-pof"
+        "ibge-idosos"
       ],
       "numero": {
         "valor": "32,1 mi",
         "rotulo": "de pessoas com 60 anos ou mais em 2022, ou 15,8% da população",
-        "contexto": "O número é do país. Antes de escolher as praças, vale repetir a conta para cada cidade."
+        "contexto": "O número é do país. Antes de escolher as praças, vale repetir a conta para cada cidade.",
+        "parte": 15.8,
+        "parte_rotulo": "de pessoas com 60 anos ou mais: 15,8% da população"
       },
       "lateral": {
         "titulo": "O que é inferência",
@@ -126,7 +134,11 @@
           "O Censo mostra a idade, e não a compra de remédio. A ligação com uso contínuo é nossa leitura",
           "A saúde passou de 8,0% para 9,6% da despesa das famílias desde 2017-2018, o que aponta na mesma direção"
         ]
-      }
+      },
+      "ressalva": "O Censo mede a idade. A ligação com remédio é leitura nossa",
+      "fontes_notas": [
+        "ibge-pof"
+      ]
     },
     {
       "id": "composicao",
@@ -154,7 +166,9 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "partes": true,
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "Leitura para a decisão",
@@ -188,7 +202,11 @@
             "destaque": true
           }
         ],
-        "casas_decimais": 1
+        "casas_decimais": 1,
+        "comparacao": [
+          0
+        ],
+        "sufixo": "%"
       },
       "lateral": {
         "titulo": "A régua, com cuidado",
@@ -208,17 +226,17 @@
       "bullets": [
         "Escolher poucas praças depois de contar farmácias, moradores e idosos em cada uma",
         "Aprovar um teto de gasto para o piloto, definido pelo financeiro antes da abertura",
-        "Seguir se as vendas em volume e a margem alcançarem o plano da loja; parar se o teto acabar antes",
-        "Dado necessário (?): investimento, margem e tempo de retorno de uma loja da rede",
-        "Dado necessário (?): quanto cada cliente gasta por compra nas cidades médias"
-      ],
-      "lateral": {
-        "titulo": "A opção mais forte contra",
-        "bullets": [
-          "Comprar farmácias independentes que já existem pode ser mais rápido do que abrir do zero",
-          "Por isso o piloto deve comparar as duas rotas antes de qualquer expansão"
-        ]
-      }
+        "Seguir se as vendas em volume e a margem alcançarem o plano da loja; parar se o teto acabar antes"
+      ]
+    },
+    {
+      "id": "contra",
+      "secao": "s4",
+      "tipo": "declaracao",
+      "chamada": "A opção mais forte contra",
+      "titulo_acao": "Comprar farmácias independentes que já existem pode ser mais rápido do que abrir do zero",
+      "apoio": "Por isso o piloto deve comparar as duas rotas antes de qualquer expansão",
+      "fontes": []
     }
   ],
   "fontes": [
@@ -387,7 +405,8 @@
       "rotulo": "Saúde na despesa das famílias, 2017-2018",
       "valor": 8.0,
       "unidade": "%",
-      "fonte_id": "ibge-pof"
+      "fonte_id": "ibge-pof",
+      "periodo": "2017-2018"
     },
     {
       "id": "n14",
@@ -427,7 +446,8 @@
       "rotulo": "Participação das grandes redes, set/2025",
       "valor": 47,
       "unidade": "%",
-      "fonte_id": "abrafarma"
+      "fonte_id": "abrafarma",
+      "periodo": "set/2025"
     },
     {
       "id": "n19",

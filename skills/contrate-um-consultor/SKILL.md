@@ -4,7 +4,7 @@ description: Ajuda a pessoa a transformar uma decisão, uma pesquisa ou um mater
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Contrate um consultor
@@ -35,6 +35,7 @@ A entrega são dois arquivos:
 | `references/storyline.md` | Ao montar a história |
 | `references/fontes-brasil.md` | Ao buscar dados |
 | `references/estilo.md` | Ao escrever títulos, números e escolher o visual |
+| `references/composicoes.md` | Ao escolher o desenho de cada slide |
 | `references/spec.md` | Ao escrever o `storyline.json` |
 
 ## Que tipo de apresentação
@@ -61,7 +62,7 @@ Você precisa saber três coisas. Pergunte só as que faltam:
 2. **Quem decide, e o que essa pessoa costuma questionar?**
 3. **Que material já existe?** Arquivos, planilha, texto, ou nada ainda.
 
-Para o visual, use `azul_noturno` e avise que dá para trocar. Se ela disser que vai enviar material, espere.
+Para o visual, use `coral` e avise que dá para trocar. Se a sala for muito formal, ofereça `papel`. Se ela disser que vai enviar material, espere.
 
 Se o pedido for um tema ("faz uma apresentação sobre o mercado de café"), ajude a achar a decisão que está por trás antes de seguir.
 
@@ -78,7 +79,8 @@ Se o pedido for um tema ("faz uma apresentação sobre o mercado de café"), aju
 | Mudança ao longo do tempo | `grafico_linha` |
 | Um número que carrega o argumento | `numero_grande` |
 | Várias opções comparadas em vários critérios | `tabela` |
-| Argumento sem número, plano ou condição | `bullets` |
+| Plano, passo ou condição | `bullets` |
+| Uma frase que merece ficar sozinha, como a opção mais forte contra | `declaracao` |
 
 ### 3. Mostrar a história e esperar o sim
 
@@ -93,7 +95,7 @@ Exceções: em `slide_unico`, mostre só o título. Se a pessoa disser "pode faz
 Comece pelo material da pessoa. Use a busca para o que faltar.
 
 - **Abra a página.** Copie o trecho de onde o número saiu, com "[...]" quando pular um pedaço. Resultado de busca e memória não valem como fonte.
-- **Prefira quem produziu o dado.** Se só conseguir abrir a notícia que cita o dado, registre quem produziu em `nome` e quem publicou em `via`. O rodapé mostra os dois.
+- **Prefira quem produziu o dado.** Se só conseguir abrir a notícia que cita o dado, registre quem produziu em `nome` e quem publicou em `via`. O slide mostra os dois.
 - **Diga quando a fonte tem interesse no assunto**, como associação do setor ou empresa que vende a solução.
 - **Confira o que o número mede:** quem foi ouvido, quantas pessoas, período, lugar e unidade. Percentual de quem saiu não é percentual de todos os clientes.
 - **Não junte medidas diferentes** no mesmo gráfico ou na mesma conclusão. Alimento não é "itens de supermercado", e dado do Brasil não descreve uma cidade.
@@ -136,9 +138,11 @@ Se faltarem as bibliotecas: `pip install python-pptx openpyxl`. Se o ambiente n�
 
 Ao escrever os slides:
 
-- A lateral explica o que o gráfico quer dizer para a decisão. Não repete os números dele.
+- Na tela ficam a conclusão, o número e a fonte. Se faltar uma frase para ninguém entender errado, ela vai em `ressalva`, e aparece.
+- A lateral explica o que o gráfico quer dizer para a decisão. Ela vai para as notas do slide, para quem apresenta.
+- A última frase do resumo é a recomendação. Ela ganha a cor.
 - Se só há duas coisas a dizer, escreva duas. Espaço vazio é melhor que enchimento.
-- O último slide traz próximos passos com ação, responsável e prazo.
+- Os próximos passos fecham a história, com ação, responsável e prazo. O primeiro é o que você pede que aprovem.
 - Divisores de seção só aparecem com 10 ou mais slides de conteúdo.
 
 ### 8. Conferir

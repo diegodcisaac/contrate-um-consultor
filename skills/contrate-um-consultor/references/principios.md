@@ -34,7 +34,7 @@ Varie a forma das frases. Se três títulos seguidos terminam em ", então...", 
 
 ## 3. Um slide, um assunto
 
-Tudo no slide prova o mesmo título. Um segundo assunto vira outro slide. Um número que precisa de explicação leva a explicação na lateral ou ganha um slide próprio.
+Tudo no slide prova o mesmo título. Um segundo assunto vira outro slide. Se a explicação muda a leitura do número, ela vai na `ressalva`, à vista. O resto vai na lateral, que fica nas notas.
 
 ## 4. O resumo conta a história inteira
 

@@ -22,7 +22,7 @@
 | Decimal | 1,5 (vírgula) | 1,5 |
 
 - Linha sob o título: o que se mede, de quem, unidade e período. "Motivo para deixar uma instituição, % de 1.092 pessoas que já saíram de alguma, jul-ago/2026".
-- Rodapé: "Fonte: IBGE, Pesquisa Mensal de Comércio (12 meses até out/2026)."
+- Fonte, logo abaixo: "Fonte: IBGE, Pesquisa Mensal de Comércio (12 meses até out/2026)."
 - Comparação diz o período dos dois lados.
 - Os números dos gráficos seguem o idioma do programa que abre o arquivo. Num PowerPoint em inglês, 20,9 aparece como 20.9.
 
@@ -36,26 +36,44 @@ São pontos de partida. O que a pessoa contar sobre quem decide vale mais.
 - **Time:** quem faz o quê e até quando.
 - **Cliente:** o problema dele primeiro, e fonte em cada número.
 
+## O visual: o slide é o gráfico
+
+A cor ocupa a tela na proporção do dado e o número aparece no maior corpo que cabe. Duas cores e uma tinta por tema, letra sem serifa, nada decorativo.
+
+- **A pergunta e a resposta.** Se o título da capa termina em "?", a capa ganha uma interrogação enorme. Na página seguinte, com a resposta, sobra só o ponto. Ela volta em "Ainda falta saber", com os dados que faltam.
+- **Na tela:** a conclusão, o número, a ressalva que muda a leitura e a fonte.
+- **Nas notas do slide:** a lateral, o contexto, o rótulo e o endereço das fontes. Quem apresenta lê ali.
+
+`composicoes.md` mostra qual desenho serve para qual frase.
+
 ## Temas
 
-- `azul_noturno` (padrão): azul profundo.
-- `grafite`: preto e branco com um vermelho; bom para imprimir.
-- `verde_mata`: verde escuro.
+- `coral` (padrão): rosa e vermelho.
+- `limao`: limão e verde.
+- `sol`: amarelo e lilás.
+- `papel`: branco e vermelho. Bom para imprimir e para salas mais formais.
 
-Uma cor de destaque por apresentação, só no que o título cita. Nenhum tema copia consultoria real.
+Os nomes antigos continuam valendo: `azul_noturno` abre `sol`, `verde_mata` abre `limao` e `grafite` abre `papel`.
+
+Em cada tema, uma cor é o fundo e a outra é o dado. A tinta marca a comparação. Nenhum tema copia consultoria ou marca real.
+
+## Fontes de letra
+
+Arial Black nos números e nas frases grandes, Arial no resto. As duas vêm no Windows, no Mac e no Office, então quem abre o arquivo não precisa instalar nada. Num computador sem elas, como em alguns com Linux, o programa troca a letra e as quebras de linha mudam.
 
 ## O que o render.py já resolve
 
 Você não precisa ajustar isto. Serve para saber o que cabe.
 
-- Tela de 13,33 × 7,5 polegadas, mesma grade em todos os slides.
-- Título de 23 pt, até duas linhas. Se passar, encurte a frase.
-- Resumo em cartões, até seis.
-- Tópicos: até cinco ou seis frases curtas. Lateral: duas ou três.
-- Gráfico com valor escrito em cada barra ou ponto, sem grade. Duas séries no máximo ficam legíveis.
+- Tela de 13,33 × 7,5 polegadas. O corpo do texto se ajusta ao espaço.
+- Título de até duas linhas curtas. Se passar, encurte a frase.
+- Resumo com três a cinco frases. A última fecha em cor cheia: deixe a recomendação para ela.
+- Tópicos: três a cinco frases curtas.
+- Colunas de tela cheia com até sete categorias e uma série. Com mais categorias, nomes compridos, duas séries ou valor negativo, o gráfico fica menor, com legenda.
+- Toda coluna começa no zero.
 - Divisores de seção só com 10 ou mais slides de conteúdo.
-- Fonte no rodapé e lista completa no último slide.
+- Fonte em cada slide e lista completa no último.
+
+Os gráficos são do próprio PowerPoint. O número grande por cima deles é texto: quem editar o dado precisa editar o número também.
 
 Se não couber, divida o slide. Não diminua a letra.
-
-A composição foi estudada em apresentações públicas no [Deck.Gallery](https://deck.gallery): Upwork Investor Day 2024, Adyen Investor Day 2023, Dropbox Q3 2024, Highsnobiety e BCG 2023, RevenueCat State of Subscription Apps 2025 e OpenAI Brand Guidelines 2022. Nenhum layout, texto ou marca foi copiado.

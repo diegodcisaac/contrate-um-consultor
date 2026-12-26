@@ -28,7 +28,7 @@ Os sites mudam. Confirme a edição mais recente antes de citar.
 
 Cada fonte em `fontes` leva **nome** (quem produziu e a publicação), **período** do dado, e não da publicação, **link**, **trecho** copiado da página e **data de acesso** em dd/mm/aaaa. Se você leu em outro lugar, `via` diz onde.
 
-O rodapé mostra a forma curta: "Fonte: IQVIA, via Panorama Farmacêutico (até abr/2026)." A completa fica na planilha.
+O slide mostra a forma curta: "Fonte: IQVIA, via Panorama Farmacêutico (até abr/2026)." A completa fica na planilha.
 
 Exemplo, tirado do caso das farmácias:
 

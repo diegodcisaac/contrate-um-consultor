@@ -2,7 +2,7 @@
 
 Uma apresentação para a diretoria de uma fintech de conta digital. A empresa é inventada. Os números de mercado são reais.
 
-**[Abrir a apresentação](apresentacao.pdf)** (11 slides, em PDF)
+**[Abrir a apresentação](apresentacao.pdf)** (14 slides, em PDF)
 
 ## O pedido
 
@@ -23,6 +23,7 @@ A primeira ideia costuma ser baixar a tarifa. Entre quem já saiu de um banco, t
 5. Pedir a portabilidade não garante o salário: a maioria continuou recebendo no banco de origem
 6. O atendimento varia muito entre concorrentes: de 12,04 a 55,52 reclamações por milhão de clientes
 7. Noventa dias servem para testar os três pontos e ouvir quem saiu
+8. A opção mais forte contra: melhorar os benefícios também aparece entre os motivos de saída, e pode pesar mais para o nosso cliente
 
 ## O que ficou de fora, e por quê
 
@@ -37,7 +38,7 @@ A primeira ideia costuma ser baixar a tarifa. Entre quem já saiu de um banco, t
 
 ## De onde vieram os números
 
-São 19 números com fonte e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
+São 20 números com fonte e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
 
 | Fonte | Período | Link |
 | --- | --- | --- |
