@@ -1,0 +1,21 @@
+{
+  "name": "contrate-um-consultor",
+  "description": "Conte a decisão que você precisa defender e receba uma apresentação em PowerPoint, com a fonte de cada número.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "homepage": "https://github.com/diegodcisaac/contrate-um-consultor",
+  "repository": "https://github.com/diegodcisaac/contrate-um-consultor",
+  "license": "MIT",
+  "keywords": [
+    "apresentacao",
+    "powerpoint",
+    "decisao",
+    "estrategia",
+    "fontes",
+    "presentation",
+    "strategy"
+  ]
+}
