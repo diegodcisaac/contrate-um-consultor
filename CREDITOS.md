@@ -14,6 +14,10 @@ A composição dos slides foi estudada em apresentações públicas reunidas no 
 
 O desenho também seguiu orientações de duas skills de design: [Taste Skill](https://github.com/Leonxlnx/taste-skill), de Leonxlnx (MIT), e [Impeccable](https://github.com/pbakaus/impeccable), de Paul Bakaus (Apache 2.0). Elas serviram de orientação. Nenhum texto ou código delas está aqui.
 
+## Letra
+
+[Inter](https://github.com/rsms/inter), de The Inter Project Authors, na SIL Open Font License 1.1. A licença está em [OFL.txt](skills/contrate-um-consultor/fontes/OFL.txt). Os arquivos daqui têm só os sinais do português e de línguas próximas.
+
 ## Dados dos exemplos
 
 Cada exemplo lista as próprias fontes. As empresas são inventadas.

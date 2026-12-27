@@ -1,5 +1,27 @@
 # Mudanças
 
+## 0.4.0
+
+**O visual, com mais espaço**
+
+- Fundo claro ou escuro, margens largas, letra em peso normal e médio, apoio em cinza. A cor aparece só no que prova o título.
+- Títulos, números e textos no mesmo eixo, em todos os slides.
+- A capa mostra o dado do caso em cem traços, um para cada 1%.
+- Quatro temas: `claro`, `escuro`, `terra` e `papel`. `meta.cor` aceita a cor da empresa. Os nomes antigos continuam abrindo.
+- A letra é a Inter, de licença livre, embutida no arquivo. `--letra arial` gera em Arial.
+- Nada encolhe para caber. Quando falta espaço, o gerador avisa em qual slide.
+
+**No arquivo**
+
+- Três tipos novos de slide: `comparacao`, `texto` e `foto`.
+- Campos novos: `destaque`, `destaque_desde`, `anotacoes`, `detalhes`, `leitura`, `resto_rotulo`, `fonte_tela`, `capa`, `aviso`, `cor`, `curto` e `mede`. O antigo `comparacao` dentro de `dados` deu lugar a `destaque`.
+- Prazos em meses viram um calendário.
+- A conferência agora lê também os números das tabelas, a capa e o crédito das fotos.
+
+**Os exemplos**
+
+- Os três foram refeitos com os mesmos números. O das farmácias ganhou a série do IBGE sobre pessoas com 60 anos ou mais, de 1980 a 2022, e três slides.
+
 ## 0.3.0
 
 **O visual, refeito**

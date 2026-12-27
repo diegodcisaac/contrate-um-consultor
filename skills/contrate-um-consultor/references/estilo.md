@@ -36,44 +36,46 @@ São pontos de partida. O que a pessoa contar sobre quem decide vale mais.
 - **Time:** quem faz o quê e até quando.
 - **Cliente:** o problema dele primeiro, e fonte em cada número.
 
-## O visual: o slide é o gráfico
+## O visual: espaço, cinza e uma cor
 
-A cor ocupa a tela na proporção do dado e o número aparece no maior corpo que cabe. Duas cores e uma tinta por tema, letra sem serifa, nada decorativo.
+O espaço separa os assuntos e o cinza deixa o apoio em segundo plano. A cor aparece em um lugar só, no que prova o título.
 
-- **A pergunta e a resposta.** Se o título da capa termina em "?", a capa ganha uma interrogação enorme. Na página seguinte, com a resposta, sobra só o ponto. Ela volta em "Ainda falta saber", com os dados que faltam.
-- **Na tela:** a conclusão, o número, a ressalva que muda a leitura e a fonte.
-- **Nas notas do slide:** a lateral, o contexto, o rótulo e o endereço das fontes. Quem apresenta lê ali.
+- **Um eixo.** Títulos, números e textos começam na mesma linha vertical, em um quarto da tela. Na margem esquerda ficam a seção e os nomes.
+- **Cinco tamanhos de letra.** O número grande, a frase, o título, o texto e a nota. Dois pesos, normal e médio. Nenhum negrito forte.
+- **A capa usa o dado do caso.** São cem traços, um para cada 1%. Os que têm cor são o número que motiva a decisão. Em `meta.capa`, diga qual número e o que é cada traço. Sem isso, a capa sai só com o título.
+- **Na tela:** a conclusão, o dado, a ressalva que muda a leitura e a fonte.
+- **Nas notas do slide:** a lateral, o contexto e o endereço das fontes. Quem apresenta lê ali.
 
 `composicoes.md` mostra qual desenho serve para qual frase.
 
 ## Temas
 
-- `coral` (padrão): rosa e vermelho.
-- `limao`: limão e verde.
-- `sol`: amarelo e lilás.
-- `papel`: branco e vermelho. Bom para imprimir e para salas mais formais.
+- `claro` (padrão): fundo quase branco e verde. Serve para quase tudo.
+- `escuro`: fundo quase preto e azul. Bom para tela grande e sala com pouca luz.
+- `terra`: fundo creme e terracota.
+- `papel`: branco puro e azul. Bom para imprimir.
 
-Os nomes antigos continuam valendo: `azul_noturno` abre `sol`, `verde_mata` abre `limao` e `grafite` abre `papel`.
+`meta.cor` troca a cor do tema por outra, como "#7A3E9D". O contraste com o fundo precisa ser de pelo menos 4,5 para 1. Os nomes antigos continuam abrindo: `coral` abre `terra`, `sol` e `azul_noturno` abrem `escuro`, `limao` e `verde_mata` abrem `claro`, `grafite` abre `papel`.
 
-Em cada tema, uma cor é o fundo e a outra é o dado. A tinta marca a comparação. Nenhum tema copia consultoria ou marca real.
+No PowerPoint, as cores são do tema do arquivo: em Design, Variantes, Cores, dá para trocar todas de uma vez.
 
 ## Fontes de letra
 
-Arial Black nos números e nas frases grandes, Arial no resto. As duas vêm no Windows, no Mac e no Office, então quem abre o arquivo não precisa instalar nada. Num computador sem elas, como em alguns com Linux, o programa troca a letra e as quebras de linha mudam.
+A letra é a Inter, de licença livre, e vai dentro do arquivo do PowerPoint. Onde o programa não abrir a letra embutida, ele usa outra sem serifa, e as medidas já contam com isso. Para sair em Arial, que vem no Windows, no Mac e no Office, use `--letra arial` ou `"letra": "arial"` em `meta`.
 
 ## O que o render.py já resolve
 
 Você não precisa ajustar isto. Serve para saber o que cabe.
 
-- Tela de 13,33 × 7,5 polegadas. O corpo do texto se ajusta ao espaço.
-- Título de até duas linhas curtas. Se passar, encurte a frase.
-- Resumo com três a cinco frases. A última fecha em cor cheia: deixe a recomendação para ela.
-- Tópicos: três a cinco frases curtas.
-- Colunas de tela cheia com até sete categorias e uma série. Com mais categorias, nomes compridos, duas séries ou valor negativo, o gráfico fica menor, com legenda.
-- Toda coluna começa no zero.
-- Divisores de seção só com 10 ou mais slides de conteúdo.
+- Tela de 13,33 × 7,5 polegadas, com margens fixas. O tamanho da letra não muda para caber mais texto.
+- Quando algo não cabe, ele escreve NÃO CABE e diz em qual slide. Divida o slide ou encurte a frase.
+- Título de até duas linhas, cerca de 90 letras. Três ainda cabem.
+- Toda barra começa no zero.
+- Barras: até cinco com conforto, até sete com nomes curtos. Tabela: até seis linhas.
+- Próximos passos: com prazos em meses, vira um calendário. Senão, uma lista.
+- Divisores de seção só com 15 ou mais slides de conteúdo.
 - Fonte em cada slide e lista completa no último.
 
-Os gráficos são do próprio PowerPoint. O número grande por cima deles é texto: quem editar o dado precisa editar o número também.
+Os gráficos são do próprio PowerPoint. Os números escritos ao lado deles são texto: quem editar o dado precisa editar o número também.
 
 Se não couber, divida o slide. Não diminua a letra.

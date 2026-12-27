@@ -12,11 +12,11 @@ Você sabe o que quer dizer, mas trava na hora de montar os slides. Ou monta, e 
 
 A diretoria de uma fintech quer saber onde investir para os clientes ficarem. A empresa é inventada, e os números são reais.
 
-![Slide com o título "Benefício, tarifa e atendimento empatam: cortar só a tarifa responde a cerca de um quinto de quem saiu", um gráfico com os três motivos em blocos de cor e a fonte abaixo do título](assets/exemplo-slide.png)
+![Slide com o título "Benefício, tarifa e atendimento empatam como motivo de saída", três barras quase iguais, a frase "0,8 ponto separa o primeiro do terceiro" e a fonte no pé](assets/exemplo-slide.png)
 
-O título já diz a conclusão, a cor ocupa a tela no tamanho do dado e a fonte está logo abaixo. O resto fica nas notas, para quem apresenta. [Abra a apresentação inteira](exemplos/02-fintech-churn/apresentacao.pdf) ou veja os [três exemplos](exemplos/README.md).
+O título já diz a conclusão, a cor marca só o que prova o título e a fonte está no pé. O resto fica nas notas, para quem apresenta. [Abra a apresentação inteira](exemplos/02-fintech-churn/apresentacao.pdf) ou veja os [três exemplos](exemplos/README.md).
 
-![Doze slides dos três exemplos, em rosa e vermelho, limão e verde, amarelo e lilás](assets/slides/tres-casos.png)
+![Doze slides dos três exemplos: farmácias em fundo claro e verde, fintech em fundo escuro e azul, alimentos em creme e terracota](assets/slides/tres-casos.png)
 
 ## Experimente
 
@@ -43,7 +43,7 @@ Copie um destes e complete com o seu caso:
 
 - **Não decide por você.** A resposta pode até ser "ainda não dá para decidir".
 - **Não garante que a fonte esteja certa.** Confira os números principais antes de apresentar.
-- **Não faz arte de campanha nem usa o modelo da sua empresa.** São quatro temas de duas cores: rosa e vermelho, limão e verde, amarelo e lilás, branco e vermelho.
+- **Não faz arte de campanha nem usa o modelo da sua empresa.** São quatro temas, dois claros, um escuro e um branco para imprimir. A cor de destaque pode ser a da sua empresa.
 
 Vai usar dados da empresa? Veja antes se você pode enviá-los para a ferramenta de IA.
 

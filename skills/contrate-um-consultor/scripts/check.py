@@ -13,11 +13,28 @@ from pathlib import Path
 
 TIPOS = {"grafico_barras": "dados", "grafico_linha": "dados",
          "numero_grande": "numero", "tabela": "tabela", "bullets": "bullets",
-         "declaracao": "titulo_acao"}
+         "declaracao": "titulo_acao", "texto": "paragrafos",
+         "comparacao": "comparacao", "foto": "foto"}
 ROTULOS_PROIBIDOS = [
     "análise", "visão geral", "contexto", "mercado", "resultados",
     "overview", "update", "status", "introdução", "conclusão",
 ]
+
+
+# Fundo de cada tema em visual.py, para conferir o contraste de `meta.cor`.
+FUNDOS = {"claro": "F5F6F6", "terra": "F6F5F3", "papel": "FFFFFF",
+          "escuro": "15191B"}
+
+
+def contraste(a, b):
+    """Razão de contraste entre duas cores em hexadecimal (WCAG)."""
+    def luz(c):
+        canais = [int(c[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+        canais = [v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+                  for v in canais]
+        return sum(p * v for p, v in zip((0.2126, 0.7152, 0.0722), canais))
+    alto, baixo = sorted((luz(a), luz(b)), reverse=True)
+    return (alto + 0.05) / (baixo + 0.05)
 
 
 def formas_do_valor(valor):
@@ -41,7 +58,9 @@ def main():
     if len(sys.argv) < 2:
         print("uso: python check.py storyline.json")
         return 2
-    spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    caminho = Path(sys.argv[1])
+    base = caminho.parent
+    spec = json.loads(caminho.read_text(encoding="utf-8"))
     falhas, avisos = [], []
 
     def falha(msg):
@@ -65,13 +84,13 @@ def main():
         tipo = sl.get("tipo")
         if tipo not in TIPOS:
             falha(f"slide {sl.get('id')}: tipo desconhecido: {tipo}")
-        elif not sl.get(TIPOS[tipo]):
+        elif not sl.get(TIPOS[tipo]) and tipo != "foto":
             falha(f"slide {sl.get('id')}: {tipo} sem '{TIPOS[tipo]}'")
     if falhas:
         return relatar(falhas, avisos)
 
-    if len(spec.get("proximos_passos", [])) > 5:
-        aviso("mais de cinco próximos passos: do sexto em diante, só nas "
+    if len(spec.get("proximos_passos", [])) > 6:
+        aviso("mais de seis próximos passos: do sétimo em diante, só nas "
               "notas")
 
     secoes = {s["id"] for s in spec.get("secoes", [])}
@@ -132,6 +151,8 @@ def main():
                 falha(f"slide {sl['id']}: fonte inexistente {fid}")
 
     # tudo que é desenhado tem registro: a forma do slide vem do dado
+    todos = [n["valor"] for n in numeros
+             if isinstance(n.get("valor"), (int, float))]
     for sl in slides:
         registrados = [n["valor"] for n in numeros
                        if n.get("slide") == sl["id"]
@@ -159,12 +180,65 @@ def main():
             elif min(valores) < 0.12 * sum(valores):
                 falha(f"slide {sl['id']}: há parte com menos de 12% do todo, "
                       "e o nome não cabe. Junte em 'Outros' ou use colunas")
+        marcados = sl.get("dados", {}).get("destaque") or []
+        quantas = len(sl.get("dados", {}).get("categorias", []))
+        if any(not 0 <= i < quantas for i in marcados):
+            falha(f"slide {sl['id']}: 'destaque' aponta para uma categoria "
+                  "que não existe. A primeira é 0")
+        elif quantas > 1 and len(marcados) == quantas:
+            aviso(f"slide {sl['id']}: tudo em destaque é nada em destaque")
+        for celula in [str(c) for linha in sl.get("tabela", {}).get(
+                "linhas", []) for c in linha[1:]]:
+            lido = re.fullmatch(r"[+\-−]?(?:R\$ ?)?([\d.]+(?:,(\d+))?)"
+                                r"(?: ?(?:%|p\.p\.))?", celula)
+            if not lido or re.fullmatch(r"(19|20)\d\d", celula):
+                continue
+            v = float(lido[1].replace(".", "").replace(",", "."))
+            casas = len(lido[2] or "")
+            if not any(abs(abs(x) - v) <= 0.5 * 10 ** -casas + 1e-9
+                       for x in todos):
+                falha(f"slide {sl['id']}: a tabela mostra {celula} sem "
+                      "número registrado")
+        if sl["tipo"] == "foto" and (sl.get("foto") or {}).get("imagem"):
+            if not (base / sl["foto"]["imagem"]).exists():
+                aviso(f"slide {sl['id']}: imagem não encontrada. Sai o lugar "
+                      "reservado")
+            if not sl["foto"].get("credito"):
+                falha(f"slide {sl['id']}: foto sem crédito. Diga autor e "
+                      "licença")
+            if not sl["foto"].get("descricao"):
+                aviso(f"slide {sl['id']}: foto sem descrição para leitor de "
+                      "tela")
         maximo = sl.get("dados", {}).get("maximo")
         if maximo and any(v > maximo for v in desenhados):
             falha(f"slide {sl['id']}: 'maximo' menor que um dos valores")
         if sl["tipo"] == "bullets" and sl.get("lateral"):
             aviso(f"slide {sl['id']}: a lateral vai para as notas. Se ela "
                   "traz a dúvida mais forte, use um slide 'declaracao'")
+
+    # a cor da empresa precisa ser lida como texto sobre o fundo
+    cor = spec["meta"].get("cor")
+    if cor and not re.fullmatch(r"#?[0-9A-Fa-f]{6}", cor):
+        falha(f"cor '{cor}': use seis dígitos, como #7A3E9D")
+    elif cor:
+        fundo = FUNDOS.get(spec["meta"].get("tema", "claro"))
+        razao = contraste(cor.lstrip("#"), fundo) if fundo else 21
+        if razao < 4.5:
+            falha(f"cor {cor}: contraste de {razao:.1f} com o fundo, e o "
+                  "mínimo é 4,5. Escureça ou clareie a cor, ou troque o tema")
+
+    # o dado da capa é um número da apresentação, entre 0 e 100
+    capa = spec["meta"].get("capa")
+    if capa:
+        dado = next((n for n in numeros if n["id"] == capa.get("numero")),
+                    None)
+        if not dado or not isinstance(dado.get("valor"), (int, float)):
+            falha("capa: 'numero' não aponta para um número registrado")
+        elif not 0 <= dado["valor"] <= 100 or "%" not in str(
+                dado.get("unidade")):
+            falha("capa: o dado precisa ser uma porcentagem de 0 a 100")
+        if not capa.get("legenda"):
+            falha("capa: sem 'legenda', ninguém sabe o que é cada traço")
 
     # números: todo número tem fonte, fórmula ou marca explícita
     modo = spec["meta"].get("modo", "criar")

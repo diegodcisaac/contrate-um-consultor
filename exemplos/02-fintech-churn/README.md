@@ -10,20 +10,20 @@ Uma apresentação para a diretoria de uma fintech de conta digital. A empresa �
 
 ## A resposta em uma frase
 
-> Vale investir 90 dias em três pontos: portabilidade do salário, resposta a quem teve crédito negado e atendimento. Antes de gastar mais para atrair clientes, é preciso medir por que os atuais saem.
+> Vale investir 90 dias em salário, crédito negado e atendimento. Antes de gastar mais para atrair clientes, é preciso medir por que os atuais saem.
 
 A primeira ideia costuma ser baixar a tarifa. Entre quem já saiu de um banco, tarifa empata com benefício e atendimento, com cerca de um quinto das respostas cada. A resposta é testar três pontos por 90 dias e, no caminho, perguntar aos próprios clientes por que saíram.
 
 ## A história, só pelos títulos
 
-1. A maioria dos clientes já tem mais de uma conta, então abrir a conta é só o começo
-2. Benefício, tarifa e atendimento empatam: cortar só a tarifa responde a cerca de um quinto de quem saiu
-3. Crédito negado pode custar o cliente: 79% dizem que se afastam do banco
-4. O salário ajuda a definir a conta principal, mas empata com tempo de casa e confiança
-5. Pedir a portabilidade não garante o salário: a maioria continuou recebendo no banco de origem
-6. O atendimento varia muito entre concorrentes: de 12,04 a 55,52 reclamações por milhão de clientes
-7. Noventa dias servem para testar os três pontos e ouvir quem saiu
-8. A opção mais forte contra: melhorar os benefícios também aparece entre os motivos de saída, e pode pesar mais para o nosso cliente
+1. A maioria já tem mais de uma conta, então abrir a conta é só o começo
+2. Benefício, tarifa e atendimento empatam como motivo de saída
+3. Crédito negado pode custar o cliente
+4. O salário pesa na escolha da conta principal tanto quanto a conta mais antiga e a confiança
+5. Pedir a portabilidade não garante o salário
+6. As reclamações variam muito entre concorrentes
+7. Um plano de 90 dias para testar os três pontos e ouvir quem saiu
+8. A opção mais forte contra: benefício melhor em outro banco também é motivo de saída, e pode pesar mais para o nosso cliente
 
 ## O que ficou de fora, e por quê
 
@@ -38,7 +38,7 @@ A primeira ideia costuma ser baixar a tarifa. Entre quem já saiu de um banco, t
 
 ## De onde vieram os números
 
-São 20 números com fonte e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
+São 20 números com fonte, 3 calculados e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
 
 | Fonte | Período | Link |
 | --- | --- | --- |

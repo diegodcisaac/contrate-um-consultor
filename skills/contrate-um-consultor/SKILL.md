@@ -4,7 +4,7 @@ description: Ajuda a pessoa a transformar uma decisão, uma pesquisa ou um mater
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Contrate um consultor
@@ -62,7 +62,7 @@ Você precisa saber três coisas. Pergunte só as que faltam:
 2. **Quem decide, e o que essa pessoa costuma questionar?**
 3. **Que material já existe?** Arquivos, planilha, texto, ou nada ainda.
 
-Para o visual, use `coral` e avise que dá para trocar. Se a sala for muito formal, ofereça `papel`. Se ela disser que vai enviar material, espere.
+Para o visual, use `claro` e avise que dá para trocar. Para tela grande em sala escura, ofereça `escuro`. Se a empresa tiver uma cor, ela entra em `meta.cor`. Se ela disser que vai enviar material, espere.
 
 Se o pedido for um tema ("faz uma apresentação sobre o mercado de café"), ajude a achar a decisão que está por trás antes de seguir.
 
@@ -78,9 +78,12 @@ Se o pedido for um tema ("faz uma apresentação sobre o mercado de café"), aju
 | Comparação entre coisas da mesma medida | `grafico_barras` |
 | Mudança ao longo do tempo | `grafico_linha` |
 | Um número que carrega o argumento | `numero_grande` |
-| Várias opções comparadas em vários critérios | `tabela` |
+| Vários critérios medidos em números | `tabela` |
+| Dois caminhos diante das mesmas perguntas | `comparacao` |
+| Uma conclusão que pede explicação em palavras | `texto` |
 | Plano, passo ou condição | `bullets` |
 | Uma frase que merece ficar sozinha, como a opção mais forte contra | `declaracao` |
+| Um lugar, um produto ou uma situação que a pessoa tem em foto | `foto` |
 
 ### 3. Mostrar a história e esperar o sim
 
@@ -140,10 +143,12 @@ Ao escrever os slides:
 
 - Na tela ficam a conclusão, o número e a fonte. Se faltar uma frase para ninguém entender errado, ela vai em `ressalva`, e aparece.
 - A lateral explica o que o gráfico quer dizer para a decisão. Ela vai para as notas do slide, para quem apresenta.
-- A última frase do resumo é a recomendação. Ela ganha a cor.
+- A cor marca só o que prova o título, em `destaque`. Se os valores empatam, não marque nenhum.
+- Para a capa, escolha o número que melhor resume por que a decisão existe.
+- Se o `render.py` disser NÃO CABE, divida o slide ou encurte a frase.
 - Se só há duas coisas a dizer, escreva duas. Espaço vazio é melhor que enchimento.
 - Os próximos passos fecham a história, com ação, responsável e prazo. O primeiro é o que você pede que aprovem.
-- Divisores de seção só aparecem com 10 ou mais slides de conteúdo.
+- Divisores de seção só aparecem com 15 ou mais slides de conteúdo.
 
 ### 8. Conferir
 

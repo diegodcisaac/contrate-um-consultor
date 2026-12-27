@@ -1,528 +1,596 @@
 {
-  "meta": {
-    "titulo": "Onde investir para o cliente ficar?",
-    "subtitulo": "Decisão sobre um plano de 90 dias",
-    "cliente": "Fintech de conta digital (empresa inventada, mercado real)",
-    "data": "25/12/2026",
-    "autor": "Diego Isaac",
-    "tema": "coral",
-    "modo": "criar",
-    "audiencia": "diretoria",
-    "decisao": "aprovar ou não um plano de retenção de 90 dias"
+ "meta": {
+  "titulo": "Onde investir para o cliente ficar?",
+  "subtitulo": "Decisão sobre um plano de 90 dias",
+  "cliente": "Fintech de conta digital",
+  "data": "Dezembro de 2026",
+  "autor": "Diego Isaac",
+  "tema": "escuro",
+  "modo": "criar",
+  "audiencia": "diretoria",
+  "decisao": "aprovar ou não um plano de retenção de 90 dias",
+  "aviso": "Empresa inventada, dados reais de mercado",
+  "capa": {
+   "numero": "n2",
+   "legenda": "Cada traço é 1% dos entrevistados. Em cor, quem pretende trocar de instituição principal em seis meses."
   },
-  "pensamento_governante": "Vale investir 90 dias em três pontos: portabilidade do salário, resposta a quem teve crédito negado e atendimento. Antes de gastar mais para atrair clientes, é preciso medir por que os atuais saem",
-  "sumario_executivo": [
-    {
-      "texto": "O cliente novo quase sempre já tem outra conta, então abrir a conta é só o começo",
-      "secao": "s1"
-    },
-    {
-      "texto": "Benefício, tarifa e atendimento empatam como motivo de saída, e o crédito negado também afasta",
-      "secao": "s2"
-    },
-    {
-      "texto": "O salário ajuda a definir a conta principal, mas pedir a portabilidade muitas vezes não basta",
-      "secao": "s3"
-    },
-    {
-      "texto": "Um plano curto testa os três pontos e mede o que a empresa ainda não sabe",
-      "secao": "s4"
-    }
-  ],
-  "secoes": [
-    {
-      "id": "s1",
-      "titulo": "O ponto de partida"
-    },
-    {
-      "id": "s2",
-      "titulo": "Por que o cliente sai"
-    },
-    {
-      "id": "s3",
-      "titulo": "O que faz ele ficar"
-    },
-    {
-      "id": "s4",
-      "titulo": "O que aprovar agora"
-    }
-  ],
-  "slides": [
-    {
-      "id": "contas",
-      "secao": "s1",
-      "tipo": "numero_grande",
-      "titulo_acao": "A maioria dos clientes já tem mais de uma conta, então abrir a conta é só o começo",
-      "unidade": "Entrevistados com mais de uma conta bancária, pesquisa com cerca de 1,5 mil pessoas, 2026",
-      "fontes": [
-        "stefanini"
-      ],
-      "numero": {
-        "valor": "87%",
-        "rotulo": "dos entrevistados têm mais de uma conta bancária",
-        "contexto": "A FEBRABAN registra 596 milhões de contas ativas em 2025, somando conta corrente, poupança e poupança social digital, de pessoas e de empresas."
-      },
-      "lateral": {
-        "titulo": "O que isso muda",
-        "bullets": [
-          "Contar contas abertas diz pouco: importa saber quantas são usadas no dia a dia",
-          "28% dizem que pretendem trocar de instituição principal em seis meses. É intenção, e nem toda intenção vira troca"
-        ]
-      },
-      "fontes_notas": [
-        "febraban"
+  "passos_titulo": "Em abril, a diretoria decide o que ampliar, mudar ou parar"
+ },
+ "pensamento_governante": "Vale investir 90 dias em salário, crédito negado e atendimento. Antes de gastar mais para atrair clientes, é preciso medir por que os atuais saem.",
+ "sumario_executivo": [
+  {
+   "texto": "A maioria das pessoas já tem mais de uma conta, então abrir a conta é só o começo",
+   "secao": "s1"
+  },
+  {
+   "texto": "Benefício, tarifa e atendimento empatam como motivo de saída, e o crédito negado também pode afastar",
+   "secao": "s2"
+  },
+  {
+   "texto": "O salário ajuda a definir a conta principal, mas pedir a portabilidade muitas vezes não basta",
+   "secao": "s3"
+  },
+  {
+   "texto": "Um plano curto testa os três pontos e mede o que a empresa ainda não sabe",
+   "secao": "s4"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "O ponto de partida"
+  },
+  {
+   "id": "s2",
+   "titulo": "Por que o cliente sai"
+  },
+  {
+   "id": "s3",
+   "titulo": "O que faz ele ficar"
+  },
+  {
+   "id": "s4",
+   "titulo": "O que aprovar agora"
+  }
+ ],
+ "slides": [
+  {
+   "id": "contas",
+   "secao": "s1",
+   "tipo": "numero_grande",
+   "titulo_acao": "A maioria já tem mais de uma conta, então abrir a conta é só o começo",
+   "unidade": "Pesquisa com cerca de 1,5 mil pessoas",
+   "fontes": [
+    "stefanini"
+   ],
+   "numero": {
+    "valor": "87%",
+    "rotulo": "dos entrevistados têm mais de uma conta bancária",
+    "contexto": "A FEBRABAN registra 596 milhões de contas ativas em 2025, somando conta corrente, poupança e poupança social digital, de pessoas e de empresas.",
+    "resto_rotulo": "uma conta ou nenhuma"
+   },
+   "lateral": {
+    "titulo": "O que isso muda",
+    "bullets": [
+     "Contar contas abertas diz pouco: importa saber quantas são usadas no dia a dia",
+     "28% dizem que pretendem trocar de instituição principal em seis meses. É intenção, e nem toda intenção vira troca"
+    ]
+   },
+   "fontes_notas": [
+    "febraban"
+   ]
+  },
+  {
+   "id": "motivos",
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Benefício, tarifa e atendimento empatam como motivo de saída",
+   "unidade": "% de 1.092 pessoas que já deixaram uma instituição",
+   "fontes": [
+    "binds"
+   ],
+   "dados": {
+    "categorias": [
+     "Benefícios melhores em outro banco",
+     "Tarifas altas",
+     "Atendimento ruim"
+    ],
+    "series": [
+     {
+      "nome": "% de quem já saiu",
+      "valores": [
+       20.9,
+       20.5,
+       20.1
       ]
-    },
-    {
-      "id": "motivos",
-      "secao": "s2",
-      "tipo": "grafico_barras",
-      "titulo_acao": "Benefício, tarifa e atendimento empatam: cortar só a tarifa responde a cerca de um quinto de quem saiu",
-      "unidade": "Motivo para deixar uma instituição, % de 1.092 pessoas que já saíram de alguma, jul-ago/2026",
-      "fontes": [
-        "binds"
-      ],
-      "dados": {
-        "categorias": [
-          "Benefícios melhores em outro banco",
-          "Tarifas altas",
-          "Atendimento ruim"
-        ],
-        "series": [
-          {
-            "nome": "% de quem já saiu",
-            "valores": [
-              20.9,
-              20.5,
-              20.1
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 1,
-        "sufixo": "%"
-      },
-      "lateral": {
-        "titulo": "Leitura para a decisão",
-        "bullets": [
-          "A diferença entre os três é pequena demais para escolher um vencedor",
-          "A pesquisa ouviu clientes de vários bancos. Falta perguntar a quem saiu do nosso"
-        ]
-      }
-    },
-    {
-      "id": "negativa",
-      "secao": "s2",
-      "tipo": "numero_grande",
-      "titulo_acao": "Crédito negado pode custar o cliente: 79% dizem que se afastam do banco",
-      "unidade": "Reação declarada a uma negativa de crédito, pesquisa com cerca de 1,5 mil pessoas, 2026",
-      "fontes": [
-        "stefanini"
-      ],
-      "numero": {
-        "valor": "79%",
-        "rotulo": "dizem que rompem ou enfraquecem a relação com o banco depois de um crédito negado",
-        "contexto": "É o que as pessoas dizem que fazem, e não o que fizeram. A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, então aprovar mais crédito não é a saída simples."
-      },
-      "lateral": {
-        "titulo": "O que testar",
-        "bullets": [
-          "Explicar o motivo, oferecer um limite menor e dizer quando a pessoa pode pedir de novo",
-          "Comparar quem recebe essa resposta com quem recebe a atual, e ver quantos seguem usando a conta"
-        ]
-      },
-      "ressalva": "É o que as pessoas dizem que fazem, e não o que fizeram",
-      "fontes_notas": [
-        "bcb-credito"
+     }
+    ],
+    "casas_decimais": 1,
+    "sufixo": "%"
+   },
+   "lateral": {
+    "titulo": "Leitura para a decisão",
+    "bullets": [
+     "A diferença entre os três é pequena demais para escolher um vencedor",
+     "A pesquisa ouviu clientes de vários bancos. Falta perguntar a quem saiu do nosso"
+    ]
+   },
+   "leitura": "0,8 ponto separa o primeiro do terceiro",
+   "ressalva": "Cortar só a tarifa responde a cerca de um quinto de quem saiu"
+  },
+  {
+   "id": "negativa",
+   "secao": "s2",
+   "tipo": "numero_grande",
+   "titulo_acao": "Crédito negado pode custar o cliente",
+   "unidade": "Pesquisa com cerca de 1,5 mil pessoas",
+   "fontes": [
+    "stefanini"
+   ],
+   "numero": {
+    "valor": "79%",
+    "rotulo": "dizem que rompem ou enfraquecem a relação com o banco depois de um crédito negado",
+    "contexto": "É o que as pessoas dizem que fazem, e não o que fizeram. A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, então aprovar mais crédito não é a saída simples."
+   },
+   "lateral": {
+    "titulo": "O que testar",
+    "bullets": [
+     "Explicar o motivo, oferecer um limite menor e dizer quando a pessoa pode pedir de novo",
+     "Comparar quem recebe essa resposta com quem recebe a atual, e ver quantos seguem usando a conta"
+    ]
+   },
+   "ressalva": "É o que as pessoas dizem que fazem, e não o que fizeram",
+   "fontes_notas": [
+    "bcb-credito"
+   ]
+  },
+  {
+   "id": "salario",
+   "secao": "s3",
+   "tipo": "grafico_barras",
+   "titulo_acao": "O salário pesa na escolha da conta principal tanto quanto a conta mais antiga e a confiança",
+   "unidade": "% de 4.037 donos de smartphone",
+   "fontes": [
+    "opinionbox"
+   ],
+   "dados": {
+    "categorias": [
+     "Onde cai o salário",
+     "Conta mais antiga",
+     "Confiança na instituição",
+     "Facilidade de uso"
+    ],
+    "series": [
+     {
+      "nome": "% dos entrevistados",
+      "valores": [
+       20.5,
+       19.9,
+       19.8,
+       18.4
       ]
-    },
-    {
-      "id": "salario",
-      "secao": "s3",
-      "tipo": "grafico_barras",
-      "titulo_acao": "O salário ajuda a definir a conta principal, mas empata com tempo de casa e confiança",
-      "unidade": "Razões para a escolha da conta principal, % de 4.037 donos de smartphone, set/2026",
-      "fontes": [
-        "opinionbox"
-      ],
-      "dados": {
-        "categorias": [
-          "Onde cai o salário",
-          "Conta mais antiga",
-          "Confiança na instituição",
-          "Facilidade de uso"
-        ],
-        "series": [
-          {
-            "nome": "% dos entrevistados",
-            "valores": [
-              20.5,
-              19.9,
-              19.8,
-              18.4
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 1,
-        "sufixo": "%"
-      },
-      "lateral": {
-        "titulo": "Leitura para a decisão",
-        "bullets": [
-          "Trazer o salário é um caminho, e não o único: as quatro razões ficam muito próximas",
-          "Confiança e facilidade de uso também contam, e dependem de atendimento e produto"
-        ]
-      }
-    },
-    {
-      "id": "portabilidade",
-      "secao": "s3",
-      "tipo": "numero_grande",
-      "titulo_acao": "Pedir a portabilidade não garante o salário: a maioria continuou recebendo no banco de origem",
-      "unidade": "Clientes que pediram portabilidade de salário, estudo da Zetta com dados do Open Finance",
-      "fontes": [
-        "zetta"
-      ],
-      "numero": {
-        "valor": "69% a 79%",
-        "rotulo": "de quem pediu a portabilidade seguiu recebendo o salário na instituição de origem",
-        "contexto": "O mesmo estudo diz que mais da metade dos pedidos foi recusada em 2025."
-      },
-      "lateral": {
-        "titulo": "De onde vem o dado",
-        "bullets": [
-          "A Zetta representa empresas de tecnologia financeira e tem interesse no tema. Vale conferir com os nossos pedidos",
-          "Acompanhar cada pedido até o salário cair mostra em que etapa ele se perde"
-        ]
-      },
-      "ressalva": "Mais da metade dos pedidos foi recusada em 2025, diz a Zetta, que representa empresas de tecnologia financeira"
-    },
-    {
-      "id": "reclamacoes",
-      "secao": "s3",
-      "tipo": "grafico_barras",
-      "titulo_acao": "O atendimento varia muito entre concorrentes: de 12,04 a 55,52 reclamações por milhão de clientes",
-      "unidade": "Reclamações procedentes por milhão de clientes, Banco Central, 4T25, cinco instituições",
-      "fontes": [
-        "bcb-reclamacoes"
-      ],
-      "dados": {
-        "categorias": [
-          "Nu Pagamentos",
-          "Inter",
-          "Bradesco",
-          "C6",
-          "PicPay"
-        ],
-        "series": [
-          {
-            "nome": "Reclamações por milhão",
-            "valores": [
-              12.04,
-              39.23,
-              43.89,
-              51.92,
-              55.52
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 2
-      },
-      "lateral": {
-        "titulo": "O que ele mostra, e o que não mostra",
-        "bullets": [
-          "A distância entre as cinco sugere que há espaço para melhorar",
-          "O índice não mede cancelamento. Quem reclama menos pode perder clientes por outros motivos"
-        ]
-      },
-      "ressalva": "Cinco instituições escolhidas entre as 15 da lista. A menor de todas tem 6,43"
-    },
-    {
-      "id": "plano",
-      "secao": "s4",
-      "tipo": "bullets",
-      "titulo_acao": "Noventa dias servem para testar os três pontos e ouvir quem saiu",
-      "unidade": "O que aprovar, o que medir e quando parar",
-      "fontes": [],
-      "bullets": [
-        "Portabilidade: acompanhar cada pedido até o salário cair e registrar onde ele se perde",
-        "Crédito negado: testar uma resposta com motivo, alternativa e data para pedir de novo",
-        "Atendimento: resolver primeiro os três assuntos que mais geram reclamação"
+     }
+    ],
+    "casas_decimais": 1,
+    "sufixo": "%"
+   },
+   "lateral": {
+    "titulo": "Leitura para a decisão",
+    "bullets": [
+     "Trazer o salário é um caminho, e não o único: as quatro razões ficam muito próximas",
+     "Confiança e facilidade de uso também contam, e dependem de atendimento e produto"
+    ]
+   },
+   "leitura": "0,7 ponto separa as três primeiras"
+  },
+  {
+   "id": "portabilidade",
+   "secao": "s3",
+   "tipo": "numero_grande",
+   "titulo_acao": "Pedir a portabilidade não garante o salário",
+   "unidade": "Clientes que pediram portabilidade, dados do Open Finance",
+   "fontes": [
+    "zetta"
+   ],
+   "numero": {
+    "valor": "69% a 79%",
+    "rotulo": "de quem pediu a portabilidade seguiu recebendo o salário na instituição de origem",
+    "contexto": "O mesmo estudo diz que mais da metade dos pedidos foi recusada em 2025."
+   },
+   "lateral": {
+    "titulo": "De onde vem o dado",
+    "bullets": [
+     "A Zetta representa empresas de tecnologia financeira e tem interesse no tema. Vale conferir com os nossos pedidos",
+     "Acompanhar cada pedido até o salário cair mostra em que etapa ele se perde"
+    ]
+   },
+   "ressalva": "Mais da metade dos pedidos foi recusada em 2025, diz a Zetta, que representa empresas de tecnologia financeira"
+  },
+  {
+   "id": "reclamacoes",
+   "secao": "s3",
+   "tipo": "grafico_barras",
+   "titulo_acao": "As reclamações variam muito entre concorrentes",
+   "unidade": "Reclamações procedentes por milhão de clientes",
+   "fontes": [
+    "bcb-reclamacoes"
+   ],
+   "dados": {
+    "categorias": [
+     "Nu Pagamentos",
+     "Inter",
+     "Bradesco",
+     "C6",
+     "PicPay"
+    ],
+    "series": [
+     {
+      "nome": "Reclamações por milhão",
+      "valores": [
+       12.04,
+       39.23,
+       43.89,
+       51.92,
+       55.52
       ]
+     }
+    ],
+    "casas_decimais": 2,
+    "destaque": [
+     0
+    ]
+   },
+   "lateral": {
+    "titulo": "O que ele mostra, e o que não mostra",
+    "bullets": [
+     "A distância entre as cinco sugere que há espaço para melhorar",
+     "O índice não mede cancelamento. Quem reclama menos pode perder clientes por outros motivos"
+    ]
+   },
+   "ressalva": "Cinco instituições escolhidas entre as 15 da lista. A menor de todas tem 6,43",
+   "leitura": "O menor índice do grupo é menos de um terço do segundo menor"
+  },
+  {
+   "id": "plano",
+   "secao": "s4",
+   "tipo": "bullets",
+   "titulo_acao": "Um plano de 90 dias para testar os três pontos e ouvir quem saiu",
+   "fontes": [],
+   "bullets": [
+    {
+     "titulo": "Salário",
+     "texto": "Acompanhar cada pedido de portabilidade até o salário cair e registrar onde ele se perde."
     },
     {
-      "id": "contra",
-      "secao": "s4",
-      "tipo": "declaracao",
-      "chamada": "A opção mais forte contra",
-      "titulo_acao": "Melhorar os benefícios também aparece entre os motivos de saída, e pode pesar mais para o nosso cliente",
-      "apoio": "As conversas com quem saiu, já no primeiro mês, mostram se o plano precisa mudar",
-      "fontes": []
+     "titulo": "Crédito negado",
+     "texto": "Testar uma resposta com motivo, alternativa e data para novo pedido."
+    },
+    {
+     "titulo": "Atendimento",
+     "texto": "Resolver primeiro os três assuntos que mais geram reclamação."
     }
-  ],
-  "fontes": [
-    {
-      "id": "stefanini",
-      "nome": "Grupo Stefanini e Ecglobal, Principalidade Bancária",
-      "periodo": "2026",
-      "url": "https://www.moneyreport.com.br/dinheiro-2/em-busca-de-credito-consumidor-diversifica-contas-e-acirra-disputa-entre-bancos-e-fintechs/",
-      "trecho": "87% dos entrevistados possuem mais de uma conta bancária. [...] 28% afirmam que pretendem trocar de instituição principal nos próximos seis meses. [...] 79% dos consumidores rompem ou enfraquecem o relacionamento com o banco após uma negativa de crédito.",
-      "acesso": "25/12/2026",
-      "via": "Money Report"
-    },
-    {
-      "id": "febraban",
-      "nome": "FEBRABAN e Deloitte, Pesquisa de Tecnologia Bancária 2026, vol. 1",
-      "periodo": "2025",
-      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Pesquisa%20Febraban%202026.pdf",
-      "trecho": "596M de contas ativas. [...] Contas ativas considera contas correntes, contas de poupança e contas poupanças social digital para PF e PJ.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "binds",
-      "nome": "binds.co, O Novo Comportamento Financeiro do Brasileiro",
-      "periodo": "jul-ago/2026",
-      "url": "https://binds.co/conteudos/o-novo-comportamento-financeiro/",
-      "trecho": "benefícios melhores em outro banco (20,9%), tarifas altas (20,5%) e atendimento ruim (20,1%) aparecem em empate técnico [...] base de 1.092 respondentes que já deixaram uma instituição.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "bcb-credito",
-      "nome": "Banco Central, Estatísticas Monetárias e de Crédito",
-      "periodo": "out/2026",
-      "url": "https://zmoney.com.br/blog/inadimplencia-familias-recorde-rotativo-outubro-2026/",
-      "trecho": "A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, o maior nível da série histórica",
-      "acesso": "25/12/2026",
-      "via": "ZMoney"
-    },
-    {
-      "id": "opinionbox",
-      "nome": "Mobile Time e Opinion Box",
-      "periodo": "set/2026",
-      "url": "https://www.letsmoney.com.br/fintech/nubank-lidera-conta-principal-pesquisa/",
-      "trecho": "A primeira é ser a conta onde cai o salário, citada por 20,5%. Depois vêm o fato de a conta ser a mais antiga da pessoa (19,9%), a confiança na instituição (19,8%) e a facilidade de uso (18,4%). [...] A amostra soma 4.037 entrevistados donos de smartphone, ouvidos em setembro de 2026",
-      "acesso": "25/12/2026",
-      "via": "Let's Money"
-    },
-    {
-      "id": "zetta",
-      "nome": "Zetta, estudo de portabilidade salarial",
-      "periodo": "2025",
-      "url": "https://finsidersbrasil.com.br/economia-open/open-finance-entra-no-radar-para-reduzir-recusas-na-portabilidade-salarial/",
-      "trecho": "Mais da metade dos pedidos de portabilidade salarial foi recusada em 2025 [...] Entre os clientes que solicitaram a portabilidade, de 69% a 79% continuaram recebendo o salário na instituição de origem.",
-      "acesso": "25/12/2026",
-      "via": "Finsiders Brasil"
-    },
-    {
-      "id": "bcb-reclamacoes",
-      "nome": "Banco Central, Ranking de Reclamações",
-      "periodo": "4T25",
-      "url": "https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/",
-      "trecho": "Tabela, índice por milhão de clientes: PicPay 55,52; Banco C6 51,92; Bradesco 43,89; Inter 39,23; Nu Pagamentos 12,04; CloudWalk 6,43, a menor das 15",
-      "acesso": "25/12/2026",
-      "via": "Finsiders Brasil"
-    }
-  ],
-  "numeros": [
-    {
-      "id": "n1",
-      "slide": "contas",
-      "rotulo": "Entrevistados com mais de uma conta",
-      "valor": 87,
-      "unidade": "%",
-      "fonte_id": "stefanini"
-    },
-    {
-      "id": "n2",
-      "slide": "contas",
-      "rotulo": "Pretendem trocar de instituição principal em seis meses",
-      "valor": 28,
-      "unidade": "%",
-      "fonte_id": "stefanini"
-    },
-    {
-      "id": "n3",
-      "slide": "contas",
-      "rotulo": "Contas ativas, pessoas e empresas",
-      "valor": 596,
-      "unidade": "milhões",
-      "fonte_id": "febraban"
-    },
-    {
-      "id": "n4",
-      "slide": "motivos",
-      "rotulo": "Saíram por benefícios melhores",
-      "valor": 20.9,
-      "unidade": "%",
-      "fonte_id": "binds"
-    },
-    {
-      "id": "n5",
-      "slide": "motivos",
-      "rotulo": "Saíram por tarifas altas",
-      "valor": 20.5,
-      "unidade": "%",
-      "fonte_id": "binds"
-    },
-    {
-      "id": "n6",
-      "slide": "motivos",
-      "rotulo": "Saíram por atendimento ruim",
-      "valor": 20.1,
-      "unidade": "%",
-      "fonte_id": "binds"
-    },
-    {
-      "id": "n7",
-      "slide": "negativa",
-      "rotulo": "Rompem ou enfraquecem a relação após crédito negado",
-      "valor": 79,
-      "unidade": "%",
-      "fonte_id": "stefanini"
-    },
-    {
-      "id": "n8",
-      "slide": "negativa",
-      "rotulo": "Inadimplência das famílias no crédito livre",
-      "valor": 8.2,
-      "unidade": "%",
-      "fonte_id": "bcb-credito"
-    },
-    {
-      "id": "n9",
-      "slide": "salario",
-      "rotulo": "Conta onde cai o salário",
-      "valor": 20.5,
-      "unidade": "%",
-      "fonte_id": "opinionbox"
-    },
-    {
-      "id": "n10",
-      "slide": "salario",
-      "rotulo": "Conta mais antiga",
-      "valor": 19.9,
-      "unidade": "%",
-      "fonte_id": "opinionbox"
-    },
-    {
-      "id": "n11",
-      "slide": "salario",
-      "rotulo": "Confiança na instituição",
-      "valor": 19.8,
-      "unidade": "%",
-      "fonte_id": "opinionbox"
-    },
-    {
-      "id": "n12",
-      "slide": "salario",
-      "rotulo": "Facilidade de uso",
-      "valor": 18.4,
-      "unidade": "%",
-      "fonte_id": "opinionbox"
-    },
-    {
-      "id": "n13",
-      "slide": "portabilidade",
-      "rotulo": "Seguiram recebendo na origem, menor valor",
-      "valor": 69,
-      "unidade": "%",
-      "fonte_id": "zetta"
-    },
-    {
-      "id": "n14",
-      "slide": "portabilidade",
-      "rotulo": "Seguiram recebendo na origem, maior valor",
-      "valor": 79,
-      "unidade": "%",
-      "fonte_id": "zetta"
-    },
-    {
-      "id": "n15",
-      "slide": "reclamacoes",
-      "rotulo": "Nu Pagamentos",
-      "valor": 12.04,
-      "unidade": "por milhão",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n16",
-      "slide": "reclamacoes",
-      "rotulo": "Inter",
-      "valor": 39.23,
-      "unidade": "por milhão",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n17",
-      "slide": "reclamacoes",
-      "rotulo": "Bradesco",
-      "valor": 43.89,
-      "unidade": "por milhão",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n18",
-      "slide": "reclamacoes",
-      "rotulo": "C6",
-      "valor": 51.92,
-      "unidade": "por milhão",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n19",
-      "slide": "reclamacoes",
-      "rotulo": "PicPay",
-      "valor": 55.52,
-      "unidade": "por milhão",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n22",
-      "slide": "reclamacoes",
-      "rotulo": "Menor índice da lista de 15 instituições (CloudWalk)",
-      "valor": 6.43,
-      "unidade": "por milhão",
-      "fonte_id": "bcb-reclamacoes"
-    },
-    {
-      "id": "n20",
-      "slide": "plano",
-      "rotulo": "Cancelamento por mês e motivo de saída dos nossos clientes (dado interno)",
-      "valor": null,
-      "unidade": "%",
-      "faltante": true
-    },
-    {
-      "id": "n21",
-      "slide": "plano",
-      "rotulo": "Pedidos de portabilidade que terminam com o salário na conta (dado interno)",
-      "valor": null,
-      "unidade": "%",
-      "faltante": true
-    }
-  ],
-  "proximos_passos": [
-    {
-      "acao": "Aprovar o plano de 90 dias",
-      "responsavel": "Diretoria",
-      "prazo": "jan/2027"
-    },
-    {
-      "acao": "Conversar com quem saiu e medir o cancelamento por motivo",
-      "responsavel": "Dados e atendimento",
-      "prazo": "jan/2027"
-    },
-    {
-      "acao": "Colocar os três testes no ar",
-      "responsavel": "Produto",
-      "prazo": "fev/2027"
-    },
-    {
-      "acao": "Decidir o que ampliar, mudar ou parar",
-      "responsavel": "Diretoria",
-      "prazo": "abr/2027"
-    }
-  ]
+   ]
+  },
+  {
+   "id": "contra",
+   "secao": "s4",
+   "tipo": "declaracao",
+   "chamada": "A opção mais forte contra",
+   "titulo_acao": "Benefício melhor em outro banco também é motivo de saída, e pode pesar mais para o nosso cliente",
+   "apoio": "As conversas com quem saiu, já no primeiro mês, mostram se o plano precisa mudar.",
+   "fontes": []
+  }
+ ],
+ "fontes": [
+  {
+   "id": "stefanini",
+   "nome": "Grupo Stefanini e Ecglobal, Principalidade Bancária",
+   "curto": "Grupo Stefanini e Ecglobal",
+   "periodo": "2026",
+   "url": "https://www.moneyreport.com.br/dinheiro-2/em-busca-de-credito-consumidor-diversifica-contas-e-acirra-disputa-entre-bancos-e-fintechs/",
+   "trecho": "realizada pela Ecglobal com aproximadamente 1,5 mil consumidores brasileiros [...] 87% dos entrevistados possuem mais de uma conta bancária. [...] 28% afirmam que pretendem trocar de instituição principal nos próximos seis meses. [...] 79% dos consumidores rompem ou enfraquecem o relacionamento com o banco após uma negativa de crédito.",
+   "acesso": "25/12/2026",
+   "via": "Money Report",
+   "mede": "Relação das pessoas com os bancos"
+  },
+  {
+   "id": "febraban",
+   "nome": "FEBRABAN e Deloitte, Pesquisa de Tecnologia Bancária 2026, vol. 1",
+   "curto": "FEBRABAN e Deloitte",
+   "periodo": "2025",
+   "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Pesquisa%20Febraban%202026.pdf",
+   "trecho": "596M de contas ativas. [...] Contas ativas considera contas correntes, contas de poupança e contas poupanças social digital para PF e PJ.",
+   "acesso": "25/12/2026",
+   "mede": "Contas ativas no país"
+  },
+  {
+   "id": "binds",
+   "nome": "binds.co, O Novo Comportamento Financeiro do Brasileiro",
+   "curto": "binds.co",
+   "periodo": "jul-ago/2026",
+   "url": "https://binds.co/conteudos/o-novo-comportamento-financeiro/",
+   "trecho": "benefícios melhores em outro banco (20,9%), tarifas altas (20,5%) e atendimento ruim (20,1%) aparecem em empate técnico [...] base de 1.092 respondentes que já deixaram uma instituição.",
+   "acesso": "25/12/2026",
+   "mede": "Motivos para deixar um banco"
+  },
+  {
+   "id": "bcb-credito",
+   "nome": "Banco Central, Estatísticas Monetárias e de Crédito",
+   "curto": "Banco Central, crédito",
+   "periodo": "out/2026",
+   "url": "https://zmoney.com.br/blog/inadimplencia-familias-recorde-rotativo-outubro-2026/",
+   "trecho": "A inadimplência das famílias no crédito livre chegou a 8,2% em outubro de 2026, o maior nível da série histórica",
+   "acesso": "25/12/2026",
+   "via": "ZMoney",
+   "mede": "Inadimplência das famílias"
+  },
+  {
+   "id": "opinionbox",
+   "nome": "Mobile Time e Opinion Box",
+   "periodo": "set/2026",
+   "url": "https://www.letsmoney.com.br/fintech/nubank-lidera-conta-principal-pesquisa/",
+   "trecho": "A primeira é ser a conta onde cai o salário, citada por 20,5%. Depois vêm o fato de a conta ser a mais antiga da pessoa (19,9%), a confiança na instituição (19,8%) e a facilidade de uso (18,4%). [...] A amostra soma 4.037 entrevistados donos de smartphone, ouvidos em setembro de 2026",
+   "acesso": "25/12/2026",
+   "via": "Let's Money",
+   "mede": "Escolha da conta principal"
+  },
+  {
+   "id": "zetta",
+   "nome": "Zetta, estudo de portabilidade salarial",
+   "curto": "Zetta",
+   "periodo": "2025",
+   "url": "https://finsidersbrasil.com.br/economia-open/open-finance-entra-no-radar-para-reduzir-recusas-na-portabilidade-salarial/",
+   "trecho": "Mais da metade dos pedidos de portabilidade salarial foi recusada em 2025 [...] Entre os clientes que solicitaram a portabilidade, de 69% a 79% continuaram recebendo o salário na instituição de origem.",
+   "acesso": "25/12/2026",
+   "via": "Finsiders Brasil",
+   "mede": "Pedidos de portabilidade"
+  },
+  {
+   "id": "bcb-reclamacoes",
+   "nome": "Banco Central, Ranking de Reclamações",
+   "curto": "Banco Central, reclamações",
+   "periodo": "4T25",
+   "url": "https://finsidersbrasil.com.br/estudos-e-relatorios/picpay-c6-e-bradesco-lideram-queixas-contra-bancos-no-4o-tri-diz-bc/",
+   "trecho": "Tabela, índice por milhão de clientes: PicPay 55,52; Banco C6 51,92; Bradesco 43,89; Inter 39,23; Nu Pagamentos 12,04; CloudWalk 6,43, a menor das 15. O índice conta só as reclamações classificadas como procedentes, em relação à base de clientes",
+   "acesso": "25/12/2026",
+   "via": "Finsiders Brasil",
+   "mede": "Reclamações por milhão de clientes"
+  }
+ ],
+ "numeros": [
+  {
+   "id": "n1",
+   "slide": "contas",
+   "rotulo": "Entrevistados com mais de uma conta",
+   "valor": 87,
+   "unidade": "%",
+   "fonte_id": "stefanini"
+  },
+  {
+   "id": "n2",
+   "slide": "contas",
+   "rotulo": "Pretendem trocar de instituição principal em seis meses",
+   "valor": 28,
+   "unidade": "%",
+   "fonte_id": "stefanini"
+  },
+  {
+   "id": "n3",
+   "slide": "contas",
+   "rotulo": "Contas ativas, pessoas e empresas",
+   "valor": 596,
+   "unidade": "milhões",
+   "fonte_id": "febraban"
+  },
+  {
+   "id": "n4",
+   "slide": "motivos",
+   "rotulo": "Saíram por benefícios melhores",
+   "valor": 20.9,
+   "unidade": "%",
+   "fonte_id": "binds"
+  },
+  {
+   "id": "n5",
+   "slide": "motivos",
+   "rotulo": "Saíram por tarifas altas",
+   "valor": 20.5,
+   "unidade": "%",
+   "fonte_id": "binds"
+  },
+  {
+   "id": "n6",
+   "slide": "motivos",
+   "rotulo": "Saíram por atendimento ruim",
+   "valor": 20.1,
+   "unidade": "%",
+   "fonte_id": "binds"
+  },
+  {
+   "id": "n23",
+   "slide": "motivos",
+   "rotulo": "Distância entre o primeiro e o terceiro motivo",
+   "valor": 0.8,
+   "unidade": "ponto percentual",
+   "formula": "{n4}-{n6}",
+   "entradas": [
+    "n4",
+    "n6"
+   ]
+  },
+  {
+   "id": "n7",
+   "slide": "negativa",
+   "rotulo": "Rompem ou enfraquecem a relação após crédito negado",
+   "valor": 79,
+   "unidade": "%",
+   "fonte_id": "stefanini"
+  },
+  {
+   "id": "n8",
+   "slide": "negativa",
+   "rotulo": "Inadimplência das famílias no crédito livre",
+   "valor": 8.2,
+   "unidade": "%",
+   "fonte_id": "bcb-credito"
+  },
+  {
+   "id": "n9",
+   "slide": "salario",
+   "rotulo": "Conta onde cai o salário",
+   "valor": 20.5,
+   "unidade": "%",
+   "fonte_id": "opinionbox"
+  },
+  {
+   "id": "n10",
+   "slide": "salario",
+   "rotulo": "Conta mais antiga",
+   "valor": 19.9,
+   "unidade": "%",
+   "fonte_id": "opinionbox"
+  },
+  {
+   "id": "n11",
+   "slide": "salario",
+   "rotulo": "Confiança na instituição",
+   "valor": 19.8,
+   "unidade": "%",
+   "fonte_id": "opinionbox"
+  },
+  {
+   "id": "n12",
+   "slide": "salario",
+   "rotulo": "Facilidade de uso",
+   "valor": 18.4,
+   "unidade": "%",
+   "fonte_id": "opinionbox"
+  },
+  {
+   "id": "n24",
+   "slide": "salario",
+   "rotulo": "Distância entre a primeira e a terceira razão",
+   "valor": 0.7,
+   "unidade": "ponto percentual",
+   "formula": "{n9}-{n11}",
+   "entradas": [
+    "n9",
+    "n11"
+   ]
+  },
+  {
+   "id": "n13",
+   "slide": "portabilidade",
+   "rotulo": "Seguiram recebendo na origem, menor valor",
+   "valor": 69,
+   "unidade": "%",
+   "fonte_id": "zetta"
+  },
+  {
+   "id": "n14",
+   "slide": "portabilidade",
+   "rotulo": "Seguiram recebendo na origem, maior valor",
+   "valor": 79,
+   "unidade": "%",
+   "fonte_id": "zetta"
+  },
+  {
+   "id": "n15",
+   "slide": "reclamacoes",
+   "rotulo": "Nu Pagamentos",
+   "valor": 12.04,
+   "unidade": "por milhão",
+   "fonte_id": "bcb-reclamacoes"
+  },
+  {
+   "id": "n16",
+   "slide": "reclamacoes",
+   "rotulo": "Inter",
+   "valor": 39.23,
+   "unidade": "por milhão",
+   "fonte_id": "bcb-reclamacoes"
+  },
+  {
+   "id": "n17",
+   "slide": "reclamacoes",
+   "rotulo": "Bradesco",
+   "valor": 43.89,
+   "unidade": "por milhão",
+   "fonte_id": "bcb-reclamacoes"
+  },
+  {
+   "id": "n18",
+   "slide": "reclamacoes",
+   "rotulo": "C6",
+   "valor": 51.92,
+   "unidade": "por milhão",
+   "fonte_id": "bcb-reclamacoes"
+  },
+  {
+   "id": "n19",
+   "slide": "reclamacoes",
+   "rotulo": "PicPay",
+   "valor": 55.52,
+   "unidade": "por milhão",
+   "fonte_id": "bcb-reclamacoes"
+  },
+  {
+   "id": "n25",
+   "slide": "reclamacoes",
+   "rotulo": "Menor índice do grupo sobre o segundo menor",
+   "valor": 30.7,
+   "unidade": "%",
+   "formula": "{n15}/{n16}*100",
+   "entradas": [
+    "n15",
+    "n16"
+   ]
+  },
+  {
+   "id": "n22",
+   "slide": "reclamacoes",
+   "rotulo": "Menor índice da lista de 15 instituições (CloudWalk)",
+   "valor": 6.43,
+   "unidade": "por milhão",
+   "fonte_id": "bcb-reclamacoes"
+  },
+  {
+   "id": "n20",
+   "slide": "plano",
+   "rotulo": "Cancelamento por mês e motivo de saída dos nossos clientes (dado interno)",
+   "valor": null,
+   "unidade": "%",
+   "faltante": true
+  },
+  {
+   "id": "n21",
+   "slide": "plano",
+   "rotulo": "Pedidos de portabilidade que terminam com o salário na conta (dado interno)",
+   "valor": null,
+   "unidade": "%",
+   "faltante": true
+  }
+ ],
+ "proximos_passos": [
+  {
+   "acao": "Aprovar o plano de 90 dias",
+   "responsavel": "Diretoria",
+   "prazo": "jan/2027"
+  },
+  {
+   "acao": "Conversar com quem saiu e medir o cancelamento por motivo",
+   "responsavel": "Dados e atendimento",
+   "prazo": "jan/2027"
+  },
+  {
+   "acao": "Colocar os três testes no ar",
+   "responsavel": "Produto",
+   "prazo": "fev/2027"
+  },
+  {
+   "acao": "Decidir o que ampliar, mudar ou parar",
+   "responsavel": "Diretoria",
+   "prazo": "abr/2027"
+  }
+ ]
 }

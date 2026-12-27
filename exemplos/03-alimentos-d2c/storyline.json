@@ -1,447 +1,485 @@
 {
-  "meta": {
-    "titulo": "Vender direto ao consumidor?",
-    "subtitulo": "Decisão sobre um teste do canal próprio",
-    "cliente": "Indústria de alimentos (empresa inventada, mercado real)",
-    "data": "25/12/2026",
-    "autor": "Diego Isaac",
-    "tema": "sol",
-    "modo": "criar",
-    "audiencia": "conselho",
-    "decisao": "aprovar ou não um teste de venda direta"
+ "meta": {
+  "titulo": "Vender direto ao consumidor?",
+  "subtitulo": "Decisão sobre um teste do canal próprio",
+  "cliente": "Indústria de alimentos",
+  "data": "Dezembro de 2026",
+  "autor": "Diego Isaac",
+  "tema": "terra",
+  "modo": "criar",
+  "audiencia": "conselho",
+  "decisao": "aprovar ou não um teste de venda direta",
+  "aviso": "Empresa inventada, dados reais de mercado",
+  "capa": {
+   "numero": "n8",
+   "legenda": "Cada traço é 1% das vendas de alimentos medidas em 2024. Em cor, as feitas pela internet."
   },
-  "pensamento_governante": "Vale testar a venda direta com limite de gasto, para aprender. Ainda não há dado que sustente um investimento grande, e o varejo continua sendo o principal caminho até o consumidor",
-  "sumario_executivo": [
-    {
-      "texto": "O varejo carrega a maior parte das vendas, e poucas redes concentram um quarto dele",
-      "secao": "s1"
-    },
-    {
-      "texto": "Alimento ainda vende pouco pela internet, embora mais lares comprem itens de mercado online",
-      "secao": "s2"
-    },
-    {
-      "texto": "Um teste pequeno mostra se a conta fecha sem comprar briga com o varejo",
-      "secao": "s3"
-    }
-  ],
-  "secoes": [
-    {
-      "id": "s1",
-      "titulo": "O canal de hoje"
-    },
-    {
-      "id": "s2",
-      "titulo": "O canal novo"
-    },
-    {
-      "id": "s3",
-      "titulo": "O que aprovar agora"
-    }
-  ],
-  "slides": [
-    {
-      "id": "varejo",
-      "secao": "s1",
-      "tipo": "grafico_barras",
-      "titulo_acao": "O varejo leva cerca de 72% das vendas no país, e o canal direto precisa conviver com ele",
-      "unidade": "Vendas da indústria de alimentos no mercado interno, R$ bilhões, 2025",
-      "fontes": [
-        "abia"
-      ],
-      "dados": {
-        "categorias": [
-          "Varejo",
-          "Bares, restaurantes e afins (food service)"
-        ],
-        "series": [
-          {
-            "nome": "R$ bilhões",
-            "valores": [
-              732,
-              287.9
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 1,
-        "partes": true,
-        "prefixo": "R$ ",
-        "sufixo": " bi"
-      },
-      "lateral": {
-        "titulo": "O que isso muda",
-        "bullets": [
-          "O canal próprio começa como complemento, com preço e produtos combinados antes com os clientes do varejo",
-          "Os números são do setor. O peso do varejo nas nossas vendas pode ser maior ou menor"
-        ]
-      }
-    },
-    {
-      "id": "concentracao",
-      "secao": "s1",
-      "tipo": "numero_grande",
-      "titulo_acao": "Cinco redes somam cerca de um quarto do varejo alimentar, e a reação delas pode pesar",
-      "unidade": "Faturamento das cinco maiores redes sobre o total do varejo alimentar, 2025",
-      "fontes": [
-        "abras"
-      ],
-      "numero": {
-        "valor": "26,0%",
-        "rotulo": "do varejo alimentar está nas cinco maiores redes",
-        "contexto": "São R$ 298,2 bilhões de um total de R$ 1,145 trilhão, segundo o ranking da ABRAS.",
-        "parte_rotulo": "do varejo alimentar está nas cinco maiores redes"
-      },
-      "lateral": {
-        "titulo": "Antes de lançar",
-        "bullets": [
-          "Ouvir os principais clientes do varejo custa pouco e evita surpresa",
-          "Descobrir quanto das nossas vendas passa por cada uma dessas redes"
-        ]
-      }
-    },
-    {
-      "id": "online-pequeno",
-      "secao": "s2",
-      "tipo": "grafico_barras",
-      "titulo_acao": "Alimento ainda vende pouco pela internet: 1,4% do valor em 2024, contra 1,2% em 2023",
-      "unidade": "Parte das vendas de alimentos feita pela internet, % do valor, cerca de 80 categorias",
-      "fontes": [
-        "webshoppers"
-      ],
-      "dados": {
-        "categorias": [
-          "2023",
-          "2024"
-        ],
-        "series": [
-          {
-            "nome": "% do valor",
-            "valores": [
-              1.2,
-              1.4
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 1,
-        "comparacao": [
-          0
-        ],
-        "sufixo": "%",
-        "maximo": 100
-      },
-      "lateral": {
-        "titulo": "Leitura para a decisão",
-        "bullets": [
-          "O canal cresce de uma base muito pequena, então o teste serve para aprender, e não para bater meta de vendas",
-          "O dado inclui a venda online dos supermercados. Ele não mostra quanto a indústria vende direto"
-        ]
-      },
-      "ressalva": "Inclui a venda online dos supermercados"
-    },
-    {
-      "id": "lares",
-      "secao": "s2",
-      "tipo": "grafico_barras",
-      "titulo_acao": "Mais lares compram itens de mercado pela internet: 29,6%, contra 19,6% cerca de dois anos antes",
-      "unidade": "Lares que compram consumo massivo online, %, ano móvel até jun/2026",
-      "fontes": [
-        "niq-lares"
-      ],
-      "dados": {
-        "categorias": [
-          "Cerca de dois anos antes",
-          "Até jun/2026"
-        ],
-        "series": [
-          {
-            "nome": "% dos lares",
-            "valores": [
-              19.6,
-              29.6
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 1,
-        "comparacao": [
-          0
-        ],
-        "sufixo": "%"
-      },
-      "lateral": {
-        "titulo": "Cuidado com a comparação",
-        "bullets": [
-          "Consumo massivo inclui higiene, limpeza e outros itens. O crescimento não é só de alimento",
-          "As vendas online desse grupo somaram R$ 26 bilhões, alta de 25% em um ano"
-        ]
-      },
-      "ressalva": "Inclui higiene, limpeza e outros itens, e não só alimento"
-    },
-    {
-      "id": "assinatura",
-      "secao": "s2",
-      "tipo": "grafico_barras",
-      "titulo_acao": "Assinatura de produto físico ainda é minoria, então um clube entra como teste",
-      "unidade": "Tipo de assinatura que a pessoa tem, % de 1.040 entrevistados, jun-jul/2026",
-      "fontes": [
-        "vindi"
-      ],
-      "dados": {
-        "categorias": [
-          "Só assinaturas digitais",
-          "Só assinaturas físicas"
-        ],
-        "series": [
-          {
-            "nome": "% dos entrevistados",
-            "valores": [
-              72,
-              9
-            ],
-            "destaque": true
-          }
-        ],
-        "casas_decimais": 0,
-        "comparacao": [
-          0
-        ],
-        "sufixo": "%"
-      },
-      "lateral": {
-        "titulo": "Leitura para a decisão",
-        "bullets": [
-          "Vender uma cesta avulsa primeiro mostra se há interesse antes de pedir compromisso mensal",
-          "A pesquisa foi feita com uma empresa de pagamentos recorrentes, que tem interesse no tema"
-        ]
-      },
-      "ressalva": "Pesquisa feita com uma empresa de pagamentos recorrentes. As duas respostas não somam 100%"
-    },
-    {
-      "id": "teste",
-      "secao": "s3",
-      "tipo": "bullets",
-      "titulo_acao": "Um teste com limite de gasto mostra se a conta fecha sem comprar briga com o varejo",
-      "unidade": "O que aprovar, o que medir e quando parar",
-      "fontes": [],
-      "bullets": [
-        "Começar em uma região, com poucos produtos que o consumidor repõe todo mês",
-        "Manter o preço próximo ao do varejo e avisar os principais clientes antes do lançamento",
-        "Seguir se houver recompra e margem positiva por pedido; parar se o limite acabar antes"
+  "passos_titulo": "Em setembro, o conselho compara os dois canais e decide"
+ },
+ "pensamento_governante": "Vale testar a venda direta com limite de gasto, para aprender. Ainda não há dado que sustente um investimento grande, e o varejo continua sendo o principal caminho até o consumidor.",
+ "sumario_executivo": [
+  {
+   "texto": "O varejo carrega a maior parte das vendas, e poucas redes concentram um quarto dele",
+   "secao": "s1"
+  },
+  {
+   "texto": "Alimento ainda vende pouco pela internet, embora mais lares comprem itens de mercado online",
+   "secao": "s2"
+  },
+  {
+   "texto": "Um teste pequeno mostra se a conta fecha sem comprar briga com o varejo",
+   "secao": "s3"
+  }
+ ],
+ "secoes": [
+  {
+   "id": "s1",
+   "titulo": "O canal de hoje"
+  },
+  {
+   "id": "s2",
+   "titulo": "O canal novo"
+  },
+  {
+   "id": "s3",
+   "titulo": "O que aprovar agora"
+  }
+ ],
+ "slides": [
+  {
+   "id": "varejo",
+   "secao": "s1",
+   "tipo": "grafico_barras",
+   "titulo_acao": "O varejo leva cerca de 72% das vendas no país, e o canal direto precisa conviver com ele",
+   "unidade": "Vendas da indústria de alimentos no mercado interno",
+   "fontes": [
+    "abia"
+   ],
+   "dados": {
+    "categorias": [
+     "Varejo",
+     "Bares, restaurantes e afins"
+    ],
+    "series": [
+     {
+      "nome": "R$ bilhões",
+      "valores": [
+       732,
+       287.9
       ]
-    },
-    {
-      "id": "contra",
-      "secao": "s3",
-      "tipo": "declaracao",
-      "chamada": "A opção mais forte contra",
-      "titulo_acao": "Vender por marketplaces e aplicativos de mercado pode exigir menos investimento e menos operação",
-      "apoio": "O teste deve comparar os dois caminhos com o mesmo limite de gasto",
-      "fontes": []
-    }
-  ],
-  "fontes": [
-    {
-      "id": "abia",
-      "nome": "ABIA, balanço anual",
-      "periodo": "2025",
-      "url": "https://abia.org.br/release/industria-de-alimentos-contribui-para-conter-inflacao-lidera-a-geracao-de-empregos-e-sustenta-crescimento-em-2025/",
-      "trecho": "o mercado interno, que respondeu por R$ 1,02 trilhão, sendo R$ 732 bilhões decorrentes do varejo e R$ 287,9 bilhões do food service",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "abras",
-      "nome": "ABRAS, Ranking 2026",
-      "periodo": "2025",
-      "url": "https://istoedinheiro.com.br/redes-supermercado-faturam",
-      "trecho": "R$ 1,145 trilhão em faturamento [...] Juntas, as cinco maiores redes somaram R$ 298,2 bilhões, pouco mais de um quarto de tudo que o setor movimentou no ano.",
-      "acesso": "25/12/2026",
-      "via": "IstoÉ Dinheiro"
-    },
-    {
-      "id": "webshoppers",
-      "nome": "NielsenIQ Ebit, Webshoppers 51",
-      "periodo": "2023 e 2024",
-      "url": "https://nielseniq.com/wp-content/uploads/sites/4/2025/04/NIQ-E-commerce-Webshoppers_Free_-Ed.51.pdf",
-      "trecho": "Gráfico \"Importância em valor dos canais por Cesta\", Alimentos, online: 1,4% em 2024 e 1,2% em 2023. Categorias Omni (Aprox. 80 categorias)",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "niq-lares",
-      "nome": "NielsenIQ, Do Clique à Comodidade",
-      "periodo": "ano móvel até jun/2026",
-      "url": "https://nielseniq.com/global/pt/insights/analysis/2026/do-clique-a-comodidade-presente-e-futuro-do-ecommerce/",
-      "trecho": "As vendas online de FMCG alcançaram R$ 26 bilhões, registrando crescimento de 25% em valor [...] a penetração do e-commerce para categorias de consumo massivo passou de 19,6% para 29,6% dos lares brasileiros.",
-      "acesso": "25/12/2026"
-    },
-    {
-      "id": "vindi",
-      "nome": "Vindi e Opinion Box, Pesquisa de Assinaturas",
-      "periodo": "jun-jul/2026",
-      "url": "https://blog.vindi.com.br/pesquisa-de-assinaturas/",
-      "trecho": "72% dos brasileiros entrevistados possuem apenas assinaturas digitais. [...] Apenas 9% utilizam exclusivamente assinaturas físicas.",
-      "acesso": "25/12/2026"
-    }
-  ],
-  "numeros": [
-    {
-      "id": "n1",
-      "slide": "varejo",
-      "rotulo": "Vendas pelo varejo",
-      "valor": 732,
-      "unidade": "R$ bilhões",
-      "fonte_id": "abia"
-    },
-    {
-      "id": "n2",
-      "slide": "varejo",
-      "rotulo": "Vendas pelo food service",
-      "valor": 287.9,
-      "unidade": "R$ bilhões",
-      "fonte_id": "abia"
-    },
-    {
-      "id": "n3",
-      "slide": "varejo",
-      "rotulo": "Parte do varejo nas vendas do mercado interno",
-      "valor": 71.8,
-      "unidade": "%",
-      "formula": "{n1}/({n1}+{n2})*100",
-      "entradas": [
-        "n1",
-        "n2"
+     }
+    ],
+    "casas_decimais": 1,
+    "partes": true,
+    "prefixo": "R$ ",
+    "sufixo": " bi",
+    "destaque": [
+     0
+    ]
+   },
+   "lateral": {
+    "titulo": "O que isso muda",
+    "bullets": [
+     "O canal próprio começa como complemento, com preço e produtos combinados antes com os clientes do varejo",
+     "Os números são do setor. O peso do varejo nas nossas vendas pode ser maior ou menor"
+    ]
+   }
+  },
+  {
+   "id": "concentracao",
+   "secao": "s1",
+   "tipo": "numero_grande",
+   "titulo_acao": "Cinco redes somam cerca de um quarto do varejo alimentar, e a reação delas pode pesar",
+   "fontes": [
+    "abras"
+   ],
+   "numero": {
+    "valor": "26,0%",
+    "rotulo": "do faturamento do varejo alimentar está nas cinco maiores redes",
+    "contexto": "São R$ 298,2 bilhões de um total de R$ 1,145 trilhão, segundo o ranking da ABRAS.",
+    "resto_rotulo": "todo o resto do varejo alimentar",
+    "apoio": "R$ 298,2 bilhões de R$ 1,145 trilhão"
+   },
+   "lateral": {
+    "titulo": "Antes de lançar",
+    "bullets": [
+     "Ouvir os principais clientes do varejo custa pouco e evita surpresa",
+     "Descobrir quanto das nossas vendas passa por cada uma dessas redes"
+    ]
+   }
+  },
+  {
+   "id": "online-pequeno",
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Alimento ainda vende muito pouco pela internet",
+   "unidade": "% do valor das vendas, cerca de 80 categorias",
+   "fontes": [
+    "webshoppers"
+   ],
+   "dados": {
+    "categorias": [
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "nome": "% do valor",
+      "valores": [
+       1.2,
+       1.4
       ]
-    },
-    {
-      "id": "n4",
-      "slide": "concentracao",
-      "rotulo": "Faturamento das cinco maiores redes",
-      "valor": 298.2,
-      "unidade": "R$ bilhões",
-      "fonte_id": "abras"
-    },
-    {
-      "id": "n5",
-      "slide": "concentracao",
-      "rotulo": "Faturamento do varejo alimentar",
-      "valor": 1.145,
-      "unidade": "R$ trilhões",
-      "fonte_id": "abras"
-    },
-    {
-      "id": "n6",
-      "slide": "concentracao",
-      "rotulo": "Parte das cinco maiores no varejo alimentar",
-      "valor": 26.0,
-      "unidade": "%",
-      "formula": "{n4}/({n5}*1000)*100",
-      "entradas": [
-        "n4",
-        "n5"
+     }
+    ],
+    "casas_decimais": 1,
+    "sufixo": "%",
+    "maximo": 100,
+    "destaque": [
+     1
+    ]
+   },
+   "lateral": {
+    "titulo": "Leitura para a decisão",
+    "bullets": [
+     "O canal cresce de uma base muito pequena, então o teste serve para aprender, e não para bater meta de vendas",
+     "O dado inclui a venda online dos supermercados. Ele não mostra quanto a indústria vende direto"
+    ]
+   },
+   "ressalva": "Inclui a venda online dos supermercados"
+  },
+  {
+   "id": "lares",
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Mais lares compram itens de mercado pela internet",
+   "unidade": "% dos lares que compram consumo massivo online",
+   "fontes": [
+    "niq-lares"
+   ],
+   "dados": {
+    "categorias": [
+     "Dois anos antes",
+     "Agora"
+    ],
+    "series": [
+     {
+      "nome": "% dos lares",
+      "valores": [
+       19.6,
+       29.6
       ]
+     }
+    ],
+    "casas_decimais": 1,
+    "sufixo": "%",
+    "destaque": [
+     1
+    ],
+    "detalhes": [
+     "",
+     "12 meses até jun/2026"
+    ]
+   },
+   "lateral": {
+    "titulo": "Cuidado com a comparação",
+    "bullets": [
+     "Consumo massivo inclui higiene, limpeza e outros itens. O crescimento não é só de alimento",
+     "As vendas online desse grupo somaram R$ 26 bilhões, alta de 25% em um ano"
+    ]
+   },
+   "ressalva": "Inclui higiene, limpeza e outros itens, e não só alimento",
+   "leitura": "10 pontos a mais em dois anos"
+  },
+  {
+   "id": "assinatura",
+   "secao": "s2",
+   "tipo": "grafico_barras",
+   "titulo_acao": "Assinatura de produto físico ainda é minoria, então um clube entra como teste",
+   "unidade": "% de 1.040 entrevistados",
+   "fontes": [
+    "vindi"
+   ],
+   "dados": {
+    "categorias": [
+     "Só assinaturas digitais",
+     "Só assinaturas físicas"
+    ],
+    "series": [
+     {
+      "nome": "% dos entrevistados",
+      "valores": [
+       72,
+       9
+      ]
+     }
+    ],
+    "casas_decimais": 0,
+    "sufixo": "%",
+    "destaque": [
+     1
+    ]
+   },
+   "lateral": {
+    "titulo": "Leitura para a decisão",
+    "bullets": [
+     "Vender uma cesta avulsa primeiro mostra se há interesse antes de pedir compromisso mensal",
+     "A pesquisa foi feita com uma empresa de pagamentos recorrentes, que tem interesse no tema"
+    ]
+   },
+   "ressalva": "Pesquisa feita com uma empresa de pagamentos recorrentes. As duas respostas não somam 100%"
+  },
+  {
+   "id": "teste",
+   "secao": "s3",
+   "tipo": "bullets",
+   "titulo_acao": "Fazer um teste pequeno, com limite de gasto e data para decidir",
+   "fontes": [],
+   "bullets": [
+    {
+     "titulo": "Onde",
+     "texto": "Uma região só, com poucos produtos que o consumidor repõe todo mês."
     },
     {
-      "id": "n7",
-      "slide": "online-pequeno",
-      "rotulo": "Alimentos vendidos online, 2023",
-      "valor": 1.2,
-      "unidade": "% do valor",
-      "fonte_id": "webshoppers"
+     "titulo": "Preço",
+     "texto": "Próximo ao do varejo. Avisar os principais clientes antes do lançamento."
     },
     {
-      "id": "n8",
-      "slide": "online-pequeno",
-      "rotulo": "Alimentos vendidos online, 2024",
-      "valor": 1.4,
-      "unidade": "% do valor",
-      "fonte_id": "webshoppers"
-    },
-    {
-      "id": "n9",
-      "slide": "lares",
-      "rotulo": "Lares que compravam consumo massivo online, cerca de dois anos antes",
-      "valor": 19.6,
-      "unidade": "%",
-      "fonte_id": "niq-lares"
-    },
-    {
-      "id": "n10",
-      "slide": "lares",
-      "rotulo": "Lares que compram consumo massivo online",
-      "valor": 29.6,
-      "unidade": "%",
-      "fonte_id": "niq-lares"
-    },
-    {
-      "id": "n11",
-      "slide": "lares",
-      "rotulo": "Vendas online de consumo massivo",
-      "valor": 26,
-      "unidade": "R$ bilhões",
-      "fonte_id": "niq-lares"
-    },
-    {
-      "id": "n12",
-      "slide": "lares",
-      "rotulo": "Crescimento das vendas online de consumo massivo",
-      "valor": 25,
-      "unidade": "%",
-      "fonte_id": "niq-lares"
-    },
-    {
-      "id": "n13",
-      "slide": "assinatura",
-      "rotulo": "Só assinaturas digitais",
-      "valor": 72,
-      "unidade": "%",
-      "fonte_id": "vindi"
-    },
-    {
-      "id": "n14",
-      "slide": "assinatura",
-      "rotulo": "Só assinaturas físicas",
-      "valor": 9,
-      "unidade": "%",
-      "fonte_id": "vindi"
-    },
-    {
-      "id": "n15",
-      "slide": "teste",
-      "rotulo": "Custo de entrega por pedido na região (dado interno)",
-      "valor": null,
-      "unidade": "R$",
-      "faltante": true
-    },
-    {
-      "id": "n16",
-      "slide": "teste",
-      "rotulo": "Tamanho da venda direta de alimentos no Brasil (sem fonte confiável localizada)",
-      "valor": null,
-      "unidade": "R$",
-      "faltante": true
+     "titulo": "Seguir ou parar",
+     "texto": "Seguir se houver recompra e margem positiva por pedido. Parar se o limite acabar antes."
     }
-  ],
-  "proximos_passos": [
-    {
-      "acao": "Aprovar o teste e o limite de gasto",
-      "responsavel": "Conselho",
-      "prazo": "jan/2027"
-    },
-    {
-      "acao": "Conversar com os principais clientes do varejo",
-      "responsavel": "Comercial",
-      "prazo": "fev/2027"
-    },
-    {
-      "acao": "Levantar o custo de entrega e escolher a região",
-      "responsavel": "Operações",
-      "prazo": "mar/2027"
-    },
-    {
-      "acao": "Comparar canal próprio e marketplace, e decidir",
-      "responsavel": "Conselho",
-      "prazo": "set/2027"
-    }
-  ]
+   ],
+   "destaque": 2
+  },
+  {
+   "id": "contra",
+   "secao": "s3",
+   "tipo": "declaracao",
+   "chamada": "A opção mais forte contra",
+   "titulo_acao": "Vender por marketplaces e aplicativos de mercado pode exigir menos investimento e menos operação",
+   "apoio": "O teste compara os dois caminhos com o mesmo limite de gasto.",
+   "fontes": []
+  }
+ ],
+ "fontes": [
+  {
+   "id": "abia",
+   "nome": "ABIA, balanço anual",
+   "periodo": "2025",
+   "url": "https://abia.org.br/release/industria-de-alimentos-contribui-para-conter-inflacao-lidera-a-geracao-de-empregos-e-sustenta-crescimento-em-2025/",
+   "trecho": "o mercado interno, que respondeu por R$ 1,02 trilhão, sendo R$ 732 bilhões decorrentes do varejo e R$ 287,9 bilhões do food service",
+   "acesso": "25/12/2026",
+   "mede": "Vendas da indústria por canal"
+  },
+  {
+   "id": "abras",
+   "nome": "ABRAS, Ranking 2026",
+   "periodo": "2025",
+   "url": "https://istoedinheiro.com.br/redes-supermercado-faturam",
+   "trecho": "R$ 1,145 trilhão em faturamento [...] Juntas, as cinco maiores redes somaram R$ 298,2 bilhões, pouco mais de um quarto de tudo que o setor movimentou no ano.",
+   "acesso": "25/12/2026",
+   "via": "IstoÉ Dinheiro",
+   "mede": "Faturamento do varejo alimentar"
+  },
+  {
+   "id": "webshoppers",
+   "nome": "NielsenIQ Ebit, Webshoppers 51",
+   "periodo": "2023 e 2024",
+   "url": "https://nielseniq.com/wp-content/uploads/sites/4/2025/04/NIQ-E-commerce-Webshoppers_Free_-Ed.51.pdf",
+   "trecho": "Gráfico \"Importância em valor dos canais por Cesta\", Alimentos, online: 1,4% em 2024 e 1,2% em 2023. Categorias Omni (Aprox. 80 categorias)",
+   "acesso": "25/12/2026",
+   "mede": "Peso da internet nas vendas"
+  },
+  {
+   "id": "niq-lares",
+   "nome": "NielsenIQ, Do Clique à Comodidade",
+   "periodo": "12 meses até jun/2026",
+   "url": "https://nielseniq.com/global/pt/insights/analysis/2026/do-clique-a-comodidade-presente-e-futuro-do-ecommerce/",
+   "trecho": "As vendas online de FMCG alcançaram R$ 26 bilhões, registrando crescimento de 25% em valor [...] Em apenas dois anos, a penetração do e-commerce para categorias de consumo massivo passou de 19,6% para 29,6% dos lares brasileiros.",
+   "acesso": "25/12/2026",
+   "mede": "Lares que compram pela internet",
+   "curto": "NielsenIQ"
+  },
+  {
+   "id": "vindi",
+   "nome": "Vindi e Opinion Box, Pesquisa de Assinaturas",
+   "curto": "Vindi e Opinion Box",
+   "periodo": "jun-jul/2026",
+   "url": "https://blog.vindi.com.br/pesquisa-de-assinaturas/",
+   "trecho": "Foram entrevistadas 1.040 pessoas pela internet entre junho e julho de 2026 [...] 72% dos brasileiros entrevistados possuem apenas assinaturas digitais. [...] Apenas 9% utilizam exclusivamente assinaturas físicas.",
+   "acesso": "25/12/2026",
+   "mede": "Tipos de assinatura"
+  }
+ ],
+ "numeros": [
+  {
+   "id": "n1",
+   "slide": "varejo",
+   "rotulo": "Vendas pelo varejo",
+   "valor": 732,
+   "unidade": "R$ bilhões",
+   "fonte_id": "abia"
+  },
+  {
+   "id": "n2",
+   "slide": "varejo",
+   "rotulo": "Vendas pelo food service",
+   "valor": 287.9,
+   "unidade": "R$ bilhões",
+   "fonte_id": "abia"
+  },
+  {
+   "id": "n3",
+   "slide": "varejo",
+   "rotulo": "Parte do varejo nas vendas do mercado interno",
+   "valor": 71.8,
+   "unidade": "%",
+   "formula": "{n1}/({n1}+{n2})*100",
+   "entradas": [
+    "n1",
+    "n2"
+   ]
+  },
+  {
+   "id": "n4",
+   "slide": "concentracao",
+   "rotulo": "Faturamento das cinco maiores redes",
+   "valor": 298.2,
+   "unidade": "R$ bilhões",
+   "fonte_id": "abras"
+  },
+  {
+   "id": "n5",
+   "slide": "concentracao",
+   "rotulo": "Faturamento do varejo alimentar",
+   "valor": 1.145,
+   "unidade": "R$ trilhões",
+   "fonte_id": "abras"
+  },
+  {
+   "id": "n6",
+   "slide": "concentracao",
+   "rotulo": "Parte das cinco maiores no varejo alimentar",
+   "valor": 26.0,
+   "unidade": "%",
+   "formula": "{n4}/({n5}*1000)*100",
+   "entradas": [
+    "n4",
+    "n5"
+   ]
+  },
+  {
+   "id": "n7",
+   "slide": "online-pequeno",
+   "rotulo": "Alimentos vendidos online, 2023",
+   "valor": 1.2,
+   "unidade": "% do valor",
+   "fonte_id": "webshoppers"
+  },
+  {
+   "id": "n8",
+   "slide": "online-pequeno",
+   "rotulo": "Alimentos vendidos online, 2024",
+   "valor": 1.4,
+   "unidade": "% do valor",
+   "fonte_id": "webshoppers"
+  },
+  {
+   "id": "n9",
+   "slide": "lares",
+   "rotulo": "Lares que compravam consumo massivo online, dois anos antes",
+   "valor": 19.6,
+   "unidade": "%",
+   "fonte_id": "niq-lares"
+  },
+  {
+   "id": "n10",
+   "slide": "lares",
+   "rotulo": "Lares que compram consumo massivo online",
+   "valor": 29.6,
+   "unidade": "%",
+   "fonte_id": "niq-lares"
+  },
+  {
+   "id": "n11",
+   "slide": "lares",
+   "rotulo": "Vendas online de consumo massivo",
+   "valor": 26,
+   "unidade": "R$ bilhões",
+   "fonte_id": "niq-lares"
+  },
+  {
+   "id": "n12",
+   "slide": "lares",
+   "rotulo": "Crescimento das vendas online de consumo massivo",
+   "valor": 25,
+   "unidade": "%",
+   "fonte_id": "niq-lares"
+  },
+  {
+   "id": "n17",
+   "slide": "lares",
+   "rotulo": "Aumento da parcela de lares",
+   "valor": 10.0,
+   "unidade": "pontos percentuais",
+   "formula": "{n10}-{n9}",
+   "entradas": [
+    "n10",
+    "n9"
+   ]
+  },
+  {
+   "id": "n13",
+   "slide": "assinatura",
+   "rotulo": "Só assinaturas digitais",
+   "valor": 72,
+   "unidade": "%",
+   "fonte_id": "vindi"
+  },
+  {
+   "id": "n14",
+   "slide": "assinatura",
+   "rotulo": "Só assinaturas físicas",
+   "valor": 9,
+   "unidade": "%",
+   "fonte_id": "vindi"
+  },
+  {
+   "id": "n15",
+   "slide": "teste",
+   "rotulo": "Custo de entrega por pedido na região (dado interno)",
+   "valor": null,
+   "unidade": "R$",
+   "faltante": true
+  },
+  {
+   "id": "n16",
+   "slide": "teste",
+   "rotulo": "Tamanho da venda direta de alimentos no Brasil (sem fonte confiável localizada)",
+   "valor": null,
+   "unidade": "R$",
+   "faltante": true
+  }
+ ],
+ "proximos_passos": [
+  {
+   "acao": "Aprovar o teste e o limite de gasto",
+   "responsavel": "Conselho",
+   "prazo": "jan/2027"
+  },
+  {
+   "acao": "Levantar o custo de entrega e avisar o varejo",
+   "responsavel": "Operações e comercial",
+   "prazo": "fev/2027"
+  },
+  {
+   "acao": "Vender nos dois canais com o mesmo limite",
+   "responsavel": "Comercial",
+   "prazo": "abr/2027"
+  },
+  {
+   "acao": "Comparar os dois caminhos e decidir",
+   "responsavel": "Conselho",
+   "prazo": "set/2027"
+  }
+ ]
 }

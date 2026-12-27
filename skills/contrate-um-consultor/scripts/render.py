@@ -10,7 +10,8 @@ references/spec.md) e gera dois arquivos:
                        com fórmulas vivas para os números calculados
 
 Uso:
-  python render.py storyline.json [--saida pasta] [--tema coral]
+  python render.py storyline.json [--saida pasta] [--tema claro]
+                    [--letra inter|arial]
 
 Código original, escrito para esta skill. Requer python-pptx e openpyxl.
 """
@@ -32,7 +33,7 @@ def montar_planilha(spec, pagina_de):
     fontes = {f["id"]: f for f in spec.get("fontes", [])}
     numeros = spec.get("numeros", [])
     slides = spec["slides"]
-    cab_fill = PatternFill("solid", fgColor="12263A")
+    cab_fill = PatternFill("solid", fgColor="1A1D1F")
     cab_font = Font(name="Calibri", bold=True, color="FFFFFF", size=10)
     base_font = Font(name="Calibri", size=10)
 
@@ -144,6 +145,7 @@ def main():
     ap.add_argument("spec")
     ap.add_argument("--saida", default=None)
     ap.add_argument("--tema", default=None, choices=[*TEMAS, *APELIDOS])
+    ap.add_argument("--letra", default=None, choices=["inter", "arial"])
     args = ap.parse_args()
 
     caminho = Path(args.spec)
@@ -156,7 +158,8 @@ def main():
     saida.mkdir(parents=True, exist_ok=True)
     nome = caminho.stem
 
-    visual = Deck(spec, tema)
+    letra = args.letra or spec["meta"].get("letra", "inter")
+    visual = Deck(spec, tema, letra, caminho.parent)
     deck = visual.montar()
     pptx_path = saida / f"{nome}.pptx"
     deck.save(pptx_path)
@@ -164,7 +167,11 @@ def main():
     montar_planilha(spec, visual.pagina_de).save(xlsx_path)
     print(f"ok: {pptx_path} ({len(deck.slides)} "
           f"slides) · {xlsx_path}")
-    return 0
+    for aperto in visual.apertos:
+        print(f"NÃO CABE  {aperto}. Divida o slide ou encurte o texto. "
+              "Em fonte, use o campo 'curto'",
+              file=sys.stderr)
+    return 1 if visual.apertos else 0
 
 
 if __name__ == "__main__":
