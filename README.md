@@ -1,4 +1,7 @@
-![contrate-um-consultor](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Contrate um consultor e a frase: Conte a decisão. A IA monta o PowerPoint, com a fonte de cada número. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Contrate um consultor
 
@@ -34,6 +37,8 @@ Copie um destes e complete com o seu caso:
 3. **Com o seu sim, ela busca os dados e monta tudo.** Antes de entregar, procura o ponto fraco da própria recomendação.
 
 ## O que você recebe
+
+![Chocolat põe um bloco vermelho no alto da coluna mais alta de um gráfico de madeira](assets/chocolat-cena.jpg)
 
 - **A apresentação em PowerPoint**, com textos e gráficos que você edita.
 - **Uma planilha de fontes**, com o período, o link e o trecho de onde saiu cada número.
@@ -81,7 +86,9 @@ Adaptada da [hire-your-mck](https://github.com/brianlee0113/hire-your-mck), de B
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
