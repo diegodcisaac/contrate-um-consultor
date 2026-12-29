@@ -26,7 +26,7 @@ Antes de escolher, complete: **"em um segundo, a pessoa precisa ver que..."**. S
 - A `declaracao` é a pausa. Use uma por apresentação, de preferência para a dúvida mais forte.
 - Não ponha mais de três slides seguidos com o mesmo desenho.
 - Uma cor por slide, em um lugar só. Se nada no slide prova o título sozinho, deixe sem cor.
-- A foto precisa mostrar algo do caso. Foto de aperto de mão e de gente apontando para tela não entra.
+- A foto precisa mostrar algo do caso. Fotos de aperto de mão e de pessoas apontando para telas não entram.
 - Se o slide só funciona com três frases de apoio, o título ainda não concluiu.
 
 ## De onde vêm as ideias
@@ -35,6 +35,6 @@ Marcas que tratam o espaço como parte do desenho. De cada uma ficou um princíp
 
 | Referência | O que ensinou |
 |---|---|
-| [Apple](https://www.apple.com) | A hierarquia vem do tamanho e do cinza, e não do peso da letra |
+| [Apple](https://www.apple.com) | A hierarquia vem do tamanho e do cinza, sem recorrer ao peso da letra |
 | Polestar, atualização a investidores 2023, vista no [Deck.Gallery](https://www.deck.gallery) | O título em um eixo recuado, com a margem livre para os nomes |
 | [Klarna, identidade visual 2019](https://www.deck.gallery/klarna-visual-identity-2019/) | Uma frase e muito espaço vazio |

@@ -1,6 +1,6 @@
 # Vender direto ao consumidor?
 
-Uma apresentação para o conselho de uma indústria de alimentos. A empresa é inventada. Os números de mercado são reais.
+Uma apresentação para o conselho de uma indústria de alimentos. A empresa é fictícia. Os números de mercado são reais.
 
 **[Abrir a apresentação](apresentacao.pdf)** (13 slides, em PDF)
 
@@ -12,9 +12,9 @@ Uma apresentação para o conselho de uma indústria de alimentos. A empresa é 
 
 > Vale testar a venda direta com limite de gasto, para aprender. Ainda não há dado que sustente um investimento grande, e o varejo continua sendo o principal caminho até o consumidor.
 
-Vender direto parece óbvio, até lembrar que o varejo leva cerca de 72% das vendas do setor no país. E alimento ainda vende pouco pela internet. A resposta é um teste com limite de gasto, para aprender, comparado com a venda por marketplace.
+O varejo concentra cerca de 72% das vendas do setor no país, e a venda de alimentos pela internet ainda é pequena. Por isso, a recomendação é um teste com limite de gasto, orientado ao aprendizado e comparado com a venda por marketplace.
 
-## A história, só pelos títulos
+## O argumento, pelos títulos dos slides
 
 1. O varejo leva cerca de 72% das vendas no país, e o canal direto precisa conviver com ele
 2. Cinco redes somam cerca de um quarto do varejo alimentar, e a reação delas pode pesar
@@ -24,20 +24,20 @@ Vender direto parece óbvio, até lembrar que o varejo leva cerca de 72% das ven
 6. Fazer um teste pequeno, com limite de gasto e data para decidir
 7. A opção mais forte contra: vender por marketplaces e aplicativos de mercado pode exigir menos investimento e menos operação
 
-## O que ficou de fora, e por quê
+## O que foi excluído e o motivo
 
 - **O crescimento de 25% como se fosse de alimentos.** Ele inclui higiene, limpeza e outros itens de mercado.
 - **O tamanho da venda direta no Brasil.** Não foi encontrada fonte confiável, e o slide mostra "?".
 - **Um dado do iFood.** A página não abriu para conferência.
 
-## O que falta saber
+## Informações pendentes
 
 - Custo de entrega por pedido na região, dado que só a empresa tem
 - Tamanho da venda direta de alimentos no Brasil, sem fonte confiável encontrada
 
-## De onde vieram os números
+## Fontes dos números
 
-São 12 números com fonte, 3 calculados e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
+São 12 números com fonte, 3 calculados e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" indica que o dado foi lido no veículo que o publicou, sem consulta ao original.
 
 | Fonte | Período | Link |
 | --- | --- | --- |

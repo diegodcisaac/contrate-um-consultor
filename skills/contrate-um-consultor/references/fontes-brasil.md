@@ -26,7 +26,7 @@ Os sites mudam. Confirme a edição mais recente antes de citar.
 
 ## Como registrar
 
-Cada fonte em `fontes` leva **nome** (quem produziu e a publicação), **período** do dado, e não da publicação, **link**, **trecho** copiado da página e **data de acesso** em dd/mm/aaaa. Se você leu em outro lugar, `via` diz onde.
+Cada fonte em `fontes` leva **nome** (quem produziu e a publicação), **período** do dado (não o da publicação), **link**, **trecho** copiado da página e **data de acesso** em dd/mm/aaaa. Se você leu em outro lugar, `via` diz onde.
 
 O slide mostra a forma curta: "Fonte: IQVIA, via Panorama Farmacêutico (até abr/2026)." A completa fica na planilha.
 
@@ -46,7 +46,7 @@ Exemplo, tirado do caso das farmácias:
 
 ## Cuidados frequentes
 
-- **Valor ou volume.** Receita que cresce 8% com preços 5% maiores cresceu cerca de 3% de verdade. Diga qual dos dois o slide mostra.
+- **Valor ou volume.** Receita que cresce 8% com preços 5% maiores cresceu cerca de 3% em volume. Diga qual dos dois o slide mostra.
 - **Ano, 12 meses ou trimestre.** A mesma pesquisa publica os três. Não misture na mesma série.
 - **Lugar.** Brasil, estado, região metropolitana e município são números diferentes. Cidade média não é o mesmo que interior.
 - **Definição.** "Varejo" da PMC, "comércio" do CAGED e "faturamento do setor" de uma associação medem coisas diferentes.

@@ -1,6 +1,6 @@
 # Onde investir para o cliente ficar?
 
-Uma apresentação para a diretoria de uma fintech de conta digital. A empresa é inventada. Os números de mercado são reais.
+Uma apresentação para a diretoria de uma fintech de conta digital. A empresa é fictícia. Os números de mercado são reais.
 
 **[Abrir a apresentação](apresentacao.pdf)** (14 slides, em PDF)
 
@@ -12,9 +12,9 @@ Uma apresentação para a diretoria de uma fintech de conta digital. A empresa �
 
 > Vale investir 90 dias em salário, crédito negado e atendimento. Antes de gastar mais para atrair clientes, é preciso medir por que os atuais saem.
 
-A primeira ideia costuma ser baixar a tarifa. Entre quem já saiu de um banco, tarifa empata com benefício e atendimento, com cerca de um quinto das respostas cada. A resposta é testar três pontos por 90 dias e, no caminho, perguntar aos próprios clientes por que saíram.
+A primeira hipótese costuma ser reduzir a tarifa. Entre quem já saiu de um banco, a tarifa empata com benefício e atendimento, com cerca de um quinto das respostas cada. A recomendação é testar três pontos por 90 dias e, no mesmo período, perguntar aos clientes por que saíram.
 
-## A história, só pelos títulos
+## O argumento, pelos títulos dos slides
 
 1. A maioria já tem mais de uma conta, então abrir a conta é só o começo
 2. Benefício, tarifa e atendimento empatam como motivo de saída
@@ -25,20 +25,20 @@ A primeira ideia costuma ser baixar a tarifa. Entre quem já saiu de um banco, t
 7. Um plano de 90 dias para testar os três pontos e ouvir quem saiu
 8. A opção mais forte contra: benefício melhor em outro banco também é motivo de saída, e pode pesar mais para o nosso cliente
 
-## O que ficou de fora, e por quê
+## O que foi excluído e o motivo
 
-- **"Reclamação faz o cliente sair."** O ranking do Banco Central conta reclamações, e não cancelamentos.
-- **A receita por cliente do Nubank.** O balanço junta três países, e a comparação enganaria.
+- **"Reclamação faz o cliente sair."** O ranking do Banco Central conta reclamações e não mede cancelamentos.
+- **A receita por cliente do Nubank.** O balanço reúne três países, e a comparação seria enganosa.
 - **O número médio de contas por brasileiro.** Ele não estava na página citada.
 
-## O que falta saber
+## Informações pendentes
 
 - Cancelamento por mês e motivo de saída dos nossos clientes, dado que só a empresa tem
 - Pedidos de portabilidade que terminam com o salário na conta, dado que só a empresa tem
 
-## De onde vieram os números
+## Fontes dos números
 
-São 20 números com fonte, 3 calculados e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
+São 20 números com fonte, 3 calculados e 2 marcados com "?". Todas as páginas foram abertas em 25/12/2026. "Via" indica que o dado foi lido no veículo que o publicou, sem consulta ao original.
 
 | Fonte | Período | Link |
 | --- | --- | --- |

@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Conte a decisão que você precisa defender e receba uma apresentação em PowerPoint, com a fonte de cada número.",
-    "version": "0.4.0"
+    "description": "Informe a decisão que você precisa defender e receba uma apresentação em PowerPoint, com a fonte de cada número.",
+    "version": "0.4.1"
   },
   "plugins": [
     {
       "name": "contrate-um-consultor",
       "source": "./",
-      "description": "Conte a decisão que você precisa defender e receba uma apresentação em PowerPoint, com a fonte de cada número.",
-      "version": "0.4.0",
+      "description": "Informe a decisão que você precisa defender e receba uma apresentação em PowerPoint, com a fonte de cada número.",
+      "version": "0.4.1",
       "author": {
         "name": "Diego Isaac"
       },

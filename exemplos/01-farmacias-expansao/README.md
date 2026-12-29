@@ -1,6 +1,6 @@
 # Abrir farmácias em cidades médias?
 
-Uma apresentação para a diretoria de uma rede regional de farmácias. A empresa é inventada. Os números de mercado são reais.
+Uma apresentação para a diretoria de uma rede regional de farmácias. A empresa é fictícia. Os números de mercado são reais.
 
 **[Abrir a apresentação](apresentacao.pdf)** (15 slides, em PDF)
 
@@ -12,9 +12,9 @@ Uma apresentação para a diretoria de uma rede regional de farmácias. A empres
 
 > Vale aprovar um piloto em poucas cidades médias. A expansão inteira espera, porque o retorno por loja e a concorrência em cada praça ainda não são conhecidos.
 
-O setor cresce, e isso parece um sim. Mas cerca de metade do crescimento é preço, os dados são do país inteiro e ninguém sabe quanto uma loja da rede leva para se pagar. Por isso a resposta é um piloto com limite de gasto, e não a expansão.
+O crescimento do setor parece favorecer a expansão. No entanto, cerca de metade desse crescimento vem de preço, os dados são nacionais, e o prazo de retorno de uma loja da rede é desconhecido. Por isso, a recomendação é um piloto com limite de gasto.
 
-## A história, só pelos títulos
+## O argumento, pelos títulos dos slides
 
 1. O setor vende mais, mas cerca de metade do crescimento vem de preço
 2. A maior parte do aumento da população aconteceu nas cidades médias
@@ -26,20 +26,20 @@ O setor cresce, e isso parece um sim. Mas cerca de metade do crescimento é pre�
 8. A opção mais forte contra: comprar farmácias independentes que já existem pode ser mais rápido do que abrir do zero
 9. Aprovar um piloto em poucas praças, com teto de gasto
 
-## O que ficou de fora, e por quê
+## O que foi excluído e o motivo
 
 - **"Quem não expande encolhe."** Nenhum dado mostra isso.
 - **O número de farmácias que abriram e fecharam.** A fonte deixava dúvida sobre o período.
 - **"O interior ainda não foi consolidado."** O dado é nacional e não separa interior de capital.
 
-## O que falta saber
+## Informações pendentes
 
 - Investimento, margem e tempo de retorno de uma loja, dado que só a empresa tem
 - Gasto por compra nas cidades médias (sem fonte pública localizada)
 
-## De onde vieram os números
+## Fontes dos números
 
-São 30 números com fonte, 7 calculados e 2 marcados com "?". As páginas foram abertas em 25/12/2026, e a série de 1980 a 2022 em 27/12/2026. "Via" quer dizer que o dado foi lido em quem publicou, e não no original.
+São 30 números com fonte, 7 calculados e 2 marcados com "?". As páginas foram abertas em 25/12/2026, e a série de 1980 a 2022 em 27/12/2026. "Via" indica que o dado foi lido no veículo que o publicou, sem consulta ao original.
 
 | Fonte | Período | Link |
 | --- | --- | --- |

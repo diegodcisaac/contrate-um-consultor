@@ -42,7 +42,7 @@ Cada frase do resumo vira uma parte. Cada slide pertence a uma parte. Se um slid
 
 ## 5. Nada aparece duas vezes
 
-A lateral acrescenta: o que o dado muda, o cuidado ao ler, o que falta saber. Somar barras que já estão no gráfico é repetir. O último slide traz próximos passos, e não o resumo de novo.
+A lateral acrescenta: o que o dado muda, o cuidado ao ler, o que falta saber. Somar barras que já estão no gráfico é repetir. O último slide traz os próximos passos, em vez de repetir o resumo.
 
 ## 6. Nada entra para preencher espaço
 
@@ -50,23 +50,23 @@ Tudo ao lado do gráfico explica aquele gráfico. Se só há duas coisas a dizer
 
 ## 7. Cada número diz o que mede
 
-Diga de quem, de quando e em que unidade. Em vez de "cerca de R$ 40 mi cada", escreva "cada um dos dois concorrentes investiu cerca de R$ 40 milhões em 2025" (exemplo inventado). Coluna de tabela tem cabeçalho.
+Diga de quem, de quando e em que unidade. Em vez de "cerca de R$ 40 mi cada", escreva "cada um dos dois concorrentes investiu cerca de R$ 40 milhões em 2025" (exemplo fictício). Coluna de tabela tem cabeçalho.
 
-## 8. Cada tópico se entende sozinho
+## 8. Cada tópico é compreensível de forma isolada
 
-Uma frase com quem, o quê e o período. Em vez de "18% vs. 26%", escreva "marca própria é 18% das nossas vendas, contra 26% na média do setor" (exemplo inventado).
+Uma frase com quem, o quê e o período. Em vez de "18% vs. 26%", escreva "marca própria é 18% das nossas vendas, contra 26% na média do setor" (exemplo fictício).
 
 ## 9. Estimativa mostra a conta
 
-A base aparece no slide e a fórmula fica na planilha, com as premissas. Estimativa sem premissa é chute.
+A base aparece no slide e a fórmula fica na planilha, com as premissas. Estimativa sem premissa não tem sustentação.
 
 ## 10. O gráfico serve ao título
 
 Escolha o gráfico pelo que o título precisa provar. Compare só coisas da mesma pergunta e da mesma medida. Destaque o que o título cita e deixe o resto neutro.
 
-## 11. O "?" é honesto
+## 11. O "?" declara a lacuna
 
-Antes de deixar um "?", procure o dado, peça à pessoa ou faça uma estimativa com a conta à mostra. Se não der, o "?" fica, com o nome do dado que falta. É melhor que um número bonito sem origem.
+Antes de deixar um "?", procure o dado, peça à pessoa ou faça uma estimativa com a conta à mostra. Se não der, o "?" fica, com o nome do dado que falta. Isso é preferível a um número sem origem.
 
 ## 12. A dúvida mais forte aparece
 

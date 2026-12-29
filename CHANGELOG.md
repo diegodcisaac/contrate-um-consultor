@@ -1,5 +1,9 @@
 # Mudanças
 
+## 0.4.1
+
+- Revisão de linguagem na documentação e nas instruções da skill. O método e os critérios não mudaram.
+
 ## 0.4.0
 
 **O visual, com mais espaço**

@@ -38,8 +38,8 @@ Sem dados, os títulos são hipóteses. Diga isso ao entregar.
 
 1. **Defina o problema em uma frase:** o resultado esperado, a medida e o prazo. Diga quem decide e o que fica de fora.
 2. **Escreva uma primeira resposta,** antes de qualquer análise. É a hipótese que a apresentação vai testar.
-3. **Divida em três a cinco perguntas** que podem ser respondidas com dados. Escreva cada uma como hipótese: "a demanda nas cidades médias cresce mais que a média do país", e não "mercado". Cada uma vira uma parte.
+3. **Divida em três a cinco perguntas** que podem ser respondidas com dados. Escreva cada uma como hipótese: "a demanda nas cidades médias cresce mais que a média do país". Um tema solto, como "mercado", não é hipótese. Cada uma vira uma parte.
 4. **Corte com critério.** O que não muda a decisão sai, com o motivo anotado no apêndice.
 5. **Reescreva pelos dados.** Hipótese derrubada não continua como título. A resposta e o resumo mudam junto.
 
-São 25 a 40 slides no total. Em reunião, apresente de 10 a 15 e deixe o resto para perguntas. Combine isso com a pessoa no começo. Esses tamanhos são uma referência de trabalho, e não uma regra.
+São 25 a 40 slides no total. Em reunião, apresente de 10 a 15 e deixe o resto para perguntas. Combine isso com a pessoa no começo. Esses tamanhos são referência de trabalho, sem caráter de regra.
