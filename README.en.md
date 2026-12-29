@@ -15,13 +15,13 @@ Knowing the message is not enough: you have to organize it into slides and answe
 
 ## Example
 
-The board of a fintech wants to know where to invest to retain customers. The company is fictional, and the numbers are real.
+The board of a fintech wants to know where to invest to retain customers. The company is fictional, and the numbers are real. The slides are in Portuguese.
 
 ![Slide in Portuguese, titled "Benefits, fees and service are tied as reasons for leaving", with three nearly equal bars, the line "0.8 points separate the first from the third" and the source at the bottom](assets/exemplo-slide.png)
 
 The title states the conclusion, the color highlights only the evidence and the source appears in the footer. Everything else goes in the speaker notes. Open the [full presentation](exemplos/02-fintech-churn/apresentacao.pdf) or see the [three examples](exemplos/README.md), in Portuguese.
 
-![Twelve slides from the three examples: pharmacies on a light background with green, fintech on a dark background with blue, food in cream and terracotta](assets/slides/tres-casos.png)
+![Twelve slides in Portuguese, from the three examples: pharmacies on a light background with green, fintech on a dark background with blue, food in cream and terracotta](assets/slides/tres-casos.png)
 
 ## The process
 
@@ -58,7 +58,7 @@ If you plan to use company data, check first that you are authorized to send it 
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/contrate-um-consultor), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder and compress the `contrate-um-consultor` folder inside it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Start a conversation and describe the decision.
