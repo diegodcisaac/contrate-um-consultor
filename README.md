@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Contrate um consultor e a frase: Conte a decisão. A IA monta o PowerPoint, com a fonte de cada número. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Contrate um consultor e a frase: Informe a decisão. A IA monta a apresentação, com a fonte de cada número. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Contrate um consultor
